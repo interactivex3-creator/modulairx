@@ -45,12 +45,12 @@
       "due": "2026-11-30"
     },
     {
-      "priority": "high",
-      "text": "Schedule the posts and reel for 30 Nov–6 Dec",
-      "why": "6 posts and 1 reel are ready, checked by Priya. The first goes out Mon 30 Nov, 7:00 pm.",
-      "how": "Open the \"Posts to publish\" doc in the week folder and follow the steps for each platform.",
+      "priority": "medium",
+      "text": "Post the 2 Google Business Profile updates (Tue 1 and Fri 4 Dec)",
+      "why": "Google posts aren't scheduled through Meta, so they go up on the day.",
+      "how": "business.google.com › Add update › photo gbp-N.jpg › paste the text › Learn more › link › Post. Text is in the Week of 30 Nov posting doc.",
       "link": "https://docs.google.com/document/d/15PguhKkKESiq-wbmCpylxfz0cJerFB26GvI4VWsoCB4/edit",
-      "due": "2026-11-29"
+      "due": "2026-12-01"
     },
     {
       "priority": "medium",
@@ -146,7 +146,7 @@
   ],
   "calendar": {
     "week_of": "2026-11-30",
-    "note": "Week of 23 Nov: all posts and the reel were posted ✓. Posts for 30 Nov–6 Dec are ready in Drive (re-run on 27 Nov).",
+    "note": "Week of 30 Nov: LinkedIn, Facebook, Instagram and the reel are scheduled. The 2 Google posts go up on the day.",
     "items": [
       {
         "date": "2026-11-30",
@@ -158,14 +158,14 @@
         "date": "2026-11-30",
         "time": "7:00 pm",
         "kind": "facebook",
-        "what": "Facebook + Instagram post 1: 52mm deep wedge wire drain, DN80 or DN100 outlet",
+        "what": "Scheduled ✓ Facebook + Instagram post 1: 52mm deep wedge wire drain, DN80 or DN100 outlet",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
         "date": "2026-12-01",
         "time": "8:00 am",
         "kind": "reel",
-        "what": "Reel on LinkedIn: tile insert kits, cut to length on site",
+        "what": "Scheduled ✓ Reel on LinkedIn: tile insert kits, cut to length on site",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
@@ -179,7 +179,7 @@
         "date": "2026-12-02",
         "time": "8:30 am",
         "kind": "linkedin",
-        "what": "LinkedIn post: step-free building entries",
+        "what": "Scheduled ✓ LinkedIn post: step-free building entries",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
@@ -192,14 +192,14 @@
         "date": "2026-12-03",
         "time": "8:30 am",
         "kind": "linkedin",
-        "what": "LinkedIn post: QBuild social housing, linear floor wastes",
+        "what": "Scheduled ✓ LinkedIn post: QBuild social housing, linear floor wastes",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
         "date": "2026-12-03",
         "time": "7:00 pm",
         "kind": "reel",
-        "what": "Reel on Facebook + Instagram: tile insert kits, cut to length on site",
+        "what": "Scheduled ✓ Reel on Facebook + Instagram: tile insert kits, cut to length on site",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
@@ -213,7 +213,7 @@
         "date": "2026-12-05",
         "time": "9:00 am",
         "kind": "facebook",
-        "what": "Facebook + Instagram post 2: 1500mm wedge wire kit for mid-length runs",
+        "what": "Scheduled ✓ Facebook + Instagram post 2: 1500mm wedge wire kit for mid-length runs",
         "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       }
     ]
@@ -319,7 +319,7 @@
       "title": "Local SEO & Google Profile Manager",
       "role": "Google Business Profile, reviews, directories and consistent business details. Drafts only; the owner posts.",
       "status": "active",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#C68E6A",
@@ -330,6 +330,10 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-29",
+          "text": "Owner scheduled the 30 Nov–6 Dec posts"
+        },
         {
           "date": "2026-11-27",
           "text": "2 Google posts for 1 and 4 Dec: planning a step-free shower; a linear drain that takes the floor tile"
@@ -542,7 +546,7 @@
       "title": "Video Creator",
       "role": "One reel a week for Facebook, Instagram and LinkedIn: real product photos, an Australian voiceover and music, with the Neston logo on every frame. Never posts.",
       "status": "active",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#E0AC84",
@@ -553,6 +557,10 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-29",
+          "text": "Owner scheduled the 30 Nov–6 Dec posts (reel: the new motion version)"
+        },
         {
           "date": "2026-11-27",
           "text": "Reel: tile insert kits cut to length on site (24.8 s, James voiceover, music, logo on every frame)"
@@ -585,7 +593,7 @@
       "title": "Social Media Manager",
       "role": "LinkedIn for specifiers and trade, plus Facebook and Instagram for design and local trades. Posts, carousels, reel scripts. Never posts itself.",
       "status": "active",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#C68E6A",
@@ -596,6 +604,10 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-29",
+          "text": "Owner scheduled the 30 Nov–6 Dec posts"
+        },
         {
           "date": "2026-11-27",
           "text": "2 LinkedIn posts (step-free entries, QBuild social housing) and 2 Facebook + Instagram posts (52mm wedge wire, 1500mm wedge wire kit) for 30 Nov–6 Dec"
