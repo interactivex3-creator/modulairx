@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #e9e5dd; }
+    #ins-gm { position: absolute; left: -420px; top: 0; width: 1920px; height: 1920px; }
+    #ins-gm img, #ins-end img { width: 100%; height: 100%; object-fit: cover; }
+    #ins-end { position: absolute; left: -177px; top: 0; width: 1434px; height: 1920px; transform-origin: 50% 80%; opacity: 0; }
+    #ins-logo { position: absolute; left: 270px; top: 760px; width: 540px; height: auto; filter: drop-shadow(0 2px 14px rgba(40, 30, 20, 0.35)); opacity: 0; }
+  </style>
+  <div id="root" data-composition-id="installed" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="ins-gm"><img src="assets/img/shower-gm.jpg" alt="" /></div>
+    <div id="ins-end"><img src="assets/img/shower-brass.jpg" alt="" /></div>
+    <img id="ins-logo" src="assets/logo-white.png" alt="Neston" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#ins-gm", { x: 1080, filter: "blur(18px)" }, { x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0);
+    tl.to("#ins-gm", { x: -58, duration: 1.6, ease: "power2.inOut" }, 0.4);
+    // blur swap to the end card on "Neston"
+    tl.to("#ins-gm", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power2.in" }, 1.85);
+    tl.fromTo("#ins-end", { opacity: 0, scale: 1.08, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 1.9);
+    tl.to("#ins-end", { scale: 1, duration: 1.1, ease: "power3.out" }, 1.9);
+    tl.fromTo("#ins-logo", { opacity: 0, filter: "blur(10px) drop-shadow(0 2px 14px rgba(40,30,20,0.35))" }, { opacity: 1, filter: "blur(0px) drop-shadow(0 2px 14px rgba(40,30,20,0.35))", duration: 0.2, ease: "power4.out" }, 2.05);
+    window.__timelines["installed"] = tl;
+  </script>
+</template>
