@@ -38,19 +38,19 @@
   "waiting": [
     {
       "priority": "high",
+      "text": "Request indexing for the new Journal post",
+      "why": "Custom Length Linear Shower Drains went live on 29 Nov.",
+      "how": "Search Console › URL inspection › paste the URL › Request indexing.",
+      "link": "https://neston.com.au/custom-length-linear-shower-drain/",
+      "due": "2026-11-30"
+    },
+    {
+      "priority": "high",
       "text": "Schedule the posts and reel for 30 Nov–6 Dec",
       "why": "6 posts and 1 reel are ready, checked by Priya. The first goes out Mon 30 Nov, 7:00 pm.",
       "how": "Open the \"Posts to publish\" doc in the week folder and follow the steps for each platform.",
       "link": "https://docs.google.com/document/d/15PguhKkKESiq-wbmCpylxfz0cJerFB26GvI4VWsoCB4/edit",
       "due": "2026-11-29"
-    },
-    {
-      "priority": "medium",
-      "text": "Review and publish the new Journal draft: Custom Length Linear Shower Drains",
-      "why": "About 1,330 words for \"custom length linear shower drain\", with SEO title and meta set. Add a featured image before publishing. Photos and featured image added 29 Nov.",
-      "how": "Open the draft in wp-admin, check it, add the featured image, Publish.",
-      "link": "https://neston.com.au/wp-admin/post.php?post=416&action=edit",
-      "due": "2026-12-02"
     },
     {
       "priority": "medium",
@@ -272,7 +272,7 @@
       "title": "SEO Content Writer",
       "role": "Technical Journal guides (zero-threshold, NCC 2022, 316 vs 304, falls and outlets) and on-page and technical SEO. Saves drafts only.",
       "status": "active",
-      "last_update": "2026-11-27",
+      "last_update": "2026-11-29",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#E8B894",
@@ -283,6 +283,10 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-11-29",
+          "text": "Published: Custom Length Linear Shower Drains, with 4 photos (owner approved)"
+        },
         {
           "date": "2026-11-27",
           "text": "Updated the custom-length draft after owner feedback: the outlet can sit anywhere (often central), and corners are available for the 52mm wedge wire drain"
@@ -679,6 +683,13 @@
     }
   ],
   "latest": [
+    {
+      "date": "2026-11-29",
+      "type": "Journal post",
+      "title": "Custom Length Linear Shower Drains: When to Cut a Kit and When to Order a Custom Drain",
+      "url": "https://neston.com.au/custom-length-linear-shower-drain/",
+      "by": "neston-seo-content-writer"
+    },
     {
       "date": "2026-11-29",
       "type": "Product pages",
