@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-29",
   "schedule": [
     {
       "day": "Monday",
@@ -30,25 +30,47 @@
       ],
       "next": "2026-12-02",
       "connectors_ok": true,
-      "connector_note": "25 Nov run stopped after 2 minutes: the account usage limit was reached. No content was made for 30 Nov–6 Dec.",
-      "last_run": "2026-11-25",
-      "last_status": "failed"
+      "connector_note": "Re-run on Fri 27 Nov after the 25 Nov usage-limit failure. WordPress, Google Drive, ElevenLabs, Runway and Netlify all worked.",
+      "last_run": "2026-11-27",
+      "last_status": "ok"
     }
   ],
   "waiting": [
+    {
+      "priority": "high",
+      "text": "Schedule the posts and reel for 30 Nov–6 Dec",
+      "why": "6 posts and 1 reel are ready, checked by Priya. The first goes out Mon 30 Nov, 7:00 pm.",
+      "how": "Open the \"Posts to publish\" doc in the week folder and follow the steps for each platform.",
+      "link": "https://docs.google.com/document/d/15PguhKkKESiq-wbmCpylxfz0cJerFB26GvI4VWsoCB4/edit",
+      "due": "2026-11-29"
+    },
+    {
+      "priority": "medium",
+      "text": "Review and publish the new Journal draft: Custom Length Linear Shower Drains",
+      "why": "About 1,330 words for \"custom length linear shower drain\", with SEO title and meta set. Add a featured image before publishing. Photos and featured image added 29 Nov.",
+      "how": "Open the draft in wp-admin, check it, add the featured image, Publish.",
+      "link": "https://neston.com.au/wp-admin/post.php?post=416&action=edit",
+      "due": "2026-12-02"
+    },
+    {
+      "priority": "medium",
+      "text": "Approve the spec sheet: Linear Tile Insert Drain Kits",
+      "why": "One page in the house style, 800–1200mm, 5 finishes. 8 items are TBC (listed in the notes doc). It should replace the April 800mm data sheet, which mentions a warranty.",
+      "how": "Check the PDF and the notes doc, then say whether it can go on /technical-documents/ and to Bathroom Deals.",
+      "link": "https://docs.google.com/document/d/1jmk2Z69eCbEk6VWiHuLYlIVFMYQ3LoIS9pPeqfqELLg/edit"
+    },
+    {
+      "priority": "low",
+      "text": "Update the \"nearest reseller\" wording on 2 Journal posts",
+      "why": "The building entries and QBuild posts say \"resellers and the trade\" / \"your nearest reseller\". Bathroom Deals is currently the only reseller.",
+      "how": "Ask Claude for exact replacement lines, or edit the two posts in wp-admin."
+    },
     {
       "priority": "high",
       "text": "Switch on the footer social links snippet (#415)",
       "why": "You approved it on 27 Nov, but it's saved OFF, so the icons aren't on the site yet.",
       "how": "wp-admin › Code Snippets › \"Neston: social links in footer\" › Active › Update. Tell Claude so it can check the pages.",
       "due": "2026-11-28"
-    },
-    {
-      "priority": "high",
-      "text": "Decide: re-run the Wednesday content for 30 Nov–6 Dec",
-      "why": "The 25 Nov run failed (usage limit), so there are no posts, reel, article or spec sheet for next week.",
-      "how": "Ask Claude to run it now, or skip a week.",
-      "due": "2026-11-29"
     },
     {
       "priority": "medium",
@@ -123,83 +145,76 @@
     }
   ],
   "calendar": {
-    "week_of": "2026-11-23",
-    "note": "Week of 23 Nov: all posts are done. The 25 Nov content run failed (usage limit), so next week has no posts yet.",
+    "week_of": "2026-11-30",
+    "note": "Week of 23 Nov: all posts and the reel were posted ✓. Posts for 30 Nov–6 Dec are ready in Drive (re-run on 27 Nov).",
     "items": [
       {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "time": "8:13 am",
         "kind": "run",
-        "what": "Done ✓ Monday run: weekly report and plan"
+        "what": "Monday run: weekly report and plan"
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-11-30",
         "time": "7:00 pm",
         "kind": "facebook",
-        "what": "Posted ✓ Facebook + Instagram post 1: wedge wire drain installation guide",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Facebook + Instagram post 1: 52mm deep wedge wire drain, DN80 or DN100 outlet",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "time": "8:00 am",
         "kind": "reel",
-        "what": "Posted ✓ Reel on LinkedIn: Square Tile Insert or Square Max? 10mm or 20mm tile",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Reel on LinkedIn: tile insert kits, cut to length on site",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "time": "10:00 am",
         "kind": "google",
-        "what": "Posted ✓ Google post: 200mm square wedge wire floor waste",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Google post: planning a step-free shower",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "time": "8:30 am",
         "kind": "linkedin",
-        "what": "Posted ✓ LinkedIn post: linear or square? Let the floor layout decide",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "LinkedIn post: step-free building entries",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-25",
+        "date": "2026-12-02",
         "time": "2:37 pm",
         "kind": "run",
-        "what": "FAILED (usage limit) · Wednesday run: Journal article draft, Google, LinkedIn, Facebook and Instagram posts, 1 reel, 1 spec sheet (linear tile insert kits), compliance check"
+        "what": "Wednesday run: Journal article draft, Google, LinkedIn, Facebook and Instagram posts, 1 reel, 1 spec sheet, compliance check"
       },
       {
-        "date": "2026-11-26",
+        "date": "2026-12-03",
         "time": "8:30 am",
         "kind": "linkedin",
-        "what": "Posted ✓ LinkedIn post: stocking Neston, for resellers",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "LinkedIn post: QBuild social housing, linear floor wastes",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-26",
+        "date": "2026-12-03",
         "time": "7:00 pm",
         "kind": "reel",
-        "what": "Posted ✓ Reel on Facebook + Instagram: Square Tile Insert or Square Max?",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Reel on Facebook + Instagram: tile insert kits, cut to length on site",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-27",
-        "time": "8:30 am",
-        "kind": "linkedin",
-        "what": "Posted ✓ LinkedIn post: DN40 isn't 40mm (shower drain outlet sizes guide)",
-        "link": "https://docs.google.com/document/d/1cROu9Q9qQh5jyEdGP7bE3kpHddPhnbzpXvvy6MVeOiA/edit"
-      },
-      {
-        "date": "2026-11-27",
+        "date": "2026-12-04",
         "time": "10:00 am",
         "kind": "google",
-        "what": "Posted ✓ Google post: specification and detailing support",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Google post: a linear drain that takes the floor tile",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-05",
         "time": "9:00 am",
         "kind": "facebook",
-        "what": "Posted ✓ Facebook + Instagram post 2: brushed brass linear tile insert",
-        "link": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
+        "what": "Facebook + Instagram post 2: 1500mm wedge wire kit for mid-length runs",
+        "link": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa"
       }
     ]
   },
@@ -257,7 +272,7 @@
       "title": "SEO Content Writer",
       "role": "Technical Journal guides (zero-threshold, NCC 2022, 316 vs 304, falls and outlets) and on-page and technical SEO. Saves drafts only.",
       "status": "active",
-      "last_update": "2026-11-21",
+      "last_update": "2026-11-27",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#E8B894",
@@ -268,6 +283,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-11-27",
+          "text": "Updated the custom-length draft after owner feedback: the outlet can sit anywhere (often central), and corners are available for the 52mm wedge wire drain"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "WordPress draft: \"Custom Length Linear Shower Drains: When to Cut a Kit and When to Order a Custom Drain\" (about 1,330 words, SEO title and meta set)"
+        },
         {
           "date": "2026-11-21",
           "text": "Published \"Shower Drain Outlet Sizes in Australia: DN40, DN80 or DN100?\""
@@ -283,14 +306,6 @@
         {
           "date": "2026-11-18",
           "text": "Drafted the Journal article \"Shower Drain Outlet Sizes in Australia: DN40, DN80 or DN100?\" (WordPress draft, not published)"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Set its SEO title, meta description and focus phrase \"shower drain size australia\""
-        },
-        {
-          "date": "2026-11-15",
-          "text": "Indexing audit: found duplicate range pages, a second header, the empty tagline and the en_US locale"
         }
       ]
     },
@@ -313,6 +328,10 @@
       "done": [
         {
           "date": "2026-11-27",
+          "text": "2 Google posts for 1 and 4 Dec: planning a step-free shower; a linear drain that takes the floor tile"
+        },
+        {
+          "date": "2026-11-27",
           "text": "Owner added the square logo and 3 services (specification support, custom drains, reseller supply) to the Google profile"
         },
         {
@@ -330,18 +349,6 @@
         {
           "date": "2026-11-15",
           "text": "Made the square Google profile logo (white Neston logo on ink, 1080×1080)"
-        },
-        {
-          "date": "2026-11-15",
-          "text": "Profile improvement pack: categories, new description, services, products and 4 posts"
-        },
-        {
-          "date": "2026-11-15",
-          "text": "Photo list of 14 site images, plus a square logo brief"
-        },
-        {
-          "date": "2026-11-15",
-          "text": "Owner applied the new name, categories, description and tracked website link"
         }
       ]
     },
@@ -394,7 +401,7 @@
       "title": "Compliance Reviewer",
       "role": "Last check on everything external: Australian Consumer Law, NCC/AS and WaterMark claims, pricing, Spam Act, channel rules.",
       "status": "active",
-      "last_update": "2026-11-18",
+      "last_update": "2026-11-27",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#B07A55",
@@ -405,6 +412,10 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-11-27",
+          "text": "Reviewed the article, 6 posts, the reel, product copy and the spec sheet: fixes applied, nothing on hold"
+        },
         {
           "date": "2026-11-18",
           "text": "Reviewed the article, 6 posts, the reel and product copy: fixes applied, nothing on hold"
@@ -425,7 +436,7 @@
       "title": "Product Copywriter",
       "role": "WooCommerce product and category copy, spec tables by model, finish and outlet, alt text. Never changes prices.",
       "status": "active",
-      "last_update": "2026-11-21",
+      "last_update": "2026-11-29",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#F6D2B8",
@@ -436,6 +447,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-29",
+          "text": "Owner approved: new copy live on 4 product pages (brass 1000mm, wedge wire 1500mm, black and gun metal 1200mm) and the square tile insert intro"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Draft copy for 4 product pages (brass 1000mm, wedge wire 1500mm, black and gun metal 1200mm) and the square tile insert category intro"
+        },
         {
           "date": "2026-11-21",
           "text": "New copy live on 6 product pages; 52mm kits now offer DN100 or DN80 outlets"
@@ -488,7 +507,7 @@
       "title": "Spec Sheet Designer",
       "role": "Spec sheets, install guides, finish cards, brochures and price-list PDFs, made in Canva or Moda.",
       "status": "active",
-      "last_update": "2026-11-22",
+      "last_update": "2026-11-27",
       "next_run": "2026-12-02",
       "face": {
         "skin": "#F6D2B8",
@@ -499,6 +518,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-11-27",
+          "text": "Spec sheet updated: the drawing shows the outlet can go anywhere along the length"
+        },
+        {
+          "date": "2026-11-27",
+          "text": "Spec sheet: Linear Tile Insert Drain Kits, 800–1200mm, 5 finishes (8 items TBC, for approval)"
+        },
         {
           "date": "2026-11-22",
           "text": "Switched on by the owner: one spec sheet or collateral piece every Wednesday, in the house spec sheet style"
@@ -522,6 +549,10 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-27",
+          "text": "Reel: tile insert kits cut to length on site (24.8 s, James voiceover, music, logo on every frame)"
+        },
         {
           "date": "2026-11-27",
           "text": "Owner posted the Square Tile Insert vs Square Max reel on LinkedIn, Facebook and Instagram"
@@ -561,6 +592,10 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-11-27",
+          "text": "2 LinkedIn posts (step-free entries, QBuild social housing) and 2 Facebook + Instagram posts (52mm wedge wire, 1500mm wedge wire kit) for 30 Nov–6 Dec"
+        },
         {
           "date": "2026-11-27",
           "text": "Owner posted all 23–29 Nov LinkedIn, Facebook and Instagram posts, plus the DN40 LinkedIn post"
@@ -645,6 +680,48 @@
   ],
   "latest": [
     {
+      "date": "2026-11-29",
+      "type": "Product pages",
+      "title": "New copy live on 4 product pages and the square tile insert page",
+      "url": "https://neston.com.au/square-tile-insert-grates/",
+      "by": "neston-product-copywriter"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Week folder",
+      "title": "Posts, reel and drafts for 30 Nov–6 Dec",
+      "url": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa",
+      "by": "neston-social-media-manager"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Reel",
+      "title": "Reel: tile insert kits, cut to length on site",
+      "url": "https://drive.google.com/file/d/10DSR95DVOOAXhyaeFPaVtQ2kj__RjWLp/view",
+      "by": "neston-video-creator"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Journal draft",
+      "title": "Custom Length Linear Shower Drains (WordPress draft)",
+      "url": "https://neston.com.au/wp-admin/post.php?post=416&action=edit",
+      "by": "neston-seo-content-writer"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Product copy",
+      "title": "Product copy: 4 linear drain pages and the square tile insert intro",
+      "url": "https://docs.google.com/document/d/1R2LFry9j0n82UCjxzwkYBphCkopanRjzZHY9CQRAHNQ/edit",
+      "by": "neston-product-copywriter"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "Spec sheet",
+      "title": "Spec sheet: Linear Tile Insert Drain Kits, 800–1200mm",
+      "url": "https://drive.google.com/file/d/1Geq8zlEkZQT2sPM0Ohdv7qPPaR0bO9A1/view",
+      "by": "neston-spec-sheet-designer"
+    },
+    {
       "date": "2026-11-27",
       "type": "Social",
       "title": "All 23–29 Nov posts and the reel posted by the owner",
@@ -664,69 +741,6 @@
       "title": "Weekly plan: 30 Nov–6 Dec",
       "url": "https://docs.google.com/document/d/1Pg_smzhy_Y3A6CCnZ9IFzIGzgBFFOLv7zVa_uGghCSU/edit",
       "by": "neston-marketing-lead"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Kevin review",
-      "title": "Kevin review: 16–22 Nov",
-      "url": "https://docs.google.com/document/d/1LpeY6_uakYVf0ro9s9LTDsIlxHwE2b1aKilRTpfxwmg/edit",
-      "by": "neston-chat-optimiser"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Weekly report",
-      "title": "Weekly report: 16–22 Nov",
-      "url": "https://docs.google.com/document/d/1omHe4R4V2ws5MzyOdOkkQVwzqtra4-c-Od7oOucpm70/edit",
-      "by": "neston-analytics-reporter"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "Team",
-      "title": "Iris (spec sheets) switched on: first sheet Wed 25 Nov",
-      "url": "https://drive.google.com/drive/folders/14aSn-aeZ0jaKTxieLs1QlkNCCuvOdpuo",
-      "by": "neston-spec-sheet-designer"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "Website",
-      "title": "Footer social links snippet ready (waiting on approval)",
-      "url": "https://neston.com.au/",
-      "by": "neston-local-seo-gbp-manager"
-    },
-    {
-      "date": "2026-11-22",
-      "type": "LinkedIn post",
-      "title": "DN40 isn't 40mm: shower drain outlet sizes (with image)",
-      "url": "https://docs.google.com/document/d/1cROu9Q9qQh5jyEdGP7bE3kpHddPhnbzpXvvy6MVeOiA/edit",
-      "by": "neston-social-media-manager"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "Journal post",
-      "title": "Shower Drain Outlet Sizes in Australia: DN40, DN80 or DN100?",
-      "url": "https://neston.com.au/shower-drain-outlet-sizes-australia/",
-      "by": "neston-seo-content-writer"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "Product pages",
-      "title": "52mm Deep Wedge Wire Drain: DN100 or DN80 outlet",
-      "url": "https://neston.com.au/product/linear-wedge-wire-drain-52mm-deep-brushed-stainless-steel-kit-1000mm/",
-      "by": "neston-product-copywriter"
-    },
-    {
-      "date": "2026-11-21",
-      "type": "Website",
-      "title": "Indexing fixes live on neston.com.au",
-      "url": "https://neston.com.au/linear-drains/",
-      "by": "neston-seo-content-writer"
-    },
-    {
-      "date": "2026-11-18",
-      "type": "Folder",
-      "title": "Week of 23 Nov 2026: posts, images and reel",
-      "by": "neston-social-media-manager",
-      "url": "https://drive.google.com/drive/folders/1491sHNBWMyK5bP8zzgt4qJvXYqgv-ciK"
     }
   ]
 }
