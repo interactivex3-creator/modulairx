@@ -4,7 +4,7 @@ Storyboard v2 · for review before build
 
 A 30-second vertical reel in the style of the Bios Life "None of the Bull" ad: dry voiceover, heavy type that builds word by word, cut-out vintage imagery as punchlines, one rubber-stamp gag and whip-blur cuts. Rebuilt in Neston's palette, using Neston's real product photos and only the proof points in BRAND.md.
 
-**30 s** · 10 scenes**1080×1920** · 9:16 · 30 fps VO **James – Australian** (house voice)Audience **trade + specifiers** (Phase 1) CTA **Ask your reseller**
+**30 s** · 10 scenes**1080×1920** · 9:16 · 30 fps VO **Brucey – Classic Aussie Bloke** (ElevenLabs)Audience **trade + specifiers** (Phase 1) CTA **Ask your reseller**
 
 ### Approved exception: on-screen text allowed for this video
 
@@ -324,7 +324,7 @@ Phase 1: no price and no "buy now". The CTA points to resellers.
 
 You want a drain? How about an architectural drain… no. Not that kind. Neston. The three-sixteen stainless steel drain. Plenty of drains are three-oh-four. Which is fine… if everyone cleans up properly. Counting on that is just… \[stamp\]. We've got five matched finishes. Stainless, brass, bronze, gun metal… and black. Kits you cut to size on site. Your plumber will be so proud. All of the drain. None of the drama. Neston. Ask your reseller.
 
-73 words in 30 s, which is fast and deadpan like the reference. If James can't hold that pace cleanly, cut scene 3's "no." and "Which is".
+73 words in 30 s, which is fast and deadpan like the reference. If Brucey can't hold that pace cleanly, cut scene 3's "no." and "Which is".
 
 ## Brand checks
 
@@ -342,7 +342,7 @@ You want a drain? How about an architectural drain… no. Not that kind. Neston.
 ## Build plan once approved
 
 1. **Compliance pass** on the script and on-screen text (neston-compliance-reviewer).
-2. **Voiceover:** ElevenLabs, house voice James – Australian, read deadpan. Scenes are cued to the VO's silences.
+2. **Voiceover:** ElevenLabs voice Brucey – Classic Aussie Bloke (voice_id XhFOpLwnwwb2q0fyeuXf), read dry and cheeky. This replaces the house voice James for this reel only. Scenes are cued to the VO's silences.
 3. **Music:** a Runway instrumental, punchier than the usual architectural bed (about 120 BPM, driving drums and bass, with a drop-out for the stamp). Kept at least 6 dB under the voice.
 4. **Props:** source the public-domain Roman sewer engraving, cleaning illustration and tradesman illustration, and check each licence.
 5. **Build** as a HyperFrames (HTML/GSAP) composition at 1080×1920, because the current make_reel.py can't do kinetic type. Then render the MP4 and a cover frame.
