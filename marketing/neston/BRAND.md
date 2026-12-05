@@ -65,6 +65,14 @@ Technical, precise, calm, architectural. Like an experienced hydraulic or plumbi
 - **Email/SMS:** Spam Act 2003, so consent is required, the sender must be identified, and there must be a working unsubscribe. Applies to B2B email too.
 - **Channel rule:** in Phase 1, no consumer-facing discounts or direct-buy pushes.
 
+## Imagery rule: lifestyle first (owner, 5 Dec 2026)
+The owner wants **more lifestyle images**. Don't keep posting product-only shots in posts and reels.
+- **Posts:** lead with an installed or lifestyle photo, i.e. the drain in a real shower, bathroom, entry, balcony or pool surround. A product-only shot (a cut-out kit on white) can appear at most once per week's set, and only when the post is about a product detail.
+- **Reels:** most scenes (at least 2 in 3) show the drain installed. Every shot is **full-screen** (1080×1920, cropped to fill). No cut-out product on a white band, no blurred copy of the photo filling the space around it, no "image on a screen" look. Use one product close-up only when the voiceover is about a detail, e.g. the 3mm bars.
+- **Logo:** large (about 400 px wide in the reel), white with a soft shadow, or ink on clearly light shots. It must be easy to read on every frame.
+- **Sources:** the installed and lifestyle photos on neston.com.au first, e.g. drains in tiled showers, the sliding-door entry, pool surrounds and paving runs. Still don't use obvious renders, e.g. the 330mm grate and pit cut-out.
+- **Running short?** If there aren't enough installed photos for a range, say so in the week's posting doc and ask the owner for project photos, e.g. from installs or Bathroom Deals. Don't fall back to a full week of product shots.
+
 ## Social media platforms
 Neston uses **LinkedIn, Facebook and Instagram** only.
 

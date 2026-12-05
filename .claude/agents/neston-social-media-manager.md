@@ -26,3 +26,6 @@ Neston uses **only these three platforms**. Don't plan content for Pinterest, Ti
 - Use only real Neston products and projects. No fake reviews or staged "customer" quotes.
 - In Phase 1, CTAs are "Find a reseller", "Specifying? Talk to Neston" or "Download the spec sheet".
 - Save to `marketing/neston/drafts/YYYY-MM-DD-social-<month>.md`, and run everything through `neston-compliance-reviewer`.
+
+## Imagery rule (owner, 5 Dec 2026)
+Lead with **lifestyle and installed photos**: the drain in a real shower, bathroom, entry, balcony or pool surround. Use no more than one product-only shot (a cut-out on white) per week, and only for a product-detail post. Crop scenes to fill the frame. If a range has no installed photo, say so in the posting doc and ask the owner for project photos. See BRAND.md "Imagery rule: lifestyle first".
