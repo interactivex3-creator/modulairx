@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-08",
   "schedule": [
     {
       "day": "Monday",
@@ -10,10 +10,10 @@
         "neston-marketing-lead",
         "neston-chat-optimiser"
       ],
-      "next": "2026-12-07",
+      "next": "2026-12-14",
       "connectors_ok": false,
-      "connector_note": "Search Console, Gmail, Google Drive and Netlify worked. Two Minute Reports plan is cancelled, so no Google Business Profile numbers this week.",
-      "last_run": "2026-11-30",
+      "connector_note": "Search Console, Gmail, Google Drive and Netlify worked. Two Minute Reports plan is still cancelled, so no Google Business Profile numbers this week.",
+      "last_run": "2026-12-07",
       "last_status": "ok"
     },
     {
@@ -39,11 +39,11 @@
   "waiting": [
     {
       "priority": "high",
-      "text": "Request indexing for the 2 new Journal posts",
-      "why": "Custom Length Linear Shower Drains (29 Nov) and Wedge Wire Drains Explained (5 Dec) are live.",
-      "how": "Search Console › URL inspection › paste each URL › Request indexing.",
+      "text": "Request indexing for Wedge Wire Drains Explained",
+      "why": "Published 5 Dec; Search Console still says the URL is unknown to Google. (The 29 Nov Custom Length post is already indexed.)",
+      "how": "Search Console › URL inspection › paste the URL › Request indexing.",
       "link": "https://neston.com.au/wedge-wire-drains-explained/",
-      "due": "2026-12-07"
+      "due": "2026-12-09"
     },
     {
       "priority": "high",
@@ -52,14 +52,6 @@
       "why": "2 LinkedIn, 2 Facebook + Instagram posts and the reel (Thu 7 pm on Meta, Tue 8 am on LinkedIn). The 2 Google posts go up on Tue 8 and Fri 11 Dec.",
       "how": "Open \"Posts to publish (7–13 Dec)\" in the week folder and follow the steps for each platform.",
       "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
-    },
-    {
-      "priority": "high",
-      "text": "Fix the 52mm outlet on /outdoor-drains/ (DN100 or DN80)",
-      "due": "2026-12-07",
-      "why": "The page table and outlet FAQ still say DN80 only. The reel, LinkedIn caption and new article say DN100 or DN80, as the product pages do.",
-      "how": "Edit the at-a-glance table cell and the outlet FAQ on /outdoor-drains/, or ask Claude for the exact lines.",
-      "link": "https://neston.com.au/outdoor-drains/"
     },
     {
       "priority": "medium",
@@ -75,14 +67,6 @@
       "why": "/finishes/ says \"coming soon\" but the bronze products are live in WooCommerce. This week's Google post follows /finishes/.",
       "how": "Tell Claude, or update /finishes/.",
       "link": "https://neston.com.au/finishes/"
-    },
-    {
-      "priority": "medium",
-      "text": "Post the 2 Google Business Profile updates (Tue 1 and Fri 4 Dec)",
-      "why": "Google posts aren't scheduled through Meta, so they go up on the day.",
-      "how": "business.google.com › Add update › photo gbp-N.jpg › paste the text › Learn more › link › Post. Text is in the Week of 30 Nov posting doc.",
-      "link": "https://docs.google.com/document/d/15PguhKkKESiq-wbmCpylxfz0cJerFB26GvI4VWsoCB4/edit",
-      "due": "2026-12-01"
     },
     {
       "priority": "medium",
@@ -173,15 +157,7 @@
       "text": "Renew Two Minute Reports (or choose another Google Business Profile data source)",
       "why": "The plan shows as cancelled, so the weekly report has no Google profile views, clicks or calls.",
       "how": "Two Minute Reports › Billing › reactivate the plan, or tell Claude which other tool to use.",
-      "due": "2026-12-07"
-    },
-    {
-      "priority": "medium",
-      "text": "Request a recrawl of the Building Entries post",
-      "why": "No search impressions since 21 Nov, although it is still indexed and had 8 clicks the week before.",
-      "how": "Search Console › URL inspection › paste the URL › Request indexing.",
-      "link": "https://neston.com.au/zero-threshold-drain-building-entries/",
-      "due": "2026-12-02"
+      "due": "2026-12-14"
     },
     {
       "priority": "medium",
@@ -286,8 +262,8 @@
       "title": "Marketing Lead",
       "role": "Plans campaigns and the calendar, coordinates the team, and runs the 2027 direct-launch plan. Reseller-first until then.",
       "status": "active",
-      "last_update": "2026-11-30",
-      "next_run": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_run": "2026-12-14",
       "face": {
         "skin": "#F1C7A3",
         "hair": "#2B1E16",
@@ -297,6 +273,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-07",
+          "text": "Priorities: watch the search dip, close overdue site fixes, keep building the specifier/trade funnel"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Briefed Wednesday: new Journal article on custom drain manufacturing, 2 LinkedIn, 2 Facebook/Instagram and 2 Google posts for 14-20 Dec"
+        },
         {
           "date": "2026-11-30",
           "text": "Priorities: more clicks from pages with high impressions, fix 2 search issues, a timber deck detail and Kevin lead capture"
@@ -312,14 +296,6 @@
         {
           "date": "2026-11-23",
           "text": "Weekly plan for 30 Nov–6 Dec: where-to-buy, Google profile basics, better titles on 2 posts; brief for a custom-length linear drains article"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Set this week's 3 priorities: indexing fixes, more clicks from pages that already rank, Google Profile basics"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Briefed Wednesday: Journal article on shower outlet sizes (DN40–DN100), 2 LinkedIn, 2 Facebook/Instagram and 2 Google posts"
         }
       ]
     },
@@ -419,8 +395,8 @@
       "title": "Analytics Reporter",
       "role": "Reports from Search Console, GA4, Google Business Profile, diib and Kevin chat summaries. Read only.",
       "status": "active",
-      "last_update": "2026-11-30",
-      "next_run": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_run": "2026-12-14",
       "face": {
         "skin": "#8D5A3B",
         "hair": "#141414",
@@ -430,6 +406,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-07",
+          "text": "Weekly report 30 Nov-6 Dec: search clicks 11 (from 17), impressions 692 (from 932), avg position 13.3 (from 9.1) - watch, small numbers"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Shower Drain Outlet Sizes page lost most impressions (241 to 60); Building Entries post regained impressions (9, first since 21 Nov)"
+        },
         {
           "date": "2026-11-30",
           "text": "Weekly report 23–29 Nov: search clicks 15 (from 23), impressions 799 (flat), avg position 9.1"
@@ -445,14 +429,6 @@
         {
           "date": "2026-11-30",
           "text": "Google Profile not reported: the Two Minute Reports plan is cancelled"
-        },
-        {
-          "date": "2026-11-23",
-          "text": "Weekly report 16–22 Nov: search clicks 20 (from 14), avg position 8.6; all 7 key pages indexed; Google profile 9 views, 0 clicks"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Weekly report: 13 Search clicks (up from 9), 700 impressions, avg position 9.6"
         }
       ]
     },
@@ -733,8 +709,8 @@
       "title": "Chat Optimiser (for Kevin)",
       "role": "Reviews Kevin's chats, finds missed answers and lost leads, and proposes knowledge-base updates. Never edits Kevin itself.",
       "status": "active",
-      "last_update": "2026-11-30",
-      "next_run": "2026-12-07",
+      "last_update": "2026-12-07",
+      "next_run": "2026-12-14",
       "face": {
         "skin": "#E8B894",
         "hair": "#C9A15B",
@@ -744,6 +720,10 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-07",
+          "text": "Kevin review: zero chat sessions this week (log table empty, not broken); no new proposals, 3 from 30 Nov still await approval"
+        },
         {
           "date": "2026-11-30",
           "text": "Kevin review: 1 chat asking for a timber deck drain detail; need not met and no contact details taken"
@@ -768,6 +748,34 @@
     }
   ],
   "latest": [
+    {
+      "date": "2026-12-08",
+      "type": "Website",
+      "title": "Outdoor Drains page: 52mm kits now show DN100 or DN80",
+      "url": "https://neston.com.au/outdoor-drains/",
+      "by": "neston-product-copywriter"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Weekly report",
+      "title": "Weekly report: 30 Nov-6 Dec",
+      "url": "https://docs.google.com/document/d/1jDqMILJGHem8JGQA9xUHXaI3bprGsKRdTznonT3O_Vs/edit",
+      "by": "neston-analytics-reporter"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Kevin review",
+      "title": "Kevin review: week to 7 Dec",
+      "url": "https://docs.google.com/document/d/1AaQce_sJMz-SNJ0bNlSG51DvBk-EQ47J0WwR1f7B2fo/edit",
+      "by": "neston-chat-optimiser"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Weekly plan",
+      "title": "Weekly plan: content for 14-20 Dec",
+      "url": "https://docs.google.com/document/d/1xvCT31kxhxPfPAnX8ofULlel7g6iFG5gFS9Nxm7j21g/edit",
+      "by": "neston-marketing-lead"
+    },
     {
       "date": "2026-12-05",
       "type": "Journal post",
@@ -802,55 +810,6 @@
       "title": "Reel: how a wedge wire grate works",
       "url": "https://drive.google.com/file/d/1rrHv68nRRwQhm2svhxymvDdwrvjvacrk/view",
       "by": "neston-video-creator"
-    },
-    {
-      "date": "2026-12-02",
-      "type": "Weekly content",
-      "title": "Week of 7 Dec: posts, images, reel and posting steps",
-      "url": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC",
-      "by": "neston-social-media-manager"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "Weekly report",
-      "title": "Weekly report: 23–29 Nov",
-      "url": "https://docs.google.com/document/d/1ngjAZDDWxuLPGt5RL86ayjyKfJZ3WkIQjGErxv_M9Yk/edit",
-      "by": "neston-analytics-reporter"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "Kevin review",
-      "title": "Kevin review: week to 30 Nov",
-      "url": "https://docs.google.com/document/d/1mL8nJCRl3pjLNfol-j4aaMf-IX89XgLY7u5mlkIc_xw/edit",
-      "by": "neston-chat-optimiser"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "Weekly plan",
-      "title": "Weekly plan: content for 7–13 Dec",
-      "url": "https://docs.google.com/document/d/1AfYWLpnJdYfF0gLlxvGy3ivj1bG3Yb7WmDUakLTX6kU/edit",
-      "by": "neston-marketing-lead"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "Journal post",
-      "title": "Custom Length Linear Shower Drains: When to Cut a Kit and When to Order a Custom Drain",
-      "url": "https://neston.com.au/custom-length-linear-shower-drain/",
-      "by": "neston-seo-content-writer"
-    },
-    {
-      "date": "2026-11-29",
-      "type": "Product pages",
-      "title": "New copy live on 4 product pages and the square tile insert page",
-      "url": "https://neston.com.au/square-tile-insert-grates/",
-      "by": "neston-product-copywriter"
-    },
-    {
-      "date": "2026-11-27",
-      "type": "Week folder",
-      "title": "Posts, reel and drafts for 30 Nov–6 Dec",
-      "url": "https://drive.google.com/drive/folders/16JKtklLbxnpRRqpf6d4ZQLWiqS7dL2wa",
-      "by": "neston-social-media-manager"
     }
   ]
 }
