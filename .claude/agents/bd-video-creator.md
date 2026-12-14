@@ -84,3 +84,10 @@ Bathroom Deals has a YouTube channel: **https://www.youtube.com/@bathroomdealsau
 - **Description** (2–4 lines): what it is, the price(s), a full https link to the product or category page, and 3–5 hashtags. Same compliance rules as the caption, and no location.
 - **Steps:** studio.youtube.com (signed in to @bathroomdealsau) › **Create › Upload videos** › choose `reel-1.mp4` › paste the title and description › Thumbnail: upload `reel-1-cover.jpg` if offered › Audience: "No, it's not made for kids" › Visibility: **Schedule** for the same day and time as the Facebook/Instagram reel (Fri 7:30 pm Brisbane) › Schedule.
 - The reel is 9:16 and under 60 seconds, so YouTube makes it a Short automatically.
+
+## Lifestyle shots in every reel (owner, 14 Dec 2026)
+Every reel must include real photos of products **installed in a bathroom or kitchen**, not only white-background cut-outs.
+- Open on an installed/lifestyle shot (the hook), then alternate: product cut-out → an installed photo in the same finish.
+- Search the media library first (`/wp-json/wp/v2/media?search=<range>`); file names with "scene", "lifestyle", "tiled-wall", "in-bathroom" are installed shots.
+- If the featured product has no installed photo, use real installed photos of **matching products from the same range and finish** (e.g. Lucito shower shelf on a tiled wall for a Lucito soap dish), and word the voiceover so it doesn't claim the installed item is the featured product ("part of the Lucito range, so it matches…").
+- Never generate or AI-edit a product into a room. Flag "no installed photo" in the hand-off so the owner can supply one.
