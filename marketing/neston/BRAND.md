@@ -15,7 +15,7 @@ Every Neston marketing agent reads this file before it starts. If something here
 - **Certifications:** the site header says "WaterMark approved". Quote a WaterMark licence number or a specific product's certification **only** from the product data or a technical document. Licence number: **TBC**.
 - **Warranty:** **TBC.** Don't state any warranty length or terms until the team confirms them.
 - **Location:** Scarborough, QLD. Supplying projects across Australia.
-- **Contact:** 0481 080 060 · info@neston.com.au · Mon–Fri 8:00–18:00, Sat 8:00–16:00, Sun closed.
+- **Contact:** 07 3186 5715 (changed from 0481 080 060 on 17 Dec 2026) · info@neston.com.au · Mon–Fri 8:00–18:00, Sat 8:00–16:00, Sun closed.
 - **Chat assistant:** "Kevin" (Neston Chat plugin) answers simple product questions from a knowledge file and the live WooCommerce catalogue and hands everything else to the team. Weekly summaries are emailed.
 
 ## Sales model and channel phases (important)
