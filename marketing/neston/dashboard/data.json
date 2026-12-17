@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-16",
   "schedule": [
     {
       "day": "Monday",
@@ -10,10 +10,10 @@
         "neston-marketing-lead",
         "neston-chat-optimiser"
       ],
-      "next": "2026-12-14",
+      "next": "2026-12-21",
       "connectors_ok": false,
-      "connector_note": "Search Console, Gmail, Google Drive and Netlify worked. Two Minute Reports plan is still cancelled, so no Google Business Profile numbers this week.",
-      "last_run": "2026-12-07",
+      "connector_note": "Search Console, Gmail, Google Drive and Netlify worked. Two Minute Reports plan is still cancelled, so no Google Business Profile numbers this week (3rd week running).",
+      "last_run": "2026-12-14",
       "last_status": "ok"
     },
     {
@@ -29,29 +29,82 @@
         "neston-product-copywriter",
         "neston-compliance-reviewer"
       ],
-      "next": "2026-12-09",
+      "next": "2026-12-23",
       "connectors_ok": false,
-      "connector_note": "WordPress, Google Drive, Runway and Netlify worked. ElevenLabs did not connect, so the voiceover was made through Runway with the same house voice.",
-      "last_run": "2026-12-02",
+      "connector_note": "WordPress, Google Drive and Runway worked, including the reel and spec-sheet PDF uploads. ElevenLabs did not connect (needs the user to sign in), so the voiceover was made through Runway's ElevenLabs route with the same house voice; Runway's music model also fell back from eleven-music-v2.5 to lyria-3-clip this run due to a workspace credit shortfall.",
+      "last_run": "2026-12-16",
       "last_status": "ok"
     }
   ],
   "waiting": [
     {
       "priority": "high",
-      "text": "Request indexing for Wedge Wire Drains Explained",
-      "why": "Published 5 Dec; Search Console still says the URL is unknown to Google. (The 29 Nov Custom Length post is already indexed.)",
-      "how": "Search Console › URL inspection › paste the URL › Request indexing.",
-      "link": "https://neston.com.au/wedge-wire-drains-explained/",
-      "due": "2026-12-09"
+      "text": "Schedule the posts and reel for 21-27 Dec",
+      "due": "2026-12-20",
+      "why": "2 LinkedIn, 2 Facebook + Instagram posts, 2 Google posts and the reel (Facebook/Instagram Thu 24 Dec 7pm, LinkedIn Tue 22 Dec 8am) are drafted for the Christmas week.",
+      "how": "Open \"Posts to publish (21-27 Dec)\" in the week folder and follow the steps for each platform.",
+      "link": "https://docs.google.com/document/d/1I_Q1Y-ROvbiDaFzWOnRXEZ85oI7NphWltOru7SB7j1Q/edit"
+    },
+    {
+      "priority": "medium",
+      "text": "Review and publish the new Journal draft: Finishes on Neston Linear and Wedge Wire Drains",
+      "due": "2026-12-23",
+      "why": "Covers where the 5 PVD finishes are really available (tile insert and square ranges only - the wedge wire/outdoor range turned out to be stainless-only) and flags brushed bronze's \"coming soon\" status rather than asserting it.",
+      "how": "Open the draft in wp-admin, check it against the catalogue findings below, then publish.",
+      "link": "https://neston.com.au/?p=439"
+    },
+    {
+      "priority": "medium",
+      "text": "Approve the spec sheet: Heel-Proof Outdoor Wedge Wire Linear Drain",
+      "due": "2026-12-23",
+      "why": "One page in the house style, built around the outdoor/pedestrian application of the 24mm and 52mm wedge wire kits. 7 items are TBC. It overlaps with the existing Linear Wedge Wire Drain Kits sheet (same two products, different framing) - decide if both are needed.",
+      "how": "Check the PDF and the notes doc in the spec sheets folder, then say whether it can go on /technical-documents/ or to resellers.",
+      "link": "https://docs.google.com/document/d/1EixCxiTlruYhyBQt4O9sRxp7aQdZZuk6yHOr3oXw2dc/edit"
+    },
+    {
+      "priority": "medium",
+      "text": "Correct BRAND.md's finish claim: the outdoor/wedge wire range isn't in 5 PVD finishes",
+      "why": "BRAND.md's proof point and Imagery rule both describe the outdoor/wedge wire range as having 5 PVD finish options. Four checks this run against live WooCommerce data confirm the 24mm/52mm Linear Wedge Wire Drain kits, the 330mm grate and the 200mm square wedge wire floor waste are brushed 316 stainless steel only. This is why this week's \"matte black outdoor wedge wire, pool surround\" brief had to be substituted with the real finish.",
+      "how": "Tell Claude to update BRAND.md's proof point 2 and the Imagery rule section to scope the 5 finishes to the linear tile insert and square ranges only, so future weekly plans don't brief a finish this range doesn't stock."
     },
     {
       "priority": "high",
-      "text": "Schedule the posts and reel for 7–13 Dec",
-      "due": "2026-12-06",
-      "why": "2 LinkedIn, 2 Facebook + Instagram posts and the reel (Thu 7 pm on Meta, Tue 8 am on LinkedIn). The 2 Google posts go up on Tue 8 and Fri 11 Dec.",
-      "how": "Open \"Posts to publish (7–13 Dec)\" in the week folder and follow the steps for each platform.",
-      "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+      "text": "Schedule the posts and reel for 14-20 Dec",
+      "due": "2026-12-13",
+      "why": "2 LinkedIn, 2 Facebook + Instagram posts, 2 Google posts and the reel (Thu 7pm on Meta, Tue 8am on LinkedIn).",
+      "how": "Open \"Posts to publish (14-20 Dec)\" in the week folder and follow the steps for each platform.",
+      "link": "https://docs.google.com/document/d/1b4WzkZ2lcAjiz_0gZt3kI7af1dZk66zrZQQB3hJa_bo/edit"
+    },
+    {
+      "priority": "medium",
+      "text": "Add this week's reel to the Drive week folder",
+      "due": "2026-12-14",
+      "why": "reel-1.mp4 and reel-1-cover.jpg were sent to you directly in chat; the Drive connector could not carry a file this large this run.",
+      "how": "Drag both files into the \"Week of 14 Dec 2026\" Drive folder yourself.",
+      "link": "https://drive.google.com/drive/folders/1iXucEl36qQttU1pSnV3hC19RYCn9LuRO"
+    },
+    {
+      "priority": "medium",
+      "text": "Review and publish the new Journal draft: Custom Stainless Steel Drains",
+      "why": "Draft explains how Neston fabricates non-standard drains for specifiers and builders; lead time is marked TBC.",
+      "how": "Open the draft in wp-admin, check it, then publish.",
+      "link": "https://neston.com.au/?p=438",
+      "due": "2026-12-16"
+    },
+    {
+      "priority": "medium",
+      "text": "Approve the spec sheet: 120x120mm Square Tile Insert Waste and Square Max",
+      "why": "One page in the house style. 6 items are TBC, including a placeholder-looking 1.0kg weight and no live DN40 SKU for Square Max.",
+      "how": "Check the PDF and the notes doc, confirm the TBC items, then say whether it can go on /technical-documents/.",
+      "link": "https://docs.google.com/document/d/1APjZgcvwP0LN94oV-YA9DVwnGvxV2Az5ltsu-t2rGeU/edit",
+      "due": "2026-12-16"
+    },
+    {
+      "priority": "low",
+      "text": "Fix a product photo mismatch: wedge wire 1000mm kit page shows the 2000mm kit",
+      "why": "Found while drafting new copy for this page - the main product image depicts the wrong kit length. A second, separate mismatch was found 16 Dec: the bronze 1000mm tile insert kit page shows the 1200mm kit's photo.",
+      "how": "Swap in genuine 1000mm product photos on both pages, or relabel the existing ones.",
+      "link": "https://neston.com.au/product/linear-wedge-wire-drain-brushed-stainless-steel-kit-1000mm/"
     },
     {
       "priority": "medium",
@@ -64,8 +117,8 @@
     {
       "priority": "low",
       "text": "Confirm whether brushed bronze is available now",
-      "why": "/finishes/ says \"coming soon\" but the bronze products are live in WooCommerce. This week's Google post follows /finishes/.",
-      "how": "Tell Claude, or update /finishes/.",
+      "why": "/finishes/ says \"coming soon\" but the bronze products are live in WooCommerce. The 16 Dec run's new finishes article, both Google posts and the new product copy for the two bronze pages all had to caveat or withhold this; it affects more content each week it stays unresolved.",
+      "how": "Tell Claude, or update /finishes/ and the WooCommerce \"Coming soon\" tag to match.",
       "link": "https://neston.com.au/finishes/"
     },
     {
@@ -182,76 +235,75 @@
     }
   ],
   "calendar": {
-    "week_of": "2026-12-07",
-    "note": "Week of 7 Dec: last full content week before the Christmas slowdown. Schedule LinkedIn, Facebook, Instagram and the reel; the 2 Google posts go up on the day. Fix the 52mm outlet wording on /outdoor-drains/ before the reel goes out.",
+    "week_of": "2026-12-21",
     "items": [
       {
-        "date": "2026-12-07",
+        "date": "2026-12-21",
         "time": "8:13 am",
         "kind": "run",
         "what": "Monday run: weekly report and plan"
       },
       {
-        "date": "2026-12-07",
-        "time": "12:00 pm",
-        "kind": "linkedin",
-        "what": "LinkedIn post 1: 316 vs 304 for coastal and pool projects",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
-      },
-      {
-        "date": "2026-12-08",
+        "date": "2026-12-21",
         "time": "8:00 am",
-        "kind": "reel",
-        "what": "Reel on LinkedIn: how a wedge wire grate works",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+        "kind": "linkedin",
+        "what": "LinkedIn post 1: what AS 1428.1 and AS 4586 slip resistance mean for a drain grate finish",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
       },
       {
-        "date": "2026-12-08",
+        "date": "2026-12-21",
         "time": "10:00 am",
         "kind": "google",
-        "what": "Google post: matched finishes across the range",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+        "what": "Google post: specification documents and support available over the break",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-22",
+        "time": "8:00 am",
+        "kind": "reel",
+        "what": "Reel on LinkedIn: Cut to Fit (Linear Tile Insert Drain, installed)",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
+      },
+      {
+        "date": "2026-12-22",
+        "time": "12:00 pm",
+        "kind": "facebook",
+        "what": "Facebook + Instagram post: Linear Wedge Wire Drain at a pool surround",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "8:00 am",
+        "kind": "linkedin",
+        "what": "LinkedIn post 2: what to send Neston for a drainage schedule",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
+      },
+      {
+        "date": "2026-12-23",
         "time": "2:37 pm",
         "kind": "run",
         "what": "Wednesday run: Journal article draft, Google, LinkedIn, Facebook and Instagram posts, 1 reel, 1 spec sheet, compliance check"
       },
       {
-        "date": "2026-12-09",
-        "time": "7:00 pm",
-        "kind": "facebook",
-        "what": "Facebook + Instagram post: matte black 1200mm tile insert drain",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
-      },
-      {
-        "date": "2026-12-10",
-        "time": "8:00 am",
-        "kind": "linkedin",
-        "what": "LinkedIn post 2: when a kit won't do (custom drains)",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
-      },
-      {
-        "date": "2026-12-10",
+        "date": "2026-12-24",
         "time": "7:00 pm",
         "kind": "reel",
-        "what": "Reel on Facebook + Instagram: how a wedge wire grate works",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+        "what": "Reel on Facebook + Instagram: Cut to Fit (Linear Tile Insert Drain, installed)",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-26",
         "time": "10:00 am",
         "kind": "google",
-        "what": "Google post: stock Neston drains (reseller network)",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+        "what": "Google post: how to become a Neston reseller",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
       },
       {
-        "date": "2026-12-12",
-        "time": "9:00 am",
+        "date": "2026-12-26",
+        "time": "12:00 pm",
         "kind": "facebook",
-        "what": "Facebook + Instagram post: 330 x 330mm grate for RELN 300 pits",
-        "link": "https://drive.google.com/drive/folders/1KwUfYm4zpSjiS5jfaWgnyH49O8HCabFC"
+        "what": "Facebook + Instagram post: brushed brass Square Tile Insert Grate in a small ensuite",
+        "link": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo"
       }
     ]
   },
@@ -262,8 +314,8 @@
       "title": "Marketing Lead",
       "role": "Plans campaigns and the calendar, coordinates the team, and runs the 2027 direct-launch plan. Reseller-first until then.",
       "status": "active",
-      "last_update": "2026-12-07",
-      "next_run": "2026-12-14",
+      "last_update": "2026-12-14",
+      "next_run": "2026-12-21",
       "face": {
         "skin": "#F1C7A3",
         "hair": "#2B1E16",
@@ -273,6 +325,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-14",
+          "text": "Priorities: close the GBP and reseller-enquiry data gaps, clear the approval backlog, start a reseller/specifier push outside QLD"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Briefed Wednesday: new Journal article on drain finishes/colour, 2 LinkedIn, 2 Facebook/Instagram and 2 Google posts for 21-27 Dec"
+        },
         {
           "date": "2026-12-07",
           "text": "Priorities: watch the search dip, close overdue site fixes, keep building the specifier/trade funnel"
@@ -288,14 +348,6 @@
         {
           "date": "2026-11-30",
           "text": "Briefed Wednesday: Wedge Wire Drains Explained article, 2 LinkedIn, 2 Facebook/Instagram and 2 Google posts for 7–13 Dec"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Picked 5 product pages to rewrite and a specifier note and deck detail to draft"
-        },
-        {
-          "date": "2026-11-23",
-          "text": "Weekly plan for 30 Nov–6 Dec: where-to-buy, Google profile basics, better titles on 2 posts; brief for a custom-length linear drains article"
         }
       ]
     },
@@ -305,8 +357,8 @@
       "title": "SEO Content Writer",
       "role": "Technical Journal guides (zero-threshold, NCC 2022, 316 vs 304, falls and outlets) and on-page and technical SEO. Saves drafts only.",
       "status": "active",
-      "last_update": "2026-12-05",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#E8B894",
         "hair": "#6B4226",
@@ -316,6 +368,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "WordPress draft: \"Finishes on Neston Linear and Wedge Wire Drains\" (about 1,220 words, SEO title and meta set, 5 installed photos) - corrected the brief's assumption that the wedge wire range comes in 5 finishes; it's stainless only"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "WordPress draft: \"Custom Stainless Steel Drains: How Neston Designs and Fabricates Non-Standard Drains\" (about 1,220 words, SEO title and meta set, 4 installed photos)"
+        },
         {
           "date": "2026-12-05",
           "text": "Published: Wedge Wire Drains Explained, with 4 photos (owner approved)"
@@ -331,18 +391,6 @@
         {
           "date": "2026-11-27",
           "text": "Updated the custom-length draft after owner feedback: the outlet can sit anywhere (often central), and corners are available for the 52mm wedge wire drain"
-        },
-        {
-          "date": "2026-11-27",
-          "text": "WordPress draft: \"Custom Length Linear Shower Drains: When to Cut a Kit and When to Order a Custom Drain\" (about 1,330 words, SEO title and meta set)"
-        },
-        {
-          "date": "2026-11-21",
-          "text": "Published \"Shower Drain Outlet Sizes in Australia: DN40, DN80 or DN100?\""
-        },
-        {
-          "date": "2026-11-21",
-          "text": "Owner requested re-indexing of Outdoor Linear Drains in Search Console"
         }
       ]
     },
@@ -352,8 +400,8 @@
       "title": "Local SEO & Google Profile Manager",
       "role": "Google Business Profile, reviews, directories and consistent business details. Drafts only; the owner posts.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#C68E6A",
         "hair": "#1E1E1E",
@@ -363,6 +411,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "2 Google posts for 21 and 26 Dec: specification documents over the break, and how to become a Neston reseller"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "2 Google posts for 15 and 18 Dec: the new custom-drains Journal guide, and WaterMark-approved / Queensland-based"
+        },
         {
           "date": "2026-12-02",
           "text": "2 Google posts for 8 and 11 Dec: matched finishes, and stocking Neston drains."
@@ -378,14 +434,6 @@
         {
           "date": "2026-11-27",
           "text": "Owner added the square logo and 3 services (specification support, custom drains, reseller supply) to the Google profile"
-        },
-        {
-          "date": "2026-11-27",
-          "text": "Owner posted both Google posts (24 and 27 Nov)"
-        },
-        {
-          "date": "2026-11-21",
-          "text": "WordPress author name changed to Neston Architectural Drains on all Journal posts"
         }
       ]
     },
@@ -395,8 +443,8 @@
       "title": "Analytics Reporter",
       "role": "Reports from Search Console, GA4, Google Business Profile, diib and Kevin chat summaries. Read only.",
       "status": "active",
-      "last_update": "2026-12-07",
-      "next_run": "2026-12-14",
+      "last_update": "2026-12-14",
+      "next_run": "2026-12-21",
       "face": {
         "skin": "#8D5A3B",
         "hair": "#141414",
@@ -406,6 +454,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-14",
+          "text": "Weekly report 6-12 Dec: search clicks 11 (from 15), impressions 832 (from 953) - softer, small numbers and GSC's usual data lag; GBP not reported again (plan cancelled, 3rd week)"
+        },
+        {
+          "date": "2026-12-14",
+          "text": "Finish/colour queries (coloured wedgewire grates, brass, bronze, gun metal) got impressions with no page - flagged for a new Journal article"
+        },
         {
           "date": "2026-12-07",
           "text": "Weekly report 30 Nov-6 Dec: search clicks 11 (from 17), impressions 692 (from 932), avg position 13.3 (from 9.1) - watch, small numbers"
@@ -421,14 +477,6 @@
         {
           "date": "2026-11-30",
           "text": "Indexing: 19 of 20 pages indexed, including the new custom-length post; Outdoor Linear Drains has a canonical issue"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Found the building entries post has had no search impressions since 21 Nov (still indexed)"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Google Profile not reported: the Two Minute Reports plan is cancelled"
         }
       ]
     },
@@ -438,8 +486,8 @@
       "title": "Compliance Reviewer",
       "role": "Last check on everything external: Australian Consumer Law, NCC/AS and WaterMark claims, pricing, Spam Act, channel rules.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#B07A55",
         "hair": "#141414",
@@ -449,6 +497,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "Reviewed the article, 6 posts, the reel, product copy and spec sheet: 3 FIX applied (a finish-availability wording issue repeated across the article, the Google posts and the product copy), nothing on hold"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Reviewed the article, 6 posts, the reel, product copy and spec sheet: all PASS, 2 minor fixes applied (a GBP link slug, a softened Queensland claim), nothing on hold"
+        },
         {
           "date": "2026-12-02",
           "text": "Reviewed the article, posts, reel, product copy and spec sheet: all FIX, edits applied, nothing on hold."
@@ -464,10 +520,6 @@
         {
           "date": "2026-11-18",
           "text": "Flagged the NCC 2022 wording on the 52mm wedge wire page for a reword"
-        },
-        {
-          "date": "2026-11-15",
-          "text": "Flagged the old Google description's \"every product WaterMark-certified\" claim"
         }
       ]
     },
@@ -477,8 +529,8 @@
       "title": "Product Copywriter",
       "role": "WooCommerce product and category copy, spec tables by model, finish and outlet, alt text. Never changes prices.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#F6D2B8",
         "hair": "#C9A15B",
@@ -488,6 +540,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "Draft copy for 5 product pages (52mm wedge wire 1000mm, brass/bronze/black/brushed-bronze tile insert kits) - doc only; flagged a second photo mismatch (bronze 1000mm page shows the 1200mm kit) and the bronze \"Coming soon\" tag"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Draft copy for 5 product pages (200mm floor waste, brass 1200mm, 330mm grate, wedge wire 1000mm, gun metal square) - doc only; flagged a product image mismatch on the wedge wire 1000mm page"
+        },
         {
           "date": "2026-12-02",
           "text": "New copy for the 330mm grate and gun metal square grate, plus brass 1200mm meta. 2 pages skipped (copy already live)."
@@ -503,10 +563,6 @@
         {
           "date": "2026-11-21",
           "text": "New copy live on 6 product pages; 52mm kits now offer DN100 or DN80 outlets"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Drafted new copy for 5 product pages: 200mm floor waste, 2 wedge wire kits, 2 1200mm tile insert kits (doc only)"
         }
       ]
     },
@@ -552,8 +608,8 @@
       "title": "Spec Sheet Designer",
       "role": "Spec sheets, install guides, finish cards, brochures and price-list PDFs, made in Canva or Moda.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#F6D2B8",
         "hair": "#141414",
@@ -563,6 +619,14 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "Spec sheet: Heel-Proof Outdoor Wedge Wire Linear Drain (backlog item 4; 7 items TBC, for approval)"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Spec sheet: 120x120mm Square Tile Insert Waste and Square Max (6 items TBC, for approval)"
+        },
         {
           "date": "2026-12-02",
           "text": "Spec sheet: Linear Wedge Wire Drain Kits, 24 and 52 mm deep (10 items TBC)."
@@ -587,8 +651,8 @@
       "title": "Video Creator",
       "role": "One reel a week for Facebook, Instagram and LinkedIn: real product photos, an Australian voiceover and music, with the Neston logo on every frame. Never posts.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#E0AC84",
         "hair": "#2B1E16",
@@ -598,6 +662,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "Reel: Cut to Fit - Linear Tile Insert Drain, installed (25.0s, James voiceover via Runway, lyria-3-clip music, logo on every frame, 2.5MB) - built in genuine HyperFrames"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Reel: Five Finishes, One System (27s, James voiceover via Runway, music, logo on every frame) - sent to the owner directly; Drive upload blocked by a file-size limit this session"
+        },
         {
           "date": "2026-12-02",
           "text": "Reel: how a wedge wire grate works (22.7 s, voiceover and music, logo on every frame)."
@@ -613,14 +685,6 @@
         {
           "date": "2026-11-27",
           "text": "Owner posted the Square Tile Insert vs Square Max reel on LinkedIn, Facebook and Instagram"
-        },
-        {
-          "date": "2026-11-21",
-          "text": "Owner scheduled the 23–29 Nov LinkedIn, Facebook and Instagram posts and the reel"
-        },
-        {
-          "date": "2026-11-19",
-          "text": "Reel for 23–29 Nov: new ending, with a brass square insert in a real tiled floor and a large logo"
         }
       ]
     },
@@ -630,8 +694,8 @@
       "title": "Social Media Manager",
       "role": "LinkedIn for specifiers and trade, plus Facebook and Instagram for design and local trades. Posts, carousels, reel scripts. Never posts itself.",
       "status": "active",
-      "last_update": "2026-12-02",
-      "next_run": "2026-12-09",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#C68E6A",
         "hair": "#2B1E16",
@@ -641,6 +705,14 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "2 LinkedIn and 2 Facebook + Instagram posts for 21-27 Dec, with images - substituted the brief's \"matte black outdoor wedge wire\" post with the real finish (brushed stainless) after confirming the range has no PVD colours"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "2 LinkedIn and 2 Facebook + Instagram posts for 14-20 Dec, with images"
+        },
         {
           "date": "2026-12-02",
           "text": "2 LinkedIn and 2 Facebook + Instagram posts for 7–13 Dec, with images."
@@ -656,14 +728,6 @@
         {
           "date": "2026-11-27",
           "text": "Owner posted all 23–29 Nov LinkedIn, Facebook and Instagram posts, plus the DN40 LinkedIn post"
-        },
-        {
-          "date": "2026-11-21",
-          "text": "Owner scheduled the 23–29 Nov LinkedIn, Facebook and Instagram posts"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "Wrote 2 LinkedIn and 2 Facebook/Instagram posts for 23–29 Nov, with Neston product photos"
         }
       ]
     },
@@ -709,8 +773,8 @@
       "title": "Chat Optimiser (for Kevin)",
       "role": "Reviews Kevin's chats, finds missed answers and lost leads, and proposes knowledge-base updates. Never edits Kevin itself.",
       "status": "active",
-      "last_update": "2026-12-07",
-      "next_run": "2026-12-14",
+      "last_update": "2026-12-14",
+      "next_run": "2026-12-21",
       "face": {
         "skin": "#E8B894",
         "hair": "#C9A15B",
@@ -720,6 +784,10 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-14",
+          "text": "Kevin review: zero chat sessions again this week (to 14 Dec); last logged message still 29 Nov. 3 proposals from 30 Nov still await approval"
+        },
         {
           "date": "2026-12-07",
           "text": "Kevin review: zero chat sessions this week (log table empty, not broken); no new proposals, 3 from 30 Nov still await approval"
@@ -739,77 +807,66 @@
         {
           "date": "2026-11-16",
           "text": "Kevin review: 1 chat; Kevin gave the tile insert guide to a visitor on a wedge wire drain page"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Proposed a knowledge-file answer with both installation guides, plus a fix for the over-eager handoff flag"
         }
       ]
     }
   ],
   "latest": [
     {
-      "date": "2026-12-08",
-      "type": "Website",
-      "title": "Outdoor Drains page: 52mm kits now show DN100 or DN80",
-      "url": "https://neston.com.au/outdoor-drains/",
-      "by": "neston-product-copywriter"
+      "date": "2026-12-16",
+      "type": "Weekly content",
+      "title": "Posting doc + 4 social posts, 2 Google posts, 1 reel: Week of 21 Dec 2026",
+      "url": "https://docs.google.com/document/d/1I_Q1Y-ROvbiDaFzWOnRXEZ85oI7NphWltOru7SB7j1Q/edit",
+      "by": "neston-social-media-manager"
     },
     {
-      "date": "2026-12-07",
-      "type": "Weekly report",
-      "title": "Weekly report: 30 Nov-6 Dec",
-      "url": "https://docs.google.com/document/d/1jDqMILJGHem8JGQA9xUHXaI3bprGsKRdTznonT3O_Vs/edit",
-      "by": "neston-analytics-reporter"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "Kevin review",
-      "title": "Kevin review: week to 7 Dec",
-      "url": "https://docs.google.com/document/d/1AaQce_sJMz-SNJ0bNlSG51DvBk-EQ47J0WwR1f7B2fo/edit",
-      "by": "neston-chat-optimiser"
-    },
-    {
-      "date": "2026-12-07",
-      "type": "Weekly plan",
-      "title": "Weekly plan: content for 14-20 Dec",
-      "url": "https://docs.google.com/document/d/1xvCT31kxhxPfPAnX8ofULlel7g6iFG5gFS9Nxm7j21g/edit",
-      "by": "neston-marketing-lead"
-    },
-    {
-      "date": "2026-12-05",
-      "type": "Journal post",
-      "title": "Wedge Wire Drains Explained: How the Grate Works, Where to Use One and How to Choose a Size",
-      "url": "https://neston.com.au/wedge-wire-drains-explained/",
+      "date": "2026-12-16",
+      "type": "Journal draft",
+      "title": "Finishes on Neston Linear and Wedge Wire Drains: Choosing Brass, Bronze, Gun Metal or Black (WordPress draft)",
+      "url": "https://neston.com.au/?p=439",
       "by": "neston-seo-content-writer"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-16",
       "type": "Spec sheet",
-      "title": "Linear Wedge Wire Drain Kits spec sheet (for approval)",
-      "url": "https://drive.google.com/file/d/1bGywsBolUj_sZNRF-BuKJ4DMW8yn0O26/view",
+      "title": "Heel-Proof Outdoor Wedge Wire Linear Drain spec sheet (for approval)",
+      "url": "https://drive.google.com/file/d/1viAYhqx4-5KwPi9BIoVL_J2e04kJ-gRO/view",
       "by": "neston-spec-sheet-designer"
     },
     {
-      "date": "2026-12-02",
+      "date": "2026-12-16",
+      "type": "Reel",
+      "title": "Reel: Cut to Fit - Linear Tile Insert Drain, installed",
+      "url": "https://drive.google.com/drive/folders/1D1ksAiCIDoVi9zxfNmz-yLFb0VyWyPZo",
+      "by": "neston-video-creator"
+    },
+    {
+      "date": "2026-12-16",
       "type": "Product copy",
-      "title": "Product copy: 330mm grate, gun metal square grate, brass 1200 meta",
-      "url": "https://docs.google.com/document/d/1LzbuW6RU0bI4-o1YWErey7DrHV49VaVJw6ySHtQ3ivM/edit",
+      "title": "Product copy draft: 5 Linear Tile Insert & Wedge Wire pages",
+      "url": "https://docs.google.com/document/d/1BH1IAAZ7iA7Bf7QCuhj1cy4dpKKskCtRQ02DxGpAVv0/edit",
       "by": "neston-product-copywriter"
     },
     {
-      "date": "2026-12-02",
-      "type": "Journal draft",
-      "title": "Wedge Wire Drains Explained (WordPress draft)",
-      "url": "https://neston.com.au/wp-admin/post.php?post=426&action=edit",
-      "by": "neston-seo-content-writer"
+      "date": "2026-12-14",
+      "type": "Weekly report",
+      "title": "Weekly report: 6-12 Dec",
+      "url": "https://docs.google.com/document/d/1hitCwEFkSPZ3h1ainleIugvfrv8KLBA_s0GBR5Yxlz8/edit",
+      "by": "neston-analytics-reporter"
     },
     {
-      "date": "2026-12-02",
-      "type": "Reel",
-      "title": "Reel: how a wedge wire grate works",
-      "url": "https://drive.google.com/file/d/1rrHv68nRRwQhm2svhxymvDdwrvjvacrk/view",
-      "by": "neston-video-creator"
+      "date": "2026-12-14",
+      "type": "Kevin review",
+      "title": "Kevin review: week to 14 Dec",
+      "url": "https://docs.google.com/document/d/1YE96AoZIb_ei2aVz5r3kxy5m4bwkrZDrQgMi1fw8nkY/edit",
+      "by": "neston-chat-optimiser"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Weekly plan",
+      "title": "Weekly plan: content for 21-27 Dec",
+      "url": "https://docs.google.com/document/d/1l6jL3e9jYw1mP4-v860Yw9XpsdN2I-fFU-fF-I87DTI/edit",
+      "by": "neston-marketing-lead"
     }
   ]
 }
