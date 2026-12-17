@@ -93,3 +93,4 @@ I can't see which URLs from here. Likely candidates: `/my-account/` sub-pages, `
 - 5 Dec 2026: published Journal post 426 "Wedge Wire Drains Explained" (owner approved) at /wedge-wire-drains-explained/, with 4 photos (109, 108, 234, 112) and featured image 424 (owner's sliding-door photo). Dashboard: merged the 30 Nov and 2 Dec runs' saved data (their Netlify deploys were blocked by a permission check) and deployed.
 - 8 Dec 2026: /outdoor-drains/ (page 350) corrected: 52mm deep wedge wire kits now show DN100 or DN80 in the at-a-glance table, the outlet FAQ and the FAQ schema (owner approved). Checked live.
 - 2026-12-17: Square Tile Insert / Square Max spec sheet Rev 1.1 uploaded (media 442) and linked from Technical Documents (page 372).
+- 2026-12-17: Spec sheet link added under the At a glance table on /square-tile-insert-grates/ (page 359).
