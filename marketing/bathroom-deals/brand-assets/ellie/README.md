@@ -12,14 +12,13 @@ Every Bathroom Deals reel / YouTube Short features **Ellie** talking to camera, 
 ## How a reel with Ellie is made (bd-video-creator / Jordie owns this)
 1. Script 15–25 s, hook in the first 2 seconds, spoken by Ellie. Real prices, warranty wording per BRAND.md, no location, no was/now.
 2. Voice: ElevenLabs `creative_generate_speech`, Ellie's voice, `eleven_v4`, 1 take.
-3. Talking video, **PoYo OmniHuman 2.0 first** (owner, 19 Dec 2026), Runway as fallback:
-   - PoYo: key is injected by the proxy for `api.poyo.ai` (environment network secret). Run the CLI with
-     `POYO_API_KEY=proxy-injected NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt npx -y @poyoapi/cli@0.1.25 ...`
-     (follow the `poyo-ai-models` skill in `.agents/skills/poyo-ai-models`, and its `references/omnihuman-2-0.md`).
-     Check credits first (`poyo account`); cost is **21 credits per second** of output (about 420 for 20 s). If credits are short, use Runway.
-     Inputs must be public HTTPS URLs: host `ellie-portrait.png` and the voice MP3 with Runway `init_upload` → `complete_upload` (gives a public asset URL), or use the ElevenLabs file URL for the audio (4–300 s, ≤15 MB).
-     `poyo submit omnihuman-2.0 --image-urls <ellie url> --audio-url <voice url> --prompt "Friendly presenter talking to camera, natural small hand gestures, warm smile" --request-source skill`, then `poyo task wait <TASK_ID>`; download the MP4 from the result.
-   - Runway fallback: `generate_talking_video` with `image` = Ellie portrait and `audio` = the voice file (about 1 Runway credit per 3 s; check `whoami` first).
+3. Talking video, **Runway first** (owner, 19 Dec 2026: cheapest, about $0.45 a reel at $16 per 625 credits), PoYo as fallback:
+   - Runway: check `whoami` for credits, then `generate_talking_video` with `image` = Ellie portrait and `audio` = her ElevenLabs voice file (about 1 credit per 3 s). Her exact voice and words are kept.
+   - PoYo fallback, only if Runway has no credits or fails (PoYo is $5 per 1,000 credits). Key is injected by the proxy for `api.poyo.ai`. Run the CLI with
+     `POYO_API_KEY=proxy-injected NODE_USE_ENV_PROXY=1 NODE_EXTRA_CA_CERTS=/root/.ccr/ca-bundle.crt npx -y @poyoapi/cli@0.1.25 ...` and follow the `poyo-ai-models` skill.
+     Prefer `omnihuman-2.0` (21 credits/s, about $2.10 a reel): `image_urls` = Ellie portrait URL, `audio_url` = her voice MP3 (public HTTPS, 4–300 s), so her exact words are kept.
+     `magi-2` (14 credits/s, about $1.40 a reel) writes its own speech; only use it if OmniHuman fails, and transcribe the result to check every word and price against the script before using it.
+     Inputs must be public HTTPS URLs (host files with Runway `init_upload` → `complete_upload`, or use the ElevenLabs file URL). Check `poyo account` first; submit, then `poyo task wait <TASK_ID>`.
    - If neither works, mark the reel **"NEEDS ELLIE VIDEO"**, put the script in the hand-off doc so the owner can make it in HeyGen, and stop. Never hand over a reel without Ellie.
    - If the owner supplies an Ellie video (e.g. HeyGen), use it; crop away any watermark (`crop` in the storyboard) only if the owner's plan permits it.
    - If a download host is blocked by the network, report the host name; don't work around it.

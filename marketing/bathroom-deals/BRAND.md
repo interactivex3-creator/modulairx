@@ -145,4 +145,4 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 - The email agent (bd-email-marketer, paused) was renamed from Ellie to **Erin** on 19 Dec 2026, so "Ellie" now only means the reel presenter.
 
 ## PoYo (added 19 Dec 2026)
-PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). Used for Ellie's talking video (OmniHuman 2.0, 21 credits/second, about 420 per 20 s reel). Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.
+PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). Backup for Ellie's talking video when Runway has no credits (Runway is cheaper: about $0.45 a reel vs $1.40–2.10 on PoYo). Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.
