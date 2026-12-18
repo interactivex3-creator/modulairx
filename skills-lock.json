@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "poyo-ai-models": {
+      "commit": "1effa754a5b8c673fec048ca123c488c398aad94",
+      "computedHash": "084a2348a6ef07ecbb837fd904c3fcd9ea8863550887b05fc35533b705b6050e",
+      "skillPath": "skills/poyo-ai-models/SKILL.md",
+      "source": "PoyoAPI/poyo-devtools",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
