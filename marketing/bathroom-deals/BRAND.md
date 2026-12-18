@@ -114,7 +114,7 @@ Use these names in reports, plans, weekly docs and the dashboard (https://bathro
 | bd-product-copywriter | Archie |
 | bd-social-media-manager | Bree |
 | bd-video-creator | Jordie |
-| bd-email-marketer | Ellie |
+| bd-email-marketer | Erin (renamed from Ellie, 19 Dec 2026) |
 | bd-paid-ads-specialist | Max |
 | bd-compliance-reviewer | Grace |
 
@@ -142,4 +142,4 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 - Ellie's voice: a female Australian ElevenLabs voice, **owner to choose** from 3 samples (Rachel, Elle, Liz); Rachel is the stand-in until then.
 - **Responsibilities:** Jordie (bd-video-creator) makes the reels/Shorts with Ellie. Bree (bd-social-media-manager) makes the Facebook/Instagram posts, the Google Business Profile updates and the weekly "Posts to schedule" doc. Grace (bd-compliance-reviewer) checks Ellie's script like any voiceover. Morgan (bd-marketing-lead) picks the reel's product in the Monday plan.
 - Ellie is AI-generated: switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting when posting. Never present her as a real staff member or a customer, and never have her give testimonials.
-- Name clash: the paused email agent is also called "Ellie" on the dashboard.
+- The email agent (bd-email-marketer, paused) was renamed from Ellie to **Erin** on 19 Dec 2026, so "Ellie" now only means the reel presenter.

@@ -7,7 +7,7 @@ Every Bathroom Deals reel / YouTube Short features **Ellie** talking to camera, 
 | Who | Ellie, AI presenter (not a real person). Friendly, knowledgeable, upmarket-casual. |
 | Images | `ellie-portrait.png` (720×1280, use this for talking videos) and `ellie-landscape.png` (1280×720). Originals in Google Drive › Bathroom Deals Marketing: "Ellie Portrait shot.png" (`1qQgpVasDTAx_QKUwKonTfL5F0iTAWBUc`) and "Ellie landscape shot.png" (`19oVBkXp5VdEGW66eHh6KrEhfDJl5lwtW`). |
 | Voice | **To be chosen by the owner** from the samples in `voice-samples/` (ElevenLabs, model `eleven_v4`): 1. Rachel `U9VgC8Xinl7nnNsyDd3J` · 2. Elle `uWAhmTxbFR3p3HsniNS9` · 3. Liz `O0CDqrWxjeZupgw0otAz`. **Until the owner picks, use 1. Rachel.** Update this table when chosen. |
-| Not to be confused with | the paused email agent (bd-email-marketer), whose dashboard name is also "Ellie". |
+| Name | Only the presenter is called Ellie. The email agent (bd-email-marketer) is Erin (renamed 19 Dec 2026). |
 
 ## How a reel with Ellie is made (bd-video-creator / Jordie owns this)
 1. Script 15–25 s, hook in the first 2 seconds, spoken by Ellie. Real prices, warranty wording per BRAND.md, no location, no was/now.

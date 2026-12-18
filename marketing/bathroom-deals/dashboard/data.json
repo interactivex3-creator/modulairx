@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-19",
   "schedule": [
     {
       "day": "Monday",
@@ -9,11 +9,11 @@
         "bd-analytics-reporter",
         "bd-marketing-lead"
       ],
-      "next": "2026-11-30",
-      "last_run": "2026-11-23",
+      "next": "2026-12-21",
+      "last_run": "2026-12-14",
       "last_status": "ok",
       "connectors_ok": true,
-      "connector_note": "All 3 connectors worked (WordPress, Windsor.ai, Google Drive). Netlify not used on Mondays."
+      "connector_note": "WordPress, Windsor.ai and Google Drive all worked. The live team dashboard still shows a login page instead of data.json for a 3rd report running now; the dashboard-data file in Drive was used instead."
     },
     {
       "day": "Wednesday",
@@ -26,11 +26,11 @@
         "bd-seo-content-writer",
         "bd-compliance-reviewer"
       ],
-      "next": "2026-11-25",
-      "last_run": "2026-11-18",
+      "next": "2026-12-23",
+      "last_run": "2026-12-16",
       "last_status": "ok",
-      "connectors_ok": true,
-      "connector_note": "All connectors worked (WordPress, Google Drive, ElevenLabs, Runway, Netlify; Windsor.ai available). Runway credits are low (147 left)."
+      "connectors_ok": false,
+      "connector_note": "Google Drive, Runway (voiceover via the house ElevenLabs voice, plus music) and Netlify worked. The Easy-MCP-Bathroom-Deals WordPress connector returned repeated 408 timeouts all run and never connected, so no WordPress draft could be created. The ElevenLabs connector itself needed the owner to sign back in (worked around via Runway). bathroomdeals.au also returned 408 on most dynamic pages and on every image under /wp-content/uploads/, so fresh product photos could not be downloaded for 2 of 3 social posts, the reel, and 1 Google update, and several product pages could not be re-verified live (used the 14 Dec plan's figures instead, spot-checked where the site did respond)."
     }
   ],
   "agents": [
@@ -40,8 +40,8 @@
       "title": "Marketing Lead",
       "role": "Plans each week, sets the 3 priorities and briefs the rest of the team.",
       "status": "active",
-      "last_update": "2026-11-23",
-      "next_run": "2026-11-30",
+      "last_update": "2026-12-14",
+      "next_run": "2026-12-21",
       "face": {
         "skin": "#F1C7A3",
         "hair": "#3B2A20",
@@ -51,6 +51,18 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-14",
+          "text": "Weekly plan for 15-21 Dec: 3 priorities (apply the SEO backlog, fix 2 Merchant Center disapprovals, the bot/zero-orders problem) and briefs (3 posts + 1 reel, 7 product pages, a new tile-insert-drain article, SEO batch 4 held pending the backlog)"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Weekly plan for 14–20 Dec: 3 priorities and briefs (3 posts, soap-dish reel, 7 product pages, new towel-rail/accessories article, SEO batch 3)"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Weekly plan for 7–13 Dec: 3 priorities and briefs (3 posts, Forio sink-size reel, 9 product pages, new Shaker vanity article, SEO batch 2)"
+        },
         {
           "date": "2026-11-23",
           "text": "Weekly plan for 30 Nov – 6 Dec: 3 priorities and briefs (4 posts, basin mixer reel, 10 product pages, new basin mixer article, 4 SEO page fixes)"
@@ -62,14 +74,6 @@
         {
           "date": "2026-11-10",
           "text": "Weekly plan for 16–22 Nov: 3 priorities and briefs for the content run"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Set up the marketing team and the weekly schedule"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Recorded owner decisions in the brand brief: no Black Friday campaign, warranty rules, collection-only items"
         }
       ]
     },
@@ -79,8 +83,8 @@
       "title": "Analytics Reporter",
       "role": "Weekly numbers from Google Analytics, Search Console, WooCommerce and Merchant Center, with bot traffic separated out.",
       "status": "active",
-      "last_update": "2026-11-23",
-      "next_run": "2026-11-30",
+      "last_update": "2026-12-14",
+      "next_run": "2026-12-21",
       "face": {
         "skin": "#C68E6A",
         "hair": "#1E1E1E",
@@ -91,28 +95,28 @@
       },
       "done": [
         {
+          "date": "2026-12-14",
+          "text": "Weekly report: bot add-to-carts fell 37% but AU orders stayed at zero for a 6th week; real AU traffic and engagement both fell; all 10 SEO fixes across 3 batches still unapplied; 2 new Merchant Center listings disapproved"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Weekly report: bot traffic hit a new high (1,114 sessions, 204 add-to-carts), real Australian visits fell again, zero orders for a 5th week"
+        },
+        {
+          "date": "2026-12-07",
+          "text": "Checked both SEO batches directly in WordPress: none of the 7 drafted fixes are live after 12 and 5 days; the Shaker vanity article is still a draft"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Weekly report: Australian visits down to 30, Google Shopping clicks back up (5) but not tagged in Analytics, bot add-to-carts doubled over Black Friday"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Pages to improve: shower-rail guide slipped from position 8.5 to 18.5; the 4 SEO fixes aren't live yet, so no before/after"
+        },
+        {
           "date": "2026-11-23",
           "text": "Weekly report: Australian visitors steady, search position up 6 places, add-to-cart bots back, 4 new products need a price check"
-        },
-        {
-          "date": "2026-11-23",
-          "text": "New \"Pages to improve\" list: 4 guides on Google's first page that get almost no clicks; baseline saved to measure the fixes"
-        },
-        {
-          "date": "2026-11-23",
-          "text": "Shopping check: all 230 listings still active; old Squarespace feed still showing 3 sold-out items as in stock"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Merchant Center check: WooCommerce feed matches the shop; found an old Squarespace feed with out-of-date prices"
-        },
-        {
-          "date": "2026-11-16",
-          "text": "Weekly report: real Australian visitors up for a second week, bot traffic halved, Google showing far more of our pages"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Weekly report: real Australian visitors vs overseas bot traffic"
         }
       ]
     },
@@ -122,8 +126,8 @@
       "title": "SEO Content Writer",
       "role": "Writes a brand-new blog article every week, and drafts Google title and description fixes for 3 existing pages for the owner to approve.",
       "status": "active",
-      "last_update": "2026-11-19",
-      "next_run": "2026-11-25",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#F6D2B8",
         "hair": "#B5651D",
@@ -134,24 +138,28 @@
       },
       "done": [
         {
+          "date": "2026-12-16",
+          "text": "New blog article drafted: Tile Insert Floor Wastes Explained (WordPress draft pending - connector down); SEO improvements slot used for a backlog status note instead of a new batch 4 (per Morgan's plan)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "New blog article drafted in WordPress: \"Shaker Style Bathroom Vanities\" (still awaiting the owner to publish)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "SEO fixes drafted for 3 more pages (batch 2): Best Shower Systems, Matte Black vs Chrome, How to Match Tapware"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Published \"How Much Should You Pay for a Good Basin Mixer?\" on the website"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "SEO fixes drafted for 4 pages (batch 1): gooseneck, tapware warranty, handmade sinks, shower rail"
+        },
+        {
           "date": "2026-11-19",
-          "text": "Published “What Size Vanity Do You Need?” on the website"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "New blog article drafted in WordPress: “What Size Vanity Do You Need?” (750, 900 or 1200mm)"
-        },
-        {
-          "date": "2026-11-12",
-          "text": "Published “Small bathroom storage ideas” on the website"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "Drafted a tapware colours blog refresh"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "Removed the discontinued Tarnos 900 from 3 blog posts"
+          "text": "Published \"What Size Vanity Do You Need?\" on the website"
         }
       ]
     },
@@ -161,8 +169,8 @@
       "title": "Product Copywriter",
       "role": "Rewrites product and category pages: descriptions, specs, warranties and FAQs.",
       "status": "active",
-      "last_update": "2026-11-18",
-      "next_run": "2026-11-25",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#8D5A3B",
         "hair": "#141414",
@@ -173,28 +181,28 @@
       },
       "done": [
         {
+          "date": "2026-12-16",
+          "text": "7 product pages rewritten (Shower On Rails, Basin Mixers, Towel Rails categories; Coen Chrome/Black; Nimis 900; Shaker 900; Lucito Shower Shelf Chrome)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "New copy for 9 pages: Forio quartz sinks, Lucito tower mixers and soap dish, Murcia upswept mixers"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "New copy for 10 pages: Tirolo and Shaker vanities, Forio 530, Arraso, Lucito, Murcia and Coen"
+        },
+        {
           "date": "2026-11-18",
           "text": "New copy for 9 pages: Lucito and Arraso sink mixers, Lucito basin mixer and shower rail, Forio 813 and 1160 sinks"
         },
         {
           "date": "2026-11-16",
-          "text": "Forio quartz sinks: all 12 pages now say collection only (removed “delivered Australia-wide”)"
+          "text": "Forio quartz sinks: all 12 pages now say collection only (removed \"delivered Australia-wide\")"
         },
         {
           "date": "2026-11-12",
           "text": "Fixed the Nimis 900 (drawers) and Tarnos Tall Boy (doors) pages"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "New copy for sinks, drains and the Lucito range"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Corrected Lucito warranties on 125 products (7-year finish; black 10-year body + 5-year finish)"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "New copy for vanities and top tapware, collection-only wording added"
         }
       ]
     },
@@ -204,8 +212,8 @@
       "title": "Social Media Manager",
       "role": "Weekly Facebook and Instagram posts, plus 2 Google Business Profile updates, ready to schedule.",
       "status": "active",
-      "last_update": "2026-11-18",
-      "next_run": "2026-11-25",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#F3C9A8",
         "hair": "#E0B44C",
@@ -216,24 +224,28 @@
       },
       "done": [
         {
+          "date": "2026-12-16",
+          "text": "3 posts + 2 Google updates drafted for 16-20 Dec (Neston floor wastes ready with photo; Lucito Shower Shelf and Hand Towel Rail posts/update ON HOLD for photos - site outage)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "3 posts for 7–13 Dec: Lucito tower mixer, Lucito bath spout, Murcia upswept sink mixer"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "2 Google Business Profile updates: quartz sinks (Mon), tower mixer (Thu)"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "4 posts for 30 Nov–6 Dec: wall-hung vs floor-standing vanities, Lucito towel rails, Coen shower on rail, send us your schedule"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "2 Google Business Profile updates: Shaker 900 and Nimis 900 vanities (Mon), Lucito basin mixer (Thu)"
+        },
+        {
           "date": "2026-11-18",
           "text": "4 posts for 23–29 Nov: Forio double-bowl sinks, Lucito bath filler, twin shower on rail, toilet roll holder"
-        },
-        {
-          "date": "2026-11-18",
-          "text": "2 Google Business Profile updates: Forio sinks (Mon) and Lucito bath filler (Thu)"
-        },
-        {
-          "date": "2026-11-12",
-          "text": "Added 2 Google Business Profile posts to every weekly pack"
-        },
-        {
-          "date": "2026-11-11",
-          "text": "4 posts for 16–22 Nov, rewritten so nothing repeats earlier posts"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "First weekly pack (9–15 Nov) set up for Business Suite bulk scheduling"
         }
       ]
     },
@@ -241,10 +253,10 @@
       "id": "bd-video-creator",
       "name": "Jordie",
       "title": "Video Creator",
-      "role": "One reel a week with an Australian voiceover, music and the Bathroom Deals logo.",
+      "role": "Makes the weekly reel and YouTube Short, presented by Ellie (our AI presenter) with B-roll of the product.",
       "status": "active",
-      "last_update": "2026-11-18",
-      "next_run": "2026-11-25",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#E8B48F",
         "hair": "#2F2F2F",
@@ -254,6 +266,22 @@
         "glasses": false
       },
       "done": [
+        {
+          "date": "2026-12-18",
+          "text": "Lucito Shower Shelf reel: Ellie avatar video with shelf B-roll"
+        },
+        {
+          "date": "2026-12-16",
+          "text": "Reel drafted: Lucito Shower Shelf, 6 finishes - voiceover and music generated and saved, video render ON HOLD (no real photos downloadable this run)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Reel for Fri 11 Dec: Forio quartz sinks by size, plus a YouTube Short"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "Reel for Fri 4 Dec: Lucito curved spout basin mixer in 4 finishes, plus YouTube Short"
+        },
         {
           "date": "2026-11-18",
           "text": "Reel for Fri 27 Nov: Lucito wall mixer and spout in 4 finishes, with voiceover and music"
@@ -265,10 +293,6 @@
         {
           "date": "2026-11-13",
           "text": "Added voiceover, music, full-frame photos and the logo to every reel"
-        },
-        {
-          "date": "2026-11-13",
-          "text": "Weekly reel added to the Wednesday run (posting Fridays 7:30 pm)"
         }
       ]
     },
@@ -278,8 +302,8 @@
       "title": "Compliance Reviewer",
       "role": "Checks every post, page and video for prices, warranties, delivery claims and Australian Consumer Law.",
       "status": "active",
-      "last_update": "2026-11-18",
-      "next_run": "2026-11-25",
+      "last_update": "2026-12-16",
+      "next_run": "2026-12-23",
       "face": {
         "skin": "#D9A07A",
         "hair": "#9C9C9C",
@@ -289,6 +313,18 @@
         "glasses": true
       },
       "done": [
+        {
+          "date": "2026-12-16",
+          "text": "Reviewed this week's posts, reel script, Google updates, product copy and blog article - all PASS, 3 items ON HOLD for missing photos (not a compliance issue)"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Reviewed the 7–13 Dec posts, reel and SEO batch 2; fixes applied (link wording, licensed-plumber line), nothing on hold"
+        },
+        {
+          "date": "2026-11-25",
+          "text": "Reviewed the 30 Nov–6 Dec posts, reel, SEO fixes, basin mixer article and product copy; fixes applied, nothing on hold"
+        },
         {
           "date": "2026-11-18",
           "text": "Reviewed the 23–29 Nov posts, reel, Google updates, vanity article and product copy; fixes applied, nothing on hold"
@@ -300,14 +336,6 @@
         {
           "date": "2026-11-11",
           "text": "Reviewed the 16–22 Nov posts and the new blog article"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Flagged unverified was/now prices; removed from 17 products"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Flagged wrong warranty and delivery wording on vanity pages"
         }
       ]
     },
@@ -336,7 +364,7 @@
     },
     {
       "id": "bd-email-marketer",
-      "name": "Ellie",
+      "name": "Erin",
       "title": "Email Marketer",
       "role": "Newsletters and email flows. Drafts only, never sends.",
       "status": "paused",
@@ -352,6 +380,10 @@
       },
       "done": [
         {
+          "date": "2026-12-19",
+          "text": "Renamed from Ellie to Erin (Ellie is now our reel presenter)"
+        },
+        {
           "date": "2026-11-11",
           "text": "Paused by the owner: no email marketing for now"
         },
@@ -364,62 +396,126 @@
   ],
   "waiting": [
     {
-      "text": "Check the prices on 4 new products",
-      "why": "Tirolo 900 vanities (oak and gloss white), Shaker 900 wall-hung vanity and Tarnos 450 shaving cabinet show a was/now price. Was/now is only allowed if they really sold at the higher price. We won't feature them until you decide.",
-      "due": "2026-11-25",
+      "text": "Download real photos and finish 3 posts, 1 reel and 1 Google update (16-20 Dec pack)",
+      "why": "bathroomdeals.au returned repeated 408 timeouts on every product image this run, so the Lucito Shower Shelf and Hand Towel Rail posts, the reel and one Google update have finished captions/script but no photo. The reel's voiceover and music are already made and saved in the Drive folder.",
+      "due": "2026-12-18",
       "priority": "high",
+      "how": "Once bathroomdeals.au images load again, download the files named in the Drive doc's 'Photos needed' section, pad/crop to size, then build the reel with make_reel.py using the saved vo.mp3 and music.mp3.",
+      "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
+    },
+    {
+      "text": "Post the Neston floor-waste post and Google update (ready now)",
+      "why": "Post 1 (Wed 16 Dec, 7:30pm) and Google update 1 are complete with a real photo and compliance-passed captions.",
+      "due": "2026-12-16",
+      "priority": "high",
+      "how": "Business Suite > Planner > Bulk schedule posts, per the steps in the Drive doc.",
+      "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
+    },
+    {
+      "text": "Create the new blog article as a WordPress draft",
+      "why": "The Easy-MCP-Bathroom-Deals WordPress connector could not connect all run (408 timeouts), so the finished article (title, meta, slug, full text) is in Drive only, not yet a WordPress draft.",
+      "due": "2026-12-23",
+      "priority": "medium",
+      "how": "Once the connector/site is reachable, create the post from the Drive doc with status draft only.",
+      "link": "https://docs.google.com/document/d/1gF0N1cMpOEuxJDT-XVJY-ztdMN-HOX_HJOpZWtkXq60/edit"
+    },
+    {
+      "text": "Approve the 7 product-copy page rewrites (16 Dec)",
+      "why": "Shower On Rails, Basin Mixers and Towel Rails category intros, Coen Chrome/Black, Nimis 900, Shaker 900 and Lucito Shower Shelf Chrome all have a drafted fix for an unsupported 'showroom price' claim or missing content.",
+      "due": null,
+      "priority": "medium",
+      "link": "https://docs.google.com/document/d/1jjv79TVlkcWKgMBix3BlWdJj7cBfMlqfwZw13cCTeGA/edit"
+    },
+    {
+      "text": "Fact needed: Shaker 900mm Double Drawer Vanity's real warranty term",
+      "why": "The live page has a blank Warranty section. Archie won't guess whether it matches Nimis's 5-year term.",
+      "due": null,
+      "priority": "medium",
+      "link": "https://docs.google.com/document/d/1jjv79TVlkcWKgMBix3BlWdJj7cBfMlqfwZw13cCTeGA/edit"
+    },
+    {
+      "text": "Sign back in to ElevenLabs",
+      "why": "The direct ElevenLabs connector was refused on reconnect this run (needs the owner to sign in again). Worked around this week via Runway's own speech tool with the same house voice, but that's a fallback, not a fix.",
+      "due": null,
+      "priority": "medium"
+    },
+    {
+      "text": "128 bot add-to-carts this week, still zero Australian visitors behind them",
+      "why": "Down from 204 last week but still roughly double the Black Friday weekend peak (58), and still 100% non-Australian. The fraud-protection settings recommended since the baseline still don't appear to be in place.",
+      "due": null,
+      "priority": "high",
+      "how": "WordPress › Payments (WooPayments) › Settings › Fraud protection, or add an add-to-cart rate limiter"
+    },
+    {
+      "text": "Apply the SEO backlog: 10 pages across 3 batches, none live",
+      "why": "Batch 1 (Gooseneck, Tapware Warranties, Handmade Sinks, Shower Rail) is 19 days old; batch 2 (Best Shower Systems, Matte Black vs Chrome, How to Match Tapware) is 12 days old; batch 3 (Luxury Look Tapware, Renovate for Less, Kitchen Sink Size) is 5 days old. Gooseneck is the priority — it's still losing search position.",
+      "due": "2026-12-21",
+      "priority": "high",
+      "how": "Apply batch 1 first (Gooseneck and Shower Rail are sliding), then batch 2, then batch 3. Note the date each goes live so Ash can measure it.",
+      "link": "https://docs.google.com/document/d/1HfX9HFVLEFIiVWxMd3Zi6xM2isrY30JI70O5xgRVZKM/edit"
+    },
+    {
+      "text": "2 new Merchant Center listings disapproved",
+      "why": "Brighton Laundry Cabinet And Oak Laminated Top and Neston Square Max Tile Insert Floor Waste Grate Brushed Brass both show \"Product page unavailable\". Active listings also dipped slightly (230→227).",
+      "due": "2026-12-21",
+      "priority": "high",
+      "how": "merchants.google.com › Diagnostics, or check each product page loads correctly for Google's crawler"
+    },
+    {
+      "text": "Publish 2 outstanding WordPress drafts and request indexing",
+      "why": "Shaker vanity article (#1390, drafted 2 Dec, 12 days unpublished) and the new towel-rail/accessories article (#1393, drafted 9 Dec, 5 days unpublished).",
+      "due": "2026-12-21",
+      "priority": "medium",
+      "how": "WordPress › Posts › Drafts › read through › Publish, then Search Console › URL inspection › Request indexing for each"
+    },
+    {
+      "text": "Lucito Gooseneck Pull-Out Sink Mixer: restock or discontinue 2 finishes",
+      "why": "Brushed bronze and brushed brass are both out of stock but still drawing Australian page views.",
+      "due": null,
+      "priority": "medium",
+      "how": "WordPress › Products › set a restock date, or mark discontinued so the pages can point to the in-stock finishes"
+    },
+    {
+      "text": "Check the prices on 4 new products",
+      "why": "Tirolo 900 vanities (oak and gloss white), Shaker 900 wall-hung vanity and Tarnos 450 shaving cabinet still show a was/now price. We won't feature them until you decide.",
+      "due": "2026-12-21",
+      "priority": "medium",
       "how": "WordPress › Products › each product › set the sale price as the regular price (as done on 8 Nov), or tell us the reference price is real",
       "link": "https://docs.google.com/document/d/1TGxCgFXh31j3-hbtmIYfHVul9i37eFe6flenT5aXgsM/edit"
     },
     {
       "text": "Disconnect Squarespace from Google Merchant Center",
-      "why": "The old Squarespace feed (old prices, no links) was deleted on 16 Nov but came back on its own (new ID 10795606907), so the Squarespace link to Google is still active.",
+      "why": "The old Squarespace feed is still connected (checked again this week).",
       "due": null,
       "priority": "high",
-      "how": "1) In Squarespace (if the old site still exists): Commerce › Selling tools / Google › Disconnect. 2) merchants.google.com › Settings (cog) › Apps and services (or Linked accounts) › remove Squarespace. 3) Data sources › Squarespace-3d64b156 › ⋮ › Delete.",
-      "link": "https://docs.google.com/document/d/1rQoA2uTPqtOPrvSdyt8jz1ssvK7T2uAJ6IQj2mBOMt8/edit"
+      "how": "1) In Squarespace (if the old site still exists): Commerce › Selling tools / Google › Disconnect. 2) merchants.google.com › Settings (cog) › Apps and services (or Linked accounts) › remove Squarespace. 3) Data sources › Squarespace-3d64b156 › ⋮ › Delete."
     },
     {
-      "text": "Stop the add-to-cart bots",
-      "why": "29 bot add-to-carts from overseas on 20–22 Nov (no orders, no Australians).",
+      "text": "Turn on Merchant Center auto-tagging",
+      "why": "Shopping clicks keep landing in Analytics as plain Google search or \"no source\", so Shopping results look like zero.",
       "due": null,
       "priority": "medium",
-      "how": "WordPress › Payments (WooPayments) › Settings › Fraud protection, or add an add-to-cart rate limiter"
+      "how": "merchants.google.com › Settings › Conversion settings › Auto-tagging on; also link Google Analytics under Apps and services"
     },
     {
-      "text": "Approve the 4 SEO page fixes after Wednesday",
-      "why": "Gooseneck, tapware warranty, handmade sink and shower-rail guides are on Google's first page but get almost no clicks. Note the date you apply them so Ash can measure them.",
-      "due": "2026-11-30",
+      "text": "Fix the freight line and dispatch-time wording on the vanity and Forio pages",
+      "why": "Pages say \"Need it freighted? Call 0405 804 900\" next to \"collection only\", and dispatch times disagree (1-2 vs 1-5 business days) across pages.",
+      "due": null,
+      "priority": "medium",
+      "how": "WordPress › Products › each affected product › remove or correct the line"
+    },
+    {
+      "text": "Check the team dashboard login (now 4 runs in a row)",
+      "why": "The live dashboard URL returned 401 (login required) again this run, same as the last 3. This is separate from bathroomdeals.au's own outage this run (different site, different symptom - 401 vs 408) - looks like the Netlify site itself has picked up a password/visitor-access restriction.",
+      "due": "2026-12-23",
       "priority": "medium"
     },
     {
-      "text": "Post the 2 Google updates",
-      "why": "Forio sinks on Mon 23 Nov and the Lucito bath filler on Thu 26 Nov.",
-      "due": "2026-11-23",
-      "priority": "medium",
-      "how": "Search “Bathroom Deals” on Google while signed in › Add update › photo, text, Learn more link › Post",
-      "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
-    },
-    {
-      "text": "Fix the warranty and delivery wording on 3 category pages",
-      "why": "Kitchen sinks FAQ says “we deliver Australia-wide” (Forio sinks are collection only); tapware FAQ says 10-year finish warranty and the twin-shower description says finish warranties to 10 years (Lucito is 7 years, black 5). This week’s posts link to these pages.",
-      "due": "2026-11-23",
-      "priority": "high",
-      "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
-    },
-    {
-      "text": "Review the 9 product-copy rewrites",
-      "why": "Lucito and Arraso mixers, Lucito shower rail, Forio 813 and 1160 sinks. Approve before any site edits.",
+      "text": "Review the product-copy rewrites (more pages drafted each week)",
+      "why": "9, 10, 9 and 7 pages drafted across the last few Wednesday runs. Approve before any site edits.",
       "due": null,
       "priority": "low",
-      "link": "https://docs.google.com/document/d/1ugz7jjhXgnGMdlwJk_2VITISHkVKtFPNizXHjAUL3Ck/edit"
-    },
-    {
-      "text": "Top up Runway credits",
-      "why": "Only 23 credits left (21 Nov). Each reel's music uses about 10, so this covers about 2 reels; the optional motion clips need more.",
-      "due": null,
-      "priority": "high",
-      "how": "runway.com › your workspace › Plans and credits"
+      "link": "https://docs.google.com/document/d/1pphoj8VpvxDdzK6zaPX1Ew6_3L_kcBpLoj73yGx83o0/edit"
     },
     {
       "text": "Pause the abandoned-cart emails",
@@ -427,13 +523,6 @@
       "due": null,
       "priority": "medium",
       "how": "WordPress › Plugins › Abandoned Cart Lite › deactivate (or turn off its emails)"
-    },
-    {
-      "text": "Delete the 2 older sample reels in Drive (optional)",
-      "why": "Keep “SAMPLE reel v3”. The other two are out of date.",
-      "due": null,
-      "priority": "low",
-      "link": "https://drive.google.com/drive/folders/1-ITz6GpxmtIcoETPpt3gVzjlPXPYCSch"
     },
     {
       "text": "Restock or hide the Iluka toilet suite",
@@ -444,134 +533,139 @@
     },
     {
       "text": "Check restock dates for the Shaker 1200 and Forio 864 sinks",
-      "why": "1 left of each, and they are our best-performing pages in search and Shopping.",
+      "why": "Very low stock, and they're among the best-performing pages in search, Shopping and page views.",
       "due": null,
       "priority": "medium"
+    },
+    {
+      "text": "Delete the 2 older sample reels in Drive (optional)",
+      "why": "Keep \"SAMPLE reel v3\". The other two are out of date.",
+      "due": null,
+      "priority": "low",
+      "link": "https://drive.google.com/drive/folders/1-ITz6GpxmtIcoETPpt3gVzjlPXPYCSch"
+    },
+    {
+      "text": "Choose Ellie's voice for reels: 1 Rachel, 2 Elle or 3 Liz (samples in chat)",
+      "priority": "high",
+      "due": "2026-12-22"
     }
   ],
   "calendar": {
-    "week_of": "2026-11-23",
+    "week_of": "2026-12-14",
     "items": [
       {
-        "date": "2026-11-23",
+        "date": "2026-12-14",
         "time": "6:47 am",
         "kind": "run",
         "what": "Weekly report and plan (Ash and Morgan)"
       },
       {
-        "date": "2026-11-23",
-        "time": "any time",
-        "kind": "google",
-        "what": "Google update 1: Forio quartz sinks, collect from Acacia Ridge",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
-      },
-      {
-        "date": "2026-11-24",
+        "date": "2026-12-16",
         "time": "7:30 pm",
         "kind": "facebook",
-        "what": "Post 1: Forio double-bowl quartz sinks ($785 / $1,049) (scheduled ✓)",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+        "what": "Post 1: Neston tile insert floor wastes ($49-$229)",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
       },
       {
-        "date": "2026-11-25",
-        "time": "12:41 pm",
-        "kind": "run",
-        "what": "Content run: next week’s posts, reel, Google updates, product copy, new blog article"
-      },
-      {
-        "date": "2026-11-26",
-        "time": "7:30 pm",
-        "kind": "facebook",
-        "what": "Post 2: Lucito floor-mounted bath filler, 5 finishes ($749 / $799) (scheduled ✓)",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
-      },
-      {
-        "date": "2026-11-26",
-        "time": "any time",
+        "date": "2026-12-16",
+        "time": "",
         "kind": "google",
-        "what": "Google update 2: Lucito floor-mounted bath filler",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+        "what": "Google update: Neston tile insert floor wastes",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
       },
       {
-        "date": "2026-11-27",
+        "date": "2026-12-18",
         "time": "7:30 pm",
         "kind": "reel",
-        "what": "Reel: Lucito wall mixer and spout, 4 finishes ($219 / $249) (scheduled ✓)",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+        "what": "Reel: Lucito Shower Shelf, 6 finishes (ON HOLD - needs photos)",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
       },
       {
-        "date": "2026-11-28",
+        "date": "2026-12-19",
         "time": "9:00 am",
         "kind": "facebook",
-        "what": "Post 3: Lucito twin shower on rail ($489 / $529) (scheduled ✓)",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+        "what": "Post 3: Lucito Hand Towel Rail, 6 finishes (ON HOLD - needs photos)",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
       },
       {
-        "date": "2026-11-29",
+        "date": "2026-12-20",
         "time": "10:00 am",
         "kind": "facebook",
-        "what": "Post 4: Lucito toilet roll holder, 6 finishes ($33 / $37), or the vanity article if published (scheduled ✓)",
-        "link": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+        "what": "Post 4: Lucito Shower Shelf, technical angle (ON HOLD - needs photos)",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
+      },
+      {
+        "date": "2026-12-20",
+        "time": "",
+        "kind": "google",
+        "what": "Google update: Lucito Shower Shelf (ON HOLD - needs photo)",
+        "link": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
+      },
+      {
+        "date": "2026-12-23",
+        "time": "12:41 pm",
+        "kind": "run",
+        "what": "Weekly content run"
       }
     ],
-    "note": "Posts, reel and Google updates are in the Week of 23 Nov 2026 folder in Drive."
+    "note": "This calendar is stale and is replaced with the week of 21 Dec on the next Wednesday run."
   },
   "latest": [
     {
-      "date": "2026-11-23",
-      "type": "Report",
-      "title": "Weekly report, 16–22 Nov",
-      "by": "bd-analytics-reporter",
-      "url": "https://docs.google.com/document/d/1rQoA2uTPqtOPrvSdyt8jz1ssvK7T2uAJ6IQj2mBOMt8/edit"
-    },
-    {
-      "date": "2026-11-23",
-      "type": "Plan",
-      "title": "Weekly plan, 23 Nov (for 30 Nov – 6 Dec)",
-      "by": "bd-marketing-lead",
-      "url": "https://docs.google.com/document/d/1TGxCgFXh31j3-hbtmIYfHVul9i37eFe6flenT5aXgsM/edit"
-    },
-    {
-      "date": "2026-11-19",
-      "type": "Blog article",
-      "title": "What Size Vanity Do You Need? (published)",
-      "by": "bd-seo-content-writer",
-      "url": "https://bathroomdeals.au/bathroom-vanity-sizes-measuring-guide/"
-    },
-    {
-      "date": "2026-11-18",
+      "date": "2026-12-16",
       "type": "Social pack",
-      "title": "Posts to schedule, 23–29 Nov (4 posts, reel, 2 Google updates)",
+      "title": "Posts to schedule, 16-20 Dec (Neston post + Google update ready; Lucito Shower Shelf reel/2 posts/1 Google update ON HOLD for photos)",
       "by": "bd-social-media-manager",
-      "url": "https://drive.google.com/drive/folders/1EUGdoI9Jd8CdP6tvPq2n-fvl8J26lss1"
+      "url": "https://docs.google.com/document/d/1g4Irm67jJ12LhI3CzjGqtils-ytTu1MeIMx0gICuAWQ/edit"
     },
     {
-      "date": "2026-11-18",
-      "type": "Reel",
-      "title": "Reel: Lucito wall mixer and spout, 4 finishes",
-      "by": "bd-video-creator",
-      "url": "https://drive.google.com/file/d/1Po4axvEUg-UkQLprzkNJXX20iF5CN-xW/view"
-    },
-    {
-      "date": "2026-11-18",
+      "date": "2026-12-16",
       "type": "Blog article",
-      "title": "New blog draft: What Size Vanity Do You Need?",
+      "title": "New blog draft: Tile Insert Floor Wastes Explained (WordPress draft pending - connector down)",
       "by": "bd-seo-content-writer",
-      "url": "https://docs.google.com/document/d/1fuuHl-Y9aOmQLrrJhE3qosCO2BNb6zP8F4plLZ6Ukjk/edit"
+      "url": "https://docs.google.com/document/d/1gF0N1cMpOEuxJDT-XVJY-ztdMN-HOX_HJOpZWtkXq60/edit"
     },
     {
-      "date": "2026-11-18",
+      "date": "2026-12-16",
       "type": "Website drafts",
-      "title": "Product copy: Lucito and Arraso mixers, Forio double-bowl sinks",
+      "title": "Product copy: 7 pages (Shower On Rails, Basin Mixers, Towel Rails, Coen, Nimis, Shaker, Lucito Shower Shelf)",
       "by": "bd-product-copywriter",
-      "url": "https://docs.google.com/document/d/1ugz7jjhXgnGMdlwJk_2VITISHkVKtFPNizXHjAUL3Ck/edit"
+      "url": "https://docs.google.com/document/d/1jjv79TVlkcWKgMBix3BlWdJj7cBfMlqfwZw13cCTeGA/edit"
     },
     {
-      "date": "2026-11-16",
+      "date": "2026-12-16",
+      "type": "Website drafts",
+      "title": "SEO improvements: status note - no new batch 4, 10-page backlog still unapplied",
+      "by": "bd-seo-content-writer",
+      "url": "https://docs.google.com/document/d/1XUX7JZruWw8EFlSt4iqsWt3PRDRNDx3N0TiTEWnY-8s/edit"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Report",
+      "title": "Weekly report, 7-13 Dec",
+      "by": "bd-analytics-reporter",
+      "url": "https://docs.google.com/document/d/1U-lJkxbvXlpacvHLh8F5pjolECYg8HfUEeyEIsJQSrQ/edit"
+    },
+    {
+      "date": "2026-12-14",
       "type": "Plan",
-      "title": "Weekly plan, 16 Nov (for 23–29 Nov)",
+      "title": "Weekly plan, 14 Dec (for 15-21 Dec)",
       "by": "bd-marketing-lead",
-      "url": "https://docs.google.com/document/d/1rwFvfpquBIfga3VAioulI3oBS6qiyy0Xyh9hhOC_QsM/edit"
+      "url": "https://docs.google.com/document/d/13rWAD-nP1mFvlOO1PWZ6C02IxTv-wnNb_uWeaZQYXxE/edit"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Report",
+      "title": "Weekly report, 30 Nov–6 Dec",
+      "by": "bd-analytics-reporter",
+      "url": "https://docs.google.com/document/d/1TATgqIIO4Y-SAEb0Lmau7BpV6273jrXy2b0WzFOr1JA/edit"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "Plan",
+      "title": "Weekly plan, 7 Dec (for 14–20 Dec)",
+      "by": "bd-marketing-lead",
+      "url": "https://docs.google.com/document/d/1xJ6mWncxpu0sd56BzJPU4SQhaW0nH18KBI7MS07Lohg/edit"
     }
   ]
 }
