@@ -139,7 +139,7 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 
 ## Ellie, our reel presenter, and who makes social content (owner, 18 Dec 2026)
 - **All future reels and YouTube Shorts feature Ellie** (AI presenter) talking to camera, with B-roll of the product the reel is about. Details, images and voice: `brand-assets/ellie/README.md`.
-- Ellie's voice: a female Australian ElevenLabs voice, **owner to choose** from 3 samples (Rachel, Elle, Liz); Rachel is the stand-in until then.
+- Ellie's voice (owner's choice, 19 Dec 2026): ElevenLabs **"Elle - light & friendly Australian", voice_id `lQqSwQSyea2v9sUyTSmI`**, model eleven_v4.
 - **Responsibilities:** Jordie (bd-video-creator) makes the reels/Shorts with Ellie. Bree (bd-social-media-manager) makes the Facebook/Instagram posts, the Google Business Profile updates and the weekly "Posts to schedule" doc. Grace (bd-compliance-reviewer) checks Ellie's script like any voiceover. Morgan (bd-marketing-lead) picks the reel's product in the Monday plan.
 - Ellie is AI-generated: switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting when posting. Never present her as a real staff member or a customer, and never have her give testimonials.
 - The email agent (bd-email-marketer, paused) was renamed from Ellie to **Erin** on 19 Dec 2026, so "Ellie" now only means the reel presenter.

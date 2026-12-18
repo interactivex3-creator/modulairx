@@ -267,6 +267,10 @@
       },
       "done": [
         {
+          "date": "2026-12-19",
+          "text": "Ellie's voice set: Elle (light & friendly Australian), chosen by the owner"
+        },
+        {
           "date": "2026-12-18",
           "text": "Lucito Shower Shelf reel: Ellie avatar video with shelf B-roll"
         },
@@ -543,11 +547,6 @@
       "due": null,
       "priority": "low",
       "link": "https://drive.google.com/drive/folders/1-ITz6GpxmtIcoETPpt3gVzjlPXPYCSch"
-    },
-    {
-      "text": "Choose Ellie's voice for reels: 1 Rachel, 2 Elle or 3 Liz (samples in chat)",
-      "priority": "high",
-      "due": "2026-12-22"
     }
   ],
   "calendar": {
