@@ -1,0 +1,17 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#cfcac2; }
+    #s5-whip { position:absolute; inset:0; }
+    #s5-cam { position:absolute; left:-626px; top:0px; width:2333px; height:1920px; transform-origin:55% 45%; }
+    #s5-cam img { width:100%; height:100%; display:block; }
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s5-whip"><div id="s5-cam"><img src="assets/img/channel52.jpg" alt="" /></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-whip", {x:1080, filter:"blur(18px)"}, {x:0, filter:"blur(0px)", duration:0.38, ease:"expo.out"}, 0);
+    tl.fromTo("#s5-cam", {scale:1.0, x:0, y:0}, {scale:1.12, x:0, y:0, duration:3.35, ease:"sine.inOut"}, 0);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>

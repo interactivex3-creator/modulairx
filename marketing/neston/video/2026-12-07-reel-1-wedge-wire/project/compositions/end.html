@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#cfcac2; }
+    #end-whip { position:absolute; inset:0; }
+    #end-cam { position:absolute; left:-560px; top:0; width:3440px; height:1920px; transform-origin:30% 75%; }
+    #end-cam img { width:100%; height:100%; display:block; }
+    #end-logo { position:absolute; left:170px; top:560px; width:740px; height:auto; opacity:0; }
+  </style>
+  <div id="root" data-composition-id="end" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="end-whip"><div id="end-cam"><img src="assets/img/door.png" alt="" /></div></div>
+    <img id="end-logo" src="assets/logo-white.png" alt="Neston" />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#end-whip", { opacity:0, filter:"blur(10px)" }, { opacity:1, filter:"blur(0px)", duration:0.25, ease:"power2.out" }, 0);
+    tl.fromTo("#end-cam", { scale:1.12 }, { scale:1.0, duration:1.6, ease:"power3.out" }, 0);
+    tl.fromTo("#end-logo", { opacity:0, filter:"blur(12px) drop-shadow(0 4px 22px rgba(0,0,0,0.6))" }, { opacity:1, filter:"blur(0px) drop-shadow(0 4px 22px rgba(0,0,0,0.6))", duration:0.3, ease:"power4.out" }, 0.25);
+    window.__timelines["end"] = tl;
+  </script>
+</template>
