@@ -95,3 +95,4 @@ I can't see which URLs from here. Likely candidates: `/my-account/` sub-pages, `
 - 2026-12-17: Square Tile Insert / Square Max spec sheet Rev 1.1 uploaded (media 442) and linked from Technical Documents (page 372).
 - 2026-12-17: Spec sheet link added under the At a glance table on /square-tile-insert-grates/ (page 359).
 - 2026-12-17: Phone changed to 07 3186 5715. Theme neston-child functions.php published (top bar, footer, product call button). Duplicator backup #6 taken first. Page content search-replace and Kevin snippet pending owner approval.
+- 2026-12-18: Installation guides rebuilt as Rev 1.1 (outlet hole: tape inside channel, mark on tape, drill from inside; phone 07 3186 5715). Media 449 (tile insert) and 450 (wedge wire); links updated on 19 posts/pages.
