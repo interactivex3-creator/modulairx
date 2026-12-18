@@ -143,3 +143,6 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 - **Responsibilities:** Jordie (bd-video-creator) makes the reels/Shorts with Ellie. Bree (bd-social-media-manager) makes the Facebook/Instagram posts, the Google Business Profile updates and the weekly "Posts to schedule" doc. Grace (bd-compliance-reviewer) checks Ellie's script like any voiceover. Morgan (bd-marketing-lead) picks the reel's product in the Monday plan.
 - Ellie is AI-generated: switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting when posting. Never present her as a real staff member or a customer, and never have her give testimonials.
 - The email agent (bd-email-marketer, paused) was renamed from Ellie to **Erin** on 19 Dec 2026, so "Ellie" now only means the reel presenter.
+
+## PoYo (added 19 Dec 2026)
+PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). Used for Ellie's talking video (OmniHuman 2.0, 21 credits/second, about 420 per 20 s reel). Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.

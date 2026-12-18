@@ -97,7 +97,7 @@ Every reel must include real photos of products **installed in a bathroom or kit
 Every reel now features **Ellie**, our AI on-camera presenter, talking to camera, with **B-roll of the product the reel is about** cut in as she names it.
 Full method, image files and voice: `marketing/bathroom-deals/brand-assets/ellie/README.md`. In short:
 - Ellie's voice replaces "Matt" for reels. Ellie's voice (owner's choice, 19 Dec 2026): **"Elle - light & friendly Australian", voice_id `lQqSwQSyea2v9sUyTSmI`** (eleven_v4, 1 take). Matt stays only as a fallback narrator if the owner asks.
-- Make Ellie talk with Runway `generate_talking_video` (image = Ellie portrait, audio = her ElevenLabs line). If that's impossible, mark **"NEEDS ELLIE VIDEO"** and hand over the script; never ship a reel without her.
+- Make Ellie talk with **PoYo OmniHuman 2.0** (image = Ellie portrait, audio = her ElevenLabs line; 21 PoYo credits/second; steps in the README and the `poyo-ai-models` skill), falling back to Runway `generate_talking_video`. If that's impossible, mark **"NEEDS ELLIE VIDEO"** and hand over the script; never ship a reel without her.
 - Build with `tools/avatar_reel.py` (not make_reel.py): Ellie for the hook, benefit/warranty line and sign-off; full-frame B-roll of the featured product (installed shots first) timed to her words; music under; logo card low; no on-screen text; no location.
 - B-roll must show the product the reel is about. If it has no installed photo, use its cut-outs, plus same-range same-finish installed shots worded so they aren't claimed to be the featured product.
 - Hand-off notes must remind the owner to switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting.
