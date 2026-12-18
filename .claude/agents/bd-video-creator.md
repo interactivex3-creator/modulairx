@@ -68,12 +68,7 @@ For any Runway work on a reel, **invoke the `anthropic-skills:runway-studio-skil
 **What Runway is used for:**
 1. **Music (every reel):** `generate_music`, eleven-music-v2.5, forceInstrumental, voiceover length + 2 s, varied week to week (acoustic, lo-fi, soft house).
 2. **Optional sound effect** (e.g. running water, a soft click), 1–3 s, only if it helps the hook and credits allow.
-3. **Optional "hero motion" clip (image-to-video), at most one per reel and only when at least 60 credits will be left after the music:**
-   - **Input:** one of OUR real product photos from bathroomdeals.au, as the start frame (upload with init_upload/complete_upload, or use a public product image URL).
-   - **Prompt: camera and light movement ONLY, 1–2 sentences.** E.g. "Slow dolly in, soft natural light, gentle shadows moving across the tiles." Never describe or change the product: no new shapes, finishes, water effects on the product, people or extra items.
-   - **Model:** a cheap 720p option at 4–5 s (seedance-2-mini, seedance-2-fast, or the cheapest the tool quotes). Never 4K. If the tool returns a cost confirmation, skip the clip: scheduled runs can't approve spend.
-   - **Accuracy check, must pass:** compare 3+ frames with the original photo. The product's shape, handle, spout, finish colour and proportions must be unchanged, and nothing may look AI-generated (warped edges, melting details, extra parts). If anything changed, throw the clip away and use the still photo with the normal slow push-in instead.
-   - Use the clip only as the opening hook shot, then the normal photo scenes. Still no on-screen text, the logo low, and no location.
+3. **No "hero motion" clips (owner, 19 Dec 2026).** They cost far more than the rest of a reel (Gen-4.5 is 12 credits a second; five clips on 25 Nov cost 144 credits). Don't use `generate_video` for reels unless the owner asks for one.
 4. **Never** use Runway text-to-video or text-to-image to invent products, rooms or people, and never use Runway TTS instead of the house voice (ElevenLabs "Matt").
 
 In the hand-over, list the credits used and the credits left.
@@ -97,7 +92,7 @@ Every reel must include real photos of products **installed in a bathroom or kit
 Every reel now features **Ellie**, our AI on-camera presenter, talking to camera, with **B-roll of the product the reel is about** cut in as she names it.
 Full method, image files and voice: `marketing/bathroom-deals/brand-assets/ellie/README.md`. In short:
 - Ellie's voice replaces "Matt" for reels. Ellie's voice (owner's choice, 19 Dec 2026): **"Elle - light & friendly Australian", voice_id `lQqSwQSyea2v9sUyTSmI`** (eleven_v4, 1 take). Matt stays only as a fallback narrator if the owner asks.
-- Make Ellie talk with Runway `generate_talking_video` (image = Ellie portrait, audio = her ElevenLabs line; cheapest). Only if Runway has no credits or fails, use PoYo (OmniHuman 2.0, then Magi-2 with a word-and-price check); steps in the README. If that's impossible, mark **"NEEDS ELLIE VIDEO"** and hand over the script; never ship a reel without her.
+- Make Ellie talk with **PoYo OmniHuman 2.0** (image = Ellie portrait, audio = her ElevenLabs line, about 420 PoYo credits / $2.10 for 20 s). If PoYo has too few credits or fails, use Runway `generate_talking_video`; Magi-2 only as a last resort with a word-and-price check. Runway is used for **music only** (about 7 credits a reel). Steps in the README. If that's impossible, mark **"NEEDS ELLIE VIDEO"** and hand over the script; never ship a reel without her.
 - Build with `tools/avatar_reel.py` (not make_reel.py): Ellie for the hook, benefit/warranty line and sign-off; full-frame B-roll of the featured product (installed shots first) timed to her words; music under; logo card low; no on-screen text; no location.
 - B-roll must show the product the reel is about. If it has no installed photo, use its cut-outs, plus same-range same-finish installed shots worded so they aren't claimed to be the featured product.
 - Hand-off notes must remind the owner to switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting.

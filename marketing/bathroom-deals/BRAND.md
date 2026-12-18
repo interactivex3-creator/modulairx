@@ -132,7 +132,7 @@ Besides the weekly brand-new article, Sienna drafts improvements to **3 existing
 Bree (posts), Jordie (reels) and Max (paid ads) use the `anthropic-skills:ad-creation` skill with the brief in `marketing/bathroom-deals/ad-brief.md`: angle, then hook, then copy that sells the click, then creative spec. Feed images are now 4:5 (1080×1350). House rules override the skill (no text on reels, compliance rules above). Paid-ad KPIs (AOV, max acquisition cost, budget) are TBC from the owner.
 
 ## Runway for reels (owner, 21 Nov 2026)
-Jordie uses the `anthropic-skills:runway-studio-skills` skill. Runway makes the **music** (about 10 credits per reel) and, only when credits allow, **one short "hero motion" clip animated from our own real product photo** (camera movement only, checked frame by frame so the product is unchanged; otherwise thrown away). No AI-invented products, rooms or people. Runway credits were **23 on 21 Nov 2026**: the owner needs to top up for more than about 2 reels.
+Jordie uses the `anthropic-skills:runway-studio-skills` skill. Runway makes the **music only** (about 7 credits per reel). **No hero motion clips** (owner, 19 Dec 2026: too expensive). Ellie's talking video comes from PoYo OmniHuman 2.0 first (see the Ellie section). No AI-invented products, rooms or people. Runway credits were **23 on 21 Nov 2026**: the owner needs to top up for more than about 2 reels.
 
 ## YouTube (added 22 Nov 2026)
 Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also posted as a YouTube Short, scheduled by the owner for the same time as the Facebook/Instagram reel. The weekly doc gives the title, description and steps. Same rules as reels: no on-screen text, no location, compliance per this brief.
@@ -145,4 +145,4 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 - The email agent (bd-email-marketer, paused) was renamed from Ellie to **Erin** on 19 Dec 2026, so "Ellie" now only means the reel presenter.
 
 ## PoYo (added 19 Dec 2026)
-PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). Backup for Ellie's talking video when Runway has no credits (Runway is cheaper: about $0.45 a reel vs $1.40–2.10 on PoYo). Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.
+PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). First choice for Ellie's talking video (owner, 19 Dec 2026): OmniHuman 2.0, about $2.10 a 20 s reel at $5 per 1,000 credits. Runway's talking video is the backup until its real price is known. Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.
