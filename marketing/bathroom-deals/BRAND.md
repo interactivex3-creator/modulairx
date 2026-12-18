@@ -146,3 +146,6 @@ Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also p
 
 ## PoYo (added 19 Dec 2026)
 PoYo (api.poyo.ai) is connected through a network secret on the cloud environment (no connector). First choice for Ellie's talking video (owner, 19 Dec 2026): OmniHuman 2.0, about $2.10 a 20 s reel at $5 per 1,000 credits. Runway's talking video is the backup until its real price is known. Skill: `.agents/skills/poyo-ai-models`. Never put the key in files or chat.
+
+## Ellie lifestyle images (owner, 19 Dec 2026)
+Bree makes AI images of Ellie in bathroom scenes with real Bathroom Deals products (vanities, shower on rails) for the website and social. Only images with Ellie may be AI-made. Each must match the real product photo exactly (checked against it), in-stock products only, no text or location, owner approves before use, never used as a product's main/gallery image or as a testimonial, and the "AI info" label is switched on for social. Details: `.claude/agents/bd-social-media-manager.md`.
