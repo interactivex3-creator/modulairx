@@ -136,3 +136,10 @@ Jordie uses the `anthropic-skills:runway-studio-skills` skill. Runway makes the 
 
 ## YouTube (added 22 Nov 2026)
 Channel: **https://www.youtube.com/@bathroomdealsau**. The weekly reel is also posted as a YouTube Short, scheduled by the owner for the same time as the Facebook/Instagram reel. The weekly doc gives the title, description and steps. Same rules as reels: no on-screen text, no location, compliance per this brief.
+
+## Ellie, our reel presenter, and who makes social content (owner, 18 Dec 2026)
+- **All future reels and YouTube Shorts feature Ellie** (AI presenter) talking to camera, with B-roll of the product the reel is about. Details, images and voice: `brand-assets/ellie/README.md`.
+- Ellie's voice: a female Australian ElevenLabs voice, **owner to choose** from 3 samples (Rachel, Elle, Liz); Rachel is the stand-in until then.
+- **Responsibilities:** Jordie (bd-video-creator) makes the reels/Shorts with Ellie. Bree (bd-social-media-manager) makes the Facebook/Instagram posts, the Google Business Profile updates and the weekly "Posts to schedule" doc. Grace (bd-compliance-reviewer) checks Ellie's script like any voiceover. Morgan (bd-marketing-lead) picks the reel's product in the Monday plan.
+- Ellie is AI-generated: switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting when posting. Never present her as a real staff member or a customer, and never have her give testimonials.
+- Name clash: the paused email agent is also called "Ellie" on the dashboard.

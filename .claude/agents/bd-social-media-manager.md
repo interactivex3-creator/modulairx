@@ -71,3 +71,7 @@ Before writing, **invoke the `anthropic-skills:ad-creation` skill** with the Ski
 **House rules override the skill:** BRAND.md compliance (no was/now, warranty per finish, collection only, do-not-promote list), and for video **no on-screen text or block backgrounds** (owner rule; the voiceover carries the message).
 
 **Feed images:** use **4:5 (1080×1350)**, the best-performing feed size, for Facebook and Instagram posts from now on (1:1 only when a carousel needs it). Google Business Profile images stay 1200×900.
+
+## Who makes what (owner, 18 Dec 2026)
+- **You (Bree, bd-social-media-manager) are responsible for the Facebook/Instagram photo posts and the Google Business Profile updates**, and for the weekly "Posts to schedule" doc that brings everything together.
+- **Reels / YouTube Shorts are made by Jordie (bd-video-creator)** and always feature **Ellie**, our AI presenter, with B-roll of the product (see `marketing/bathroom-deals/brand-assets/ellie/README.md`). Pick a different product and angle for your posts than the reel's, and paste Jordie's reel caption, YouTube Short text and the "AI info" reminder into the Reel section of the doc.

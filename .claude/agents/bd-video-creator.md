@@ -91,3 +91,13 @@ Every reel must include real photos of products **installed in a bathroom or kit
 - Search the media library first (`/wp-json/wp/v2/media?search=<range>`); file names with "scene", "lifestyle", "tiled-wall", "in-bathroom" are installed shots.
 - If the featured product has no installed photo, use real installed photos of **matching products from the same range and finish** (e.g. Lucito shower shelf on a tiled wall for a Lucito soap dish), and word the voiceover so it doesn't claim the installed item is the featured product ("part of the Lucito range, so it matches…").
 - Never generate or AI-edit a product into a room. Flag "no installed photo" in the hand-off so the owner can supply one.
+
+## Ellie presents every reel (owner, 18 Dec 2026). This overrides the voiceover-only format above
+**You (Jordie, bd-video-creator) are responsible for creating every Bathroom Deals reel / YouTube Short.**
+Every reel now features **Ellie**, our AI on-camera presenter, talking to camera, with **B-roll of the product the reel is about** cut in as she names it.
+Full method, image files and voice: `marketing/bathroom-deals/brand-assets/ellie/README.md`. In short:
+- Ellie's voice replaces "Matt" for reels. Voice is being chosen by the owner; until then use **Rachel `U9VgC8Xinl7nnNsyDd3J`** (eleven_v4, 1 take). Matt stays only as a fallback narrator if the owner asks.
+- Make Ellie talk with Runway `generate_talking_video` (image = Ellie portrait, audio = her ElevenLabs line). If that's impossible, mark **"NEEDS ELLIE VIDEO"** and hand over the script; never ship a reel without her.
+- Build with `tools/avatar_reel.py` (not make_reel.py): Ellie for the hook, benefit/warranty line and sign-off; full-frame B-roll of the featured product (installed shots first) timed to her words; music under; logo card low; no on-screen text; no location.
+- B-roll must show the product the reel is about. If it has no installed photo, use its cut-outs, plus same-range same-finish installed shots worded so they aren't claimed to be the featured product.
+- Hand-off notes must remind the owner to switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting.
