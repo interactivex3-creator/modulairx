@@ -44,7 +44,11 @@ while True:
             big = photo.resize((zw, zh), Image.BILINEAR)
             l, tp = (zw - W) // 2, (zh - H) // 2
             pic = big.crop((l, tp, l + W, tp + H))
-            a = min(1.0, (t - s) * FPS / BLEND, (e - t) * FPS / BLEND)
+            # dissolve only where the B-roll meets Ellie; back-to-back product shots cut straight to each other
+            # (otherwise Ellie shows through between shots; owner rule 19 Dec 2026: B-roll stays on the product)
+            fade_in = not any(abs(pe - s) < 0.02 for _, pe, _ in broll)
+            fade_out = not any(abs(ps - e) < 0.02 for ps, _, _ in broll)
+            a = min(1.0, (t - s) * FPS / BLEND if fade_in else 1.0, (e - t) * FPS / BLEND if fade_out else 1.0)
             frame = Image.blend(frame, pic, a)
             break
     frame.paste(overlay, (0, 0), overlay)

@@ -155,3 +155,4 @@ Bree makes AI images (with **PoYo only**) of Ellie in bathroom scenes with real 
 - Show products installed in a bathroom, not just white-background product shots.
 - B-roll stays on the product; don't keep cutting back to Ellie.
 - Ellie appears on camera only at the start (the hook) and in the last 4 seconds; everything else is lifestyle/installed images with her voice over them.
+- The Bathroom Deals logo goes straight onto the video with its transparent background: no white card or bubble behind it (19 Dec 2026).

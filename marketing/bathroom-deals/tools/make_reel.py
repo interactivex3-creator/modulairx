@@ -57,7 +57,8 @@ NAVY = (52, 73, 94)      # logo navy
 TEAL = (137, 188, 190)   # logo teal
 GREY = (90, 98, 110)
 BG = (255, 255, 255)
-LOGO_CARD = (350, 1640, 730, 1760)  # small white card with the logo, low on every frame (owner, 19 Nov 2026)
+LOGO_CARD = (350, 1640, 730, 1760)  # area for the logo, low on every frame (owner, 19 Nov 2026)
+LOGO_ON_CARD = False  # owner, 19 Dec 2026: transparent logo straight on the video, no white card behind it
 DEFAULT_LOGO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "brand-assets", "bathroom-deals-logo.png")
 FONT_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FONT_REG = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -131,7 +132,8 @@ def text_layer(scene, logo=None):
                 d.text(((W - tw) / 2, y + pad - 14), line, font=fnt_, fill=NAVY)
                 y += h + 12
     if logo is not None:
-        rounded_panel(layer, LOGO_CARD, (255, 255, 255, 240), radius=30)
+        if LOGO_ON_CARD:
+            rounded_panel(layer, LOGO_CARD, (255, 255, 255, 240), radius=30)
         lw, lh = LOGO_CARD[2] - LOGO_CARD[0] - 60, LOGO_CARD[3] - LOGO_CARD[1] - 36
         scale = min(lw / logo.width, lh / logo.height)
         lg = logo.resize((round(logo.width * scale), round(logo.height * scale)), Image.LANCZOS)

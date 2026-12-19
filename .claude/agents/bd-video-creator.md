@@ -104,3 +104,5 @@ Full method, image files and voice: `marketing/bathroom-deals/brand-assets/ellie
 4. **Ellie on camera only at the start and in the last 4 seconds.** Structure: Ellie talking to camera for the hook (about 3–5 s, at least 4 s if made with OmniHuman) → lifestyle/installed product images for everything in between, with Ellie's voice continuing over them as a voiceover → Ellie on camera for the **last 4 seconds** (the sign-off).
    - Make ONE ElevenLabs voice track for the whole reel. Cut it into the intro part and the last 4 s, and make Ellie's talking video only for those two parts (two short PoYo OmniHuman clips, so it costs about half as much as before).
    - Build the base with `marketing/bathroom-deals/tools/ellie_base.py intro.mp4 outro.mp4 <total s> base.mp4`, then run `avatar_reel.py` with `"avatar": "base.mp4"`, `"speech": "<full voice file>"`, `"crop": [0,0,720,1280]`, and B-roll covering every second from the end of the intro to 4 s before the end.
+
+5. **Logo: transparent, no white card or bubble behind it (owner, 19 Dec 2026).** The reel builder places the transparent Bathroom Deals logo straight onto the video, low on the frame.
