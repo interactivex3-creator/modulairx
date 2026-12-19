@@ -26,3 +26,6 @@ Every Bathroom Deals reel / YouTube Short features **Ellie** talking to camera, 
 5. Build with `marketing/bathroom-deals/tools/avatar_reel.py`: Ellie is the base; cut in full-frame **B-roll of the product the reel is about** (installed/lifestyle shots first, then cut-outs) exactly when she names each product/finish/feature; keep her on screen for the hook, the warranty/benefit line and the sign-off. Music under her voice (Runway music), logo card low, NO on-screen text, NO location.
 6. Check frames (no watermark, no wrong product) and loudness; file under 2.9 MB.
 7. When posting: turn on Meta's **"AI info"** label (Ellie is AI-generated) and YouTube's "Altered or synthetic content" = Yes.
+
+## Reel layout (owner, 19 Dec 2026)
+Ellie is on camera **only for the opening hook and the last 4 seconds**. Everything in between is installed/lifestyle images of the product, with her voice carrying on as a voiceover; don't cut back to her mid-reel. Prices: a single "from $X" price, never every finish. One voice track for the whole reel; talking video only for the intro and outro pieces (each at least 4 s for OmniHuman); assemble with `tools/ellie_base.py`, then `tools/avatar_reel.py` with `speech` set to the full voice file.

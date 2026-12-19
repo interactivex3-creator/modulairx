@@ -1,4 +1,4 @@
-"""Usage: python3 avatar_reel.py storyboard.json  (keys: avatar, out, cover, cover_at, crop [x,y,w,h], music, music_volume, broll [{start,end,image|images}]).
+"""Usage: python3 avatar_reel.py storyboard.json  (keys: avatar, out, cover, cover_at, crop [x,y,w,h], music, music_volume, broll [{start,end,image|images}], optional speech = a voice file to use instead of the avatar video's own sound).
 Avatar video as the base, with full-frame product B-roll cut in at set times, logo card, music under the voice."""
 import json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -54,7 +54,8 @@ while True:
     i += 1
 enc.stdin.close(); enc.wait(); dec.wait()
 speech = os.path.join(base, "speech.wav")
-subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", src, "-vn", "-ac", "1", "-ar", "48000", speech], check=True)
+voice_src = os.path.join(base, sb["speech"]) if sb.get("speech") else src
+subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", voice_src, "-vn", "-ac", "1", "-ar", "48000", speech], check=True)
 mr.add_audio(silent, out, speech, os.path.join(base, sb["music"]), 0.0, float(sb.get("music_volume", 0.2)))
 os.remove(silent)
 mr.shrink_to_limit(out)

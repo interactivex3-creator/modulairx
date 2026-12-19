@@ -96,3 +96,11 @@ Full method, image files and voice: `marketing/bathroom-deals/brand-assets/ellie
 - Build with `tools/avatar_reel.py` (not make_reel.py): Ellie for the hook, benefit/warranty line and sign-off; full-frame B-roll of the featured product (installed shots first) timed to her words; music under; logo card low; no on-screen text; no location.
 - B-roll must show the product the reel is about. If it has no installed photo, use its cut-outs, plus same-range same-finish installed shots worded so they aren't claimed to be the featured product.
 - Hand-off notes must remind the owner to switch on Meta's "AI info" label and YouTube's "altered or synthetic content" setting.
+
+## Reel production rules (owner, 19 Dec 2026). These override anything above that conflicts.
+1. **Prices: "from" price only.** Say and write one starting price, e.g. "from $95". Never list the price of every colour or finish. The caption may add "see all finishes at bathroomdeals.au/…".
+2. **Show the product installed.** Use photos of the product (or the same range in the same finish) installed in a real bathroom; plain white-background product shots only when no installed shot exists, and say so in the hand-off. Approved Ellie lifestyle images (Bree's) may be used once the owner has approved them.
+3. **B-roll stays on the product.** Once the B-roll starts, don't cut back to Ellie in the middle. Let the product shots run one after another (about 2–3 s each, slow push-in).
+4. **Ellie on camera only at the start and in the last 4 seconds.** Structure: Ellie talking to camera for the hook (about 3–5 s, at least 4 s if made with OmniHuman) → lifestyle/installed product images for everything in between, with Ellie's voice continuing over them as a voiceover → Ellie on camera for the **last 4 seconds** (the sign-off).
+   - Make ONE ElevenLabs voice track for the whole reel. Cut it into the intro part and the last 4 s, and make Ellie's talking video only for those two parts (two short PoYo OmniHuman clips, so it costs about half as much as before).
+   - Build the base with `marketing/bathroom-deals/tools/ellie_base.py intro.mp4 outro.mp4 <total s> base.mp4`, then run `avatar_reel.py` with `"avatar": "base.mp4"`, `"speech": "<full voice file>"`, `"crop": [0,0,720,1280]`, and B-roll covering every second from the end of the intro to 4 s before the end.

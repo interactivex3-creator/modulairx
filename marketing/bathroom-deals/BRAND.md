@@ -149,3 +149,9 @@ PoYo (api.poyo.ai) is connected through a network secret on the cloud environmen
 
 ## Ellie lifestyle images (owner, 19 Dec 2026)
 Bree makes AI images (with **PoYo only**) of Ellie in bathroom scenes with real Bathroom Deals products (vanities, shower on rails) for the website and social. Only images with Ellie may be AI-made. Each must match the real product photo exactly (checked against it), in-stock products only, no text or location, owner approves before use, never used as a product's main/gallery image or as a testimonial, and the "AI info" label is switched on for social. Details: `.claude/agents/bd-social-media-manager.md`.
+
+## Reel production rules (owner, 19 Dec 2026)
+- Prices in reels: one "from $X" starting price only, never every colour's price.
+- Show products installed in a bathroom, not just white-background product shots.
+- B-roll stays on the product; don't keep cutting back to Ellie.
+- Ellie appears on camera only at the start (the hook) and in the last 4 seconds; everything else is lifestyle/installed images with her voice over them.
