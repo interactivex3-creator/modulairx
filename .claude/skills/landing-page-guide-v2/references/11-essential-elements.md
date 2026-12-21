@@ -452,10 +452,16 @@ long-tail search traffic and feeds rich results.
 - 5–10 questions
 - Written in the visitor's words, including the uncomfortable ones (price,
   lock-in, minimum commitment, what happens if it goes wrong)
-- Accessible accordion: real buttons, `aria-expanded`, `aria-controls`, keyboard
-  operable. ShadCN's `Accordion` provides this — do not hand-roll it
-- Answers are in the DOM even when collapsed (crawlable)
-- `FAQPage` JSON-LD if the answers genuinely match the visible content
+- Accessible accordion: real buttons, `aria-expanded`, keyboard operable.
+  ShadCN's `Accordion` provides this — do not hand-roll it
+- **Let collapsed answers unmount.** Radix removes them from the DOM, which is
+  the accessible behaviour: the a11y tree then agrees with
+  `aria-expanded="false"`. Do **not** reach for `forceMount` to make answers
+  crawlable — verified in a real build, that leaves every answer exposed as a
+  `role="region"` with no `hidden` attribute while the trigger still reports
+  collapsed, so a screen-reader user meets all of them at once
+- Crawlability comes from `FAQPage` JSON-LD instead, generated from the same
+  source array as the rendered questions so the two cannot drift apart
 
 ### Copy patterns
 
@@ -493,14 +499,15 @@ Never open with "Great question!" and never bury the answer in paragraph three.
 ### Failure modes
 - Questions written to showcase features rather than resolve doubt
 - A custom accordion with `div` triggers and no `aria-expanded`
-- Answers rendered only on open, so search engines never see them
+- Relying on the accordion alone for SEO, with no structured data
 - Animating `height: auto` directly, causing a janky snap
 - Twelve questions, none of which mentions price
 
 ### Done when
 At least one question addresses price and one addresses risk, the accordion is
-fully keyboard operable, answers are present in the DOM when collapsed, and the
-expand animation is smooth.
+fully keyboard operable, collapsed answers are absent from the a11y tree, the
+`FAQPage` JSON-LD parses and matches the visible questions, and the expand
+animation is smooth.
 
 ---
 
@@ -634,7 +641,13 @@ Run these after all 11 are in place:
   visible and no entrance animation hides anything
 - **JS-off pass** — scroll-revealed sections are still readable
 - **Contrast pass** — all text, especially muted footer and caption text,
-  passes 4.5:1 (3:1 for text at 24px+/19px bold+)
+  passes 4.5:1 (3:1 for text at 24px+/19px bold+). If you script this, convert
+  colours through a canvas: Tailwind v4 emits `oklab(... / alpha)`, which a
+  naive `match(/[\d.]+/g)` parse reads as near-black and reports as a false
+  failure. Composite every alpha layer onto its real backdrop, and skip
+  `aria-hidden` decoration
 - **Mobile pass** — 320px, 375px, and 768px: no horizontal scroll, CTA above the
-  fold, touch targets ≥44px
+  fold. Touch targets: WCAG 2.5.8 (AA) asks for 24×24px, not 44×44px, and
+  exempts links inline in a sentence; 44px is the AAA / platform-guideline
+  target worth hitting for real buttons and CTAs
 - **Core Web Vitals** — LCP < 2.5s, CLS < 0.1, INP < 200ms

@@ -321,14 +321,16 @@ When creating landing pages, always use:
 Before creating any landing page, ensure these components are installed:
 
 ```bash
-npx shadcn-ui@latest add button
-npx shadcn-ui@latest add card
-npx shadcn-ui@latest add accordion
-npx shadcn-ui@latest add badge
-npx shadcn-ui@latest add avatar
-npx shadcn-ui@latest add separator
-npx shadcn-ui@latest add input
+npx shadcn@latest init -b radix -p nova --css-variables -y
+npx shadcn@latest add button card accordion badge avatar separator input
 ```
+
+> **Stack note.** `shadcn-ui` is the deprecated package name — use `shadcn`.
+> `create-next-app@latest` now scaffolds Next 16 / React 19 / Tailwind v4,
+> which has **no `tailwind.config.ts`** (tokens move into CSS under `@theme`).
+> `references/component-examples.md` covers both Tailwind versions, the current
+> CLI flags, an offline fallback for when `ui.shadcn.com` is unreachable, and
+> the Next 16 prerender rules — read it before scaffolding.
 
 **IMPORTANT**: ShadCN components are STARTING POINTS, not final designs. Customize them heavily:
 - Modify default styles in component files

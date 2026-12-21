@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+/* ============================================================
+   MODULAIR X — DESIGN SYSTEM
+   Direction: technical / drafting-table industrial.
+   Dark graphite ground, blueprint grid, signal-yellow accent.
+   ============================================================ */
+
+@theme {
+  /* Type */
+  --font-display: var(--font-archivo), ui-sans-serif, sans-serif;
+  --font-body: var(--font-plex-sans), ui-sans-serif, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+
+  /* Dominant 60% — graphite ground */
+  --color-ink: #0b0e11;
+  --color-ink-raised: #12171d;
+  --color-ink-line: #1e262f;
+
+  /* Neutral 30% — cool steel */
+  --color-chalk: #e9eef3;
+  --color-steel: #93a1b0;
+  --color-steel-dim: #7d8a99;
+
+  /* Accent 10% — signal yellow (site-safety language) */
+  --color-signal: #fbcb10;
+  --color-signal-ink: #0b0e11;
+
+  /* Secondary accent — drafting cyan, atmosphere only */
+  --color-draft: #38bdf8;
+
+  /* Motion */
+  --ease-brand: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Fluid display scale — dramatic jumps, not subtle steps */
+  --text-display-xl: clamp(2.5rem, 5.4vw, 4.75rem);
+  --text-display-xl--line-height: 0.93;
+  --text-display-lg: clamp(2rem, 3.9vw, 3.25rem);
+  --text-display-lg--line-height: 1;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background-color: var(--color-ink);
+    color: var(--color-chalk);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    /* Never a flat ground: a drafting grid, barely there */
+    background-image:
+      linear-gradient(to right, rgb(147 161 176 / 0.055) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(147 161 176 / 0.055) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  ::selection {
+    background: var(--color-signal);
+    color: var(--color-signal-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-signal);
+    outline-offset: 3px;
+  }
+}
+
+@utility rule-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+@layer utilities {
+  .reveal {
+    opacity: 0;
+    transform: translateY(26px);
+    transition:
+      opacity 560ms var(--ease-brand),
+      transform 560ms var(--ease-brand);
+  }
+  .reveal[data-visible='true'] {
+    opacity: 1;
+    transform: none;
+  }
+
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(30px); }
+    to   { opacity: 1; transform: none; }
+  }
+  .animate-rise { animation: rise 620ms var(--ease-brand) both; }
+}
+
+/* Content must never be hidden from reduced-motion users */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal { opacity: 1 !important; transform: none !important; }
+}
+
+@keyframes acc-down {
+  from { height: 0; opacity: 0; }
+  to   { height: var(--radix-accordion-content-height); opacity: 1; }
+}
+@keyframes acc-up {
+  from { height: var(--radix-accordion-content-height); opacity: 1; }
+  to   { height: 0; opacity: 0; }
+}

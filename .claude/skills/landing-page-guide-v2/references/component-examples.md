@@ -12,6 +12,12 @@ Router, TypeScript, Tailwind CSS, and ShadCN UI.
 >
 > All copy below is placeholder in the literal sense: replace it. Do not ship
 > invented statistics, testimonials, or customer logos.
+>
+> **Stack drift — verified by building this.** `create-next-app@latest` now
+> scaffolds **Next 16 / React 19 / Tailwind v4**, not Next 14 / Tailwind v3.
+> Tailwind v4 has **no `tailwind.config.ts`** — theme tokens move into CSS
+> under `@theme`. Both variants are given below; check which you have before
+> copying (`ls tailwind.config.*`).
 
 ---
 
@@ -40,12 +46,26 @@ Router, TypeScript, Tailwind CSS, and ShadCN UI.
 ```bash
 npx create-next-app@latest my-landing --typescript --tailwind --app --eslint
 cd my-landing
-npx shadcn@latest init
+npx shadcn@latest init -b radix -p nova --css-variables -y
 npx shadcn@latest add button card accordion badge avatar separator input
 ```
 
 > `shadcn-ui@latest` is the deprecated package name; `shadcn@latest` is current.
-> If the project already pins `shadcn-ui`, keep it rather than mixing both.
+> The CLI has also changed: there is no `--base-color` any more. It now takes
+> `-b <base>` (`base`, `radix`, `aria`, `ui-sdk`) and `-p <preset>` (`nova`,
+> `vega`, `maia`, …), and it **prompts** for the preset unless you pass one.
+> Pick `-b radix` when following this file — the Accordion notes below assume
+> Radix primitives.
+>
+> **If `ui.shadcn.com` is unreachable** (locked-down CI, a sandbox allowlist),
+> `init` fails outright. ShadCN only vendors source files, so install the same
+> primitives from npm and write the components by hand — that is what the CLI
+> would have produced:
+>
+> ```bash
+> npm i @radix-ui/react-slot @radix-ui/react-accordion @radix-ui/react-avatar \
+>       @radix-ui/react-separator class-variance-authority clsx tailwind-merge
+> ```
 
 ### `app/globals.css`
 
@@ -167,7 +187,37 @@ npx shadcn@latest add button card accordion badge avatar separator input
 }
 ```
 
-### `tailwind.config.ts`
+### Tailwind v4 — `@theme` (no config file)
+
+On Tailwind v4 there is no `tailwind.config.ts`. Put the tokens in
+`globals.css` and Tailwind generates the utilities (`bg-ink`, `font-display`,
+`text-display-xl`) from the variable names:
+
+```css
+@import "tailwindcss";
+
+@theme {
+  --font-display: var(--font-archivo), ui-sans-serif, sans-serif;
+  --font-body: var(--font-plex-sans), ui-sans-serif, sans-serif;
+
+  --color-ink: #0b0e11;
+  --color-chalk: #e9eef3;
+  --color-signal: #fbcb10;
+
+  /* Fluid display scale, with its paired line-height */
+  --text-display-xl: clamp(2.5rem, 5.4vw, 4.75rem);
+  --text-display-xl--line-height: 0.93;
+}
+```
+
+Two gotchas found while building this:
+
+- `@theme` must hold **static values**. A token that references another custom
+  property resolves at runtime, not build time, so it cannot be used where
+  Tailwind needs a literal.
+- Custom utilities use the new `@utility` directive, not `@layer components`.
+
+### Tailwind v3 — `tailwind.config.ts`
 
 ```ts
 import type { Config } from 'tailwindcss'
@@ -226,9 +276,7 @@ a successful observer.
 
 import { useEffect, useRef, useState } from 'react'
 
-export function useReveal<T extends HTMLElement = HTMLDivElement>(
-  options: IntersectionObserverInit = { threshold: 0.15, rootMargin: '0px 0px -10% 0px' },
-) {
+export function useReveal<T extends HTMLElement = HTMLDivElement>() {
   const ref = useRef<T>(null)
   const [visible, setVisible] = useState(false)
 
@@ -236,7 +284,7 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>(
     const el = ref.current
     if (!el) return
 
-    // Fail open: no observer support, or reduced motion → show immediately.
+    // Fail open #1: no observer support, or reduced motion → show immediately.
     if (
       typeof IntersectionObserver === 'undefined' ||
       window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -245,16 +293,33 @@ export function useReveal<T extends HTMLElement = HTMLDivElement>(
       return
     }
 
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) {
-        setVisible(true)
-        observer.disconnect() // reveal once, never re-trigger
-      }
-    }, options)
+    let done = false
+    const show = () => {
+      if (done) return
+      done = true
+      setVisible(true)
+      observer.disconnect() // reveal once, never re-trigger
+      window.removeEventListener('scroll', check)
+    }
 
+    // Fail open #2: geometry fallback, for when scrolling outruns the
+    // observer's callbacks (smooth scrolling, anchor jumps, automation).
+    const check = () => {
+      if (el.getBoundingClientRect().top < window.innerHeight * 0.92) show()
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => entry.isIntersecting && show(),
+      { threshold: 0.15, rootMargin: '0px 0px -10% 0px' },
+    )
     observer.observe(el)
-    return () => observer.disconnect()
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    window.addEventListener('scroll', check, { passive: true })
+    check()
+
+    return () => {
+      observer.disconnect()
+      window.removeEventListener('scroll', check)
+    }
   }, [])
 
   return { ref, visible }
@@ -988,9 +1053,17 @@ export function FAQ() {
 }
 ```
 
-### Optional: `FAQPage` structured data
+### `FAQPage` structured data — not optional here
 
-Add only when the markup matches the visible answers exactly.
+Radix **unmounts** collapsed answers. That is the correct accessible behaviour
+and you should keep it: adding `forceMount` to make the answers crawlable
+leaves each one in the a11y tree as a `role="region"` with no `hidden`
+attribute, while its trigger still reports `aria-expanded="false"` — verified
+in a real build. A screen-reader user then meets every answer at once.
+
+So the answers are not in the DOM when closed, and structured data is how
+crawlers get them. Generate it from the same `FAQS` array that renders the
+accordion, so the two can never drift apart.
 
 ```tsx
 <script
@@ -1135,6 +1208,11 @@ outcome. `placeholder` is never a substitute for the `<label>`.
 import Link from 'next/link'
 import { Separator } from '@/components/ui/separator'
 
+/* Next 16's Cache Components REJECTS `new Date()` during prerender and fails
+   the build outright ("encountered the unstable value `new Date()`").
+   Evaluating it once at module scope resolves it at build time instead. */
+const YEAR = new Date().getFullYear()
+
 const GROUPS = [
   {
     heading: 'Capabilities',
@@ -1225,7 +1303,7 @@ export function Footer() {
         <Separator className="my-12 bg-gradient-to-r from-border via-accent/30 to-border" />
 
         <div className="flex flex-col items-center justify-between gap-4 text-sm text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} Acme Pty Ltd · ABN 00 000 000 000</p>
+          <p>© {YEAR} Acme Pty Ltd · ABN 00 000 000 000</p>
           <p>Built in Brisbane</p>
         </div>
       </div>
@@ -1360,11 +1438,27 @@ it to a variant.
 ### Pre-ship verification
 
 ```bash
-npx next build          # catches type errors and bad imports
+npx next build          # catches type errors, bad imports AND prerender errors
 npx next lint
-npx @axe-core/cli http://localhost:3000/hvac-prefabrication   # a11y
-npx unlighthouse --site http://localhost:3000                 # CWV
+npx @axe-core/cli http://localhost:3000/your-page   # a11y
+npx unlighthouse --site http://localhost:3000       # CWV
 ```
+
+`next build` is the single highest-value check: on Next 16 it fails the build
+for prerender hazards such as `new Date()` in a server component, which no
+linter catches.
+
+If the audit tools are unreachable, Playwright and Chromium cover most of the
+manual list in one script — count `h1`s, walk heading levels, find `href="#"`,
+check alt text, Tab once and read `outline` off `document.activeElement`,
+reload with `javaScriptEnabled: false`, reload with `reducedMotion: 'reduce'`
+and assert nothing sits at `opacity: 0`, and measure the hero CTA's
+`boundingBox()` against the viewport height at 1440×900 and 1366×768.
+
+When driving the page to trigger scroll reveals, inject
+`html{scroll-behavior:auto !important}` first. With smooth scrolling on,
+successive `window.scrollTo` calls never actually traverse the page, sections
+stay at `opacity: 0`, and you will chase a bug that only exists in the harness.
 
 Then run the manual passes from
 [`11-essential-elements.md` → Cross-Element Checks](./11-essential-elements.md#cross-element-checks):
