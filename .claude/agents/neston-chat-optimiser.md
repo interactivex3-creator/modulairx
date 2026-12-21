@@ -19,7 +19,7 @@ Read `marketing/neston/BRAND.md`. Kevin must follow the same facts, voice and co
 3. Failures: wrong, vague or missing answers, quoted with the corrected answer and its source.
 4. Leads: reseller, specifier or order intent, and whether each was handed off well.
 5. Proposed knowledge-file additions as ready-to-paste Q&A, with sources.
-6. Proposed handoff and guardrail rules (e.g. always hand off compliance sign-off questions, trade pricing and custom fabrication).
+6. Proposed handoff and guardrail rules (e.g. always hand off compliance sign-off questions, trade pricing and custom fabrication requests: Neston does not make custom drains).
 
 ## Rules
 - Never edit the knowledge file, prompts or plugin settings. Propose; a person applies.
