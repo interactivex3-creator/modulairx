@@ -156,3 +156,13 @@ Bree makes AI images (with **PoYo only**) of Ellie in bathroom scenes with real 
 - B-roll stays on the product; don't keep cutting back to Ellie.
 - Ellie appears on camera only at the start (the hook) and in the last 4 seconds; everything else is lifestyle/installed images with her voice over them.
 - The Bathroom Deals logo goes straight onto the video with its transparent background: no white card or bubble behind it (19 Dec 2026).
+
+## New December products on sale (owner, 21 Dec 2026)
+The was/now prices on the new Linkware and tapware lines are a genuine sale, not reference pricing:
+Gabe Hand Shower on Bracket (Black, Brushed Nickel, Brushed Gold), Huntingwood Twin Shower Chrome,
+Liberty Basin Mixer (Chrome, Matt Black). Elle Project Basin Mixer Copper has no sale price.
+- These products CAN be featured in posts, reels, Google updates and blog articles.
+- Use the current sale price as the price ("from $155"). Saying "on sale" is fine.
+- Don't quote the "was" price or a savings amount in marketing copy (standing no-was/now rule), and never promise when the sale ends.
+- Recheck the price on the day of writing; sale prices can end without notice. If the sale has ended, use the new price.
+- They are NOT on the never-promote list of 11 reference-priced products.
