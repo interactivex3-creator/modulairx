@@ -242,7 +242,7 @@ if not WEB:
             ('Rim — back / front', '80 mm / 20 mm'),
             ('Curved end radius', 'R350 mm'),
             ('Waste position', '750 from LH end'),
-            ('', '265 from back edge'),
+            ('', '260 from back edge'),
             ('Overflow', 'Back wall, 62 below rim'),
             ('Waste outlet', 'Ø52 mm')]
     yy = SPY + 12.0

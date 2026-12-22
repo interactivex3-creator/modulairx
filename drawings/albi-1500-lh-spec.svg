@@ -158,7 +158,7 @@
 <text class="font-s" x="299.00" y="108.80" font-size="2.5" text-anchor="start" font-weight="400" fill="#444" letter-spacing="0">Waste position</text>
 <text class="font-s" x="405.00" y="108.80" font-size="2.5" text-anchor="end" font-weight="600" fill="#1a1a1a" letter-spacing="0">750 from LH end</text>
 <text class="font-s" x="299.00" y="115.20" font-size="2.5" text-anchor="start" font-weight="400" fill="#444" letter-spacing="0"></text>
-<text class="font-s" x="405.00" y="115.20" font-size="2.5" text-anchor="end" font-weight="600" fill="#1a1a1a" letter-spacing="0">265 from back edge</text>
+<text class="font-s" x="405.00" y="115.20" font-size="2.5" text-anchor="end" font-weight="600" fill="#1a1a1a" letter-spacing="0">260 from back edge</text>
 <rect class="wash" x="296.60" y="118.10" width="110.80" height="6.4"/>
 <text class="font-s" x="299.00" y="121.60" font-size="2.5" text-anchor="start" font-weight="400" fill="#444" letter-spacing="0">Overflow</text>
 <text class="font-s" x="405.00" y="121.60" font-size="2.5" text-anchor="end" font-weight="600" fill="#1a1a1a" letter-spacing="0">Back wall, 62 below rim</text>
