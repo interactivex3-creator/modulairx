@@ -1,0 +1,31 @@
+{
+  "brand": "Lamina Baths",
+  "tagline": "Thin edge. Deep soak.",
+  "brief": "Freestanding baths that look light and sit solid. Slim edges, clean shapes and a deep soak, at a price that works for a renovator and specs well for a builder. For homeowners mid-renovation and the plumbers, builders and designers who specify for them.",
+  "adjectives": ["plain", "calm", "sure", "light-but-solid", "precise"],
+  "criteria": "Success: reads as an L at 16 px, survives one colour for stickers and etching, avoids the bath-outline cliche, and does not look like the 44% of lettermarks that sit a letter in a tile.",
+  "mockups": ["sticker", "signage", "website", "box", "business-card", "social"],
+  "nav": ["Baths", "Specs", "Where to buy"],
+  "brand_color": "#2B2B2A",
+  "greyscale": false,
+  "designer": "Lamina Baths",
+  "round": 2,
+  "concepts": [
+    {
+      "name": "Section L",
+      "symbol": "masters/mark.svg",
+      "lockup": "masters/horizontal-light.svg",
+      "symbol_on_tile": "export/lamina-mark-app-icon.svg",
+      "lockup_on_dark": "masters/horizontal-dark.svg",
+      "tile_color": "#2B2B2A",
+      "idea": "An L whose hairline stem and deep foot are the tagline: thin edge, deep soak.",
+      "rationale": [
+        "The idea lives in the letter's own proportions, so nothing is drawn literally",
+        "No container, so it avoids the construction 44% of library lettermarks share",
+        "Softened bottom-right corner reads as a basin without depicting a bath",
+        "One colour throughout: survives single-ink print, embroidery and etching",
+        "Three cuts: primary, a thicker small-size cut below 32 px, a thinned reversed cut"
+      ]
+    }
+  ]
+}
