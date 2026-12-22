@@ -57,10 +57,9 @@ spec-sheet and email-footer sizes, as the side-by-side render showed.
 | `horizontal-light`, `main-light` | Eucalypt `#8A9A86` | Charcoal `#2B2B2A` | 2.65 → **12.58 : 1** |
 | `horizontal-dark`, `main-dark` | Sandstone `#C9B8A3` | Stone `#F4F1EC` | 7.34 → **12.58 : 1** |
 
-**Note the second row — it went beyond what was asked.** Once BATHS matches LAMINA on the light
-lockup, leaving it tinted on dark makes the two inconsistent, so the dark lockup was changed to match.
-Sandstone at 7.34 : 1 was legible, so this was consistency, not legibility. Easy to revert if the
-tinted sub-label is wanted on dark.
+The dark lockup was changed for consistency rather than legibility — sandstone at 7.34 : 1 was
+perfectly readable. Raised as going beyond the brief and **confirmed on 22 Dec: keep it consistent.**
+BATHS now matches LAMINA on every background.
 
 BATHS is now separated from LAMINA by size and tracking alone, not colour. Every lockup is one colour,
 which also means every one of them survives single-ink print.
