@@ -1,5 +1,6 @@
-"""Albi 1500 back-to-wall corner bath (RH) — procedural Blender model.
-Driven by the same dimensions as drawing HC-ALBI-1500-RH-01.
+"""Albi 1500 back-to-wall corner bath (LH) — procedural Blender model.
+Driven by the same dimensions as drawing HC-ALBI-1500-LH-01.
+Geometry measured off the manufacturer plan: every arc fitted, not assumed.
 Built in millimetres, exported in metres."""
 import bpy, bmesh, math, os
 from mathutils import Vector
@@ -7,20 +8,23 @@ from mathutils import Vector
 OUT, N, BOWL_LOOPS = '/home/user/modulairx/models', 160, 18
 
 L, W          = 1500.0, 720.0
-RSTR          = 260.0
-RAD           = W - RSTR                 # 460  curved end radius
-CX            = L - RAD                  # 1040 its centre
+R_OUT         = 350.0                    # outer curved-end radius (fitted)
+CX, CY        = L - R_OUT, W - R_OUT     # 1150, 370 — arc centre
+                                         # right edge straight 0..370; front straight 0..1150
 RIM_T, RIM_B  = 80.0, 20.0
 H_OA, H_INT   = 569.0, 439.0
 H_FLOOR       = H_OA - H_INT             # 130
 TAPER         = 90.0                     # inward lean of exposed faces
 WELL_L, WELL_W= 1020.0, 420.0
-WX0, WY0      = 235.0, (W - WELL_W) / 2.0
+WX0           = 245.0
+WELL_CY       = 370.0                       # well centreline (not the body centreline)
+WY0, WY1      = WELL_CY - WELL_W/2, WELL_CY + WELL_W/2   # 160 / 580
 R_WELL        = WELL_W / 2.0
 R_SHELL_L     = (W - RIM_T - RIM_B) / 2.0   # 310
-LC            = 330.0
-R_SHELL_R     = 440.0
-WASTE_X, WASTE_Y, WASTE_R = 750.0, 265.0, 26.0
+OPEN_CY       = (RIM_T + (W - RIM_B)) / 2.0 # 390 — opening centreline
+LC            = RIM_B + R_SHELL_L           # 330
+R_SHELL_R     = R_OUT - RIM_B               # 330 — opening offset 20 from outer arc
+WASTE_X, WASTE_Y, WASTE_R = 750.0, 260.0, 26.0
 OF_W, OF_H, OF_DROP       = 85.0, 26.0, 62.0
 
 # --------------------------------------------------------------- polylines
@@ -54,25 +58,25 @@ def resample(pts, n):
     return res
 
 def body_outline(r, xr, yf):
-    return (seg((0, 0), (xr, 0), 40) + seg((xr, 0), (xr, RSTR), 8)[1:] +
-            arc(CX, RSTR, r, 0, 90, 48)[1:] +
+    return (seg((0, 0), (xr, 0), 40) + seg((xr, 0), (xr, CY), 8)[1:] +
+            arc(CX, CY, r, 0, 90, 48)[1:] +
             seg((CX, yf), (0, yf), 40)[1:] + seg((0, yf), (0, 0), 18)[1:])
 
-RIM_OUT  = resample(body_outline(RAD, L, W), N)
-BASE_OUT = resample(body_outline(RAD - TAPER, L - TAPER, W - TAPER), N)
+RIM_OUT  = resample(body_outline(R_OUT, L, W), N)
+BASE_OUT = resample(body_outline(R_OUT - TAPER, L - TAPER, W - TAPER), N)
 
-a0 = math.degrees(math.asin((RIM_T - RSTR) / R_SHELL_R))
+a0 = math.degrees(math.asin((RIM_T - CY) / R_SHELL_R))
 OPENING = resample(
     seg((LC, RIM_T), (CX + R_SHELL_R*math.cos(math.radians(a0)), RIM_T), 40) +
-    arc(CX, RSTR, R_SHELL_R, a0, 90, 48)[1:] +
+    arc(CX, CY, R_SHELL_R, a0, 90, 48)[1:] +
     seg((CX, W - RIM_B), (LC, W - RIM_B), 40)[1:] +
-    arc(LC, W/2.0, R_SHELL_L, 90, 270, 32)[1:], N)
+    arc(LC, OPEN_CY, R_SHELL_L, 90, 270, 32)[1:], N)
 
 FLOOR_IN = resample(
     seg((WX0 + R_WELL, WY0), (WX0 + WELL_L - R_WELL, WY0), 40) +
-    arc(WX0 + WELL_L - R_WELL, W/2.0, R_WELL, -90, 90, 32)[1:] +
-    seg((WX0 + WELL_L - R_WELL, W - WY0), (WX0 + R_WELL, W - WY0), 40)[1:] +
-    arc(WX0 + R_WELL, W/2.0, R_WELL, 90, 270, 32)[1:], N)
+    arc(WX0 + WELL_L - R_WELL, WELL_CY, R_WELL, -90, 90, 32)[1:] +
+    seg((WX0 + WELL_L - R_WELL, WY1), (WX0 + R_WELL, WY1), 40)[1:] +
+    arc(WX0 + R_WELL, WELL_CY, R_WELL, 90, 270, 32)[1:], N)
 
 def blend(t):
     return ((1.0 - math.cos(math.pi * t)) / 2.0) ** 1.12
@@ -178,11 +182,11 @@ for o in PARTS:
                        v.co.z * 0.001))
     me.update()
 
-body.name = body.data.name = 'Albi_1500_Corner_Bath_RH'
+body.name = body.data.name = 'Albi_1500_Corner_Bath_LH'
 waste.name = waste.data.name = 'Waste_Outlet'
 ovf.name = ovf.data.name = 'Overflow'
 
-root = bpy.data.objects.new('Albi_1500_RH', None)
+root = bpy.data.objects.new('Albi_1500_LH', None)
 bpy.context.collection.objects.link(root)
 for o in PARTS:
     o.parent = root
@@ -205,11 +209,11 @@ print('NON_MANIFOLD_EDGES', sum(1 for e in bm.edges if len(e.link_faces) not in 
 bm.free()
 
 os.makedirs(OUT, exist_ok=True)
-bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, 'albi-1500-rh.blend'))
-bpy.ops.export_scene.gltf(filepath=os.path.join(OUT, 'albi-1500-rh.glb'),
+bpy.ops.wm.save_as_mainfile(filepath=os.path.join(OUT, 'albi-1500-lh.blend'))
+bpy.ops.export_scene.gltf(filepath=os.path.join(OUT, 'albi-1500-lh.glb'),
                           export_format='GLB', export_apply=True)
 try:
-    bpy.ops.wm.usd_export(filepath=os.path.join(OUT, 'albi-1500-rh.usdz'))
+    bpy.ops.wm.usd_export(filepath=os.path.join(OUT, 'albi-1500-lh.usdz'))
 except Exception as e:
     print('USDZ_SKIPPED', e)
 for o in (body, waste, ovf):
