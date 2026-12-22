@@ -47,25 +47,42 @@ the foot read as a separate underline instead of part of the L.
 Sandstone keeps the role the brand sheet already gives it — packaging, highlights, second colour —
 just not inside the mark.
 
-## Open item: the BATHS label contrast
+## BATHS label darkened (22 Dec)
 
-Not part of this fix, and inherited from the original artwork, but worth recording.
+The tinted BATHS label is gone. It was eucalypt `#8A9A86` on stone at **2.65 : 1** — washed out at
+spec-sheet and email-footer sizes, as the side-by-side render showed.
 
-| Lockup | BATHS colour | On | Contrast |
+| Lockup | BATHS was | BATHS now | Contrast |
 |---|---|---|---|
-| `horizontal-light` | Eucalypt `#8A9A86` | Stone `#F4F1EC` | **2.65 : 1** |
-| `horizontal-dark` | Sandstone `#C9B8A3` | Charcoal `#2B2B2A` | 7.34 : 1 |
+| `horizontal-light`, `main-light` | Eucalypt `#8A9A86` | Charcoal `#2B2B2A` | 2.65 → **12.58 : 1** |
+| `horizontal-dark`, `main-dark` | Sandstone `#C9B8A3` | Stone `#F4F1EC` | 7.34 → **12.58 : 1** |
 
-WCAG exempts logotypes from contrast minimums, so this is not a compliance failure. It is a legibility
-risk: at spec-sheet sizes and in print, BATHS on the light lockup will wash out. Charcoal would give
-12.58 : 1. Left as drawn pending a decision, since it changes a brand colour choice.
+**Note the second row — it went beyond what was asked.** Once BATHS matches LAMINA on the light
+lockup, leaving it tinted on dark makes the two inconsistent, so the dark lockup was changed to match.
+Sandstone at 7.34 : 1 was legible, so this was consistency, not legibility. Easy to revert if the
+tinted sub-label is wanted on dark.
+
+BATHS is now separated from LAMINA by size and tracking alone, not colour. Every lockup is one colour,
+which also means every one of them survives single-ink print.
+
+## Lockup set completed
+
+The first pass rebuilt only the horizontal lockup. The stacked "main" lockup, the profile mark and the
+social squares were still the original artwork with the old badge. All are now rebuilt.
+
+The stacked lockup also had uneven padding inherited from the original artboard — top margin 20,
+bottom 109.5 on a 760 × 720 canvas, so anything centring the file sat it high with dead space beneath.
+Recanvassed to 626 × 670 with even 40 px margins.
 
 ## Files
 
 - `improved/icon-knockout.svg` — **master**. Primary badge, one path, one colour.
 - `improved/icon-knockout-small.svg` — small-size cut, ≤32 px.
-- `improved/horizontal-{light,dark,mono}.svg` — lockups. The LAMINA and BATHS outlines are the
-  originals, reused unchanged; only the badge was replaced.
+- `improved/horizontal-{light,dark,mono}.svg` — horizontal lockups.
+- `improved/main-{light,dark,mono}.svg` — stacked lockups, even 40 px margins.
+- `improved/profile-charcoal.svg`, `improved/social-square-{charcoal,stone}.svg` — full-bleed mark.
+  In every lockup the LAMINA and BATHS outlines are the originals, reused unchanged; only the badge
+  was replaced and the BATHS fill changed.
 - `export/` — black, white, mono, square, favicon and app-icon SVGs, PNG icon set, `favicon.ico`,
   `site.webmanifest`, `head-snippet.html`.
 - `renders/compare2.png` — original vs improved vs small cut across the size ladder, one-colour and
