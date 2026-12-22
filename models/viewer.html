@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Albi 1500 Corner Bath — 3D Viewer</title>
+<script type="module"
+  src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<style>
+  :root{
+    --teal:#1F4A52; --teal-soft:#52706f; --terracotta:#E0694A;
+    --cream:#FBF4EA; --line:#dfe6e5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font:16px/1.5 "Helvetica Neue",Arial,sans-serif;color:var(--teal);
+       background:#fff}
+  .wrap{max-width:1040px;margin:0 auto;padding:24px 20px 56px}
+  .head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:4px}
+  h1{font-size:26px;margin:0;letter-spacing:.3px}
+  .sku{font-size:13px;color:var(--teal-soft);letter-spacing:.8px;text-transform:uppercase}
+  .rule{height:3px;background:var(--terracotta);width:56px;margin:14px 0 18px;border-radius:2px}
+
+  .stage{position:relative}
+  model-viewer{
+    width:100%;height:560px;background:var(--cream);
+    border:1px solid var(--line);border-radius:10px;
+    --poster-color:transparent;--min-hotspot-opacity:0;
+  }
+  #lines{position:absolute;inset:0;pointer-events:none}
+  @media(max-width:620px){model-viewer{height:380px}}
+
+  .bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  button{font:inherit;font-size:14px;padding:9px 16px;border-radius:999px;cursor:pointer;
+         border:1px solid var(--teal);background:#fff;color:var(--teal);transition:.15s}
+  button:hover{background:var(--teal);color:#fff}
+  button[aria-pressed="true"]{background:var(--teal);color:#fff}
+  #ar-btn{border-color:var(--terracotta);color:var(--terracotta)}
+  #ar-btn:hover{background:var(--terracotta);color:#fff}
+
+  .hot{display:block;width:12px;height:12px;border-radius:50%;
+       border:2px solid #fff;background:var(--teal);box-shadow:0 1px 4px rgba(0,0,0,.3)}
+  .dim{background:var(--teal);color:#fff;border-radius:5px;padding:4px 9px;
+       font-size:12px;font-weight:600;letter-spacing:.4px;white-space:nowrap;
+       box-shadow:0 2px 6px rgba(0,0,0,.22)}
+  .hide{display:none}
+
+  table{border-collapse:collapse;width:100%;margin-top:26px;font-size:14px}
+  caption{text-align:left;font-weight:700;letter-spacing:.8px;text-transform:uppercase;
+          font-size:12px;color:var(--teal-soft);padding-bottom:8px}
+  td{border-top:1px solid var(--line);padding:9px 4px}
+  td:last-child{text-align:right;font-weight:600}
+  .note{margin-top:22px;font-size:12.5px;color:var(--teal-soft);line-height:1.6}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <h1>Albi 1500 Back-to-Wall Corner Bath</h1>
+    <span class="sku">Right hand &middot; HC-ALBI-1500-RH</span>
+  </div>
+  <div class="rule"></div>
+
+  <div class="stage">
+  <model-viewer id="mv"
+      src="albi-1500-rh.glb"
+      ios-src="albi-1500-rh.usdz"
+      poster="preview-hero.png"
+      alt="Interactive 3D model of the Albi 1500 back-to-wall corner bath, right hand"
+      camera-controls touch-action="pan-y"
+      auto-rotate rotation-per-second="14deg" auto-rotate-delay="2500"
+      camera-orbit="42deg 68deg auto" min-camera-orbit="auto 5deg auto"
+      max-camera-orbit="auto 92deg auto" interaction-prompt="none"
+      ar-placement="floor"
+      environment-image="neutral" exposure="1.05"
+      shadow-intensity="0.9" shadow-softness="0.85"
+      ar ar-modes="webxr scene-viewer quick-look" ar-scale="fixed"
+      loading="lazy">
+
+    <button slot="hotspot-l1" class="hot" data-position="-0.75 0.569 0.36"  data-normal="0 1 0"></button>
+    <button slot="hotspot-l2" class="hot" data-position="0.75 0.569 0.36"   data-normal="0 1 0"></button>
+    <div    slot="hotspot-ld" class="dim" data-position="0 0.569 0.36"      data-normal="0 1 0">1500 mm</div>
+
+    <button slot="hotspot-w1" class="hot" data-position="-0.75 0.569 -0.36" data-normal="0 1 0"></button>
+    <div    slot="hotspot-wd" class="dim" data-position="-0.75 0.569 0"     data-normal="-1 0 0">720 mm</div>
+
+    <button slot="hotspot-h1" class="hot" data-position="-0.75 0 0.36"      data-normal="-1 0 0"></button>
+    <div    slot="hotspot-hd" class="dim" data-position="-0.75 0.285 0.36"  data-normal="-1 0 0">569 mm</div>
+
+    <button slot="ar-button" id="ar-btn" style="position:absolute;right:16px;bottom:16px">
+      View in your bathroom
+    </button>
+  </model-viewer>
+  <svg id="lines" class="hide" xmlns="http://www.w3.org/2000/svg">
+    <line class="dl"/><line class="dl"/><line class="dl"/>
+    <style>.dl{stroke:#1F4A52;stroke-width:1.6;stroke-dasharray:4 3}</style>
+  </svg>
+  </div>
+
+  <div class="bar">
+    <button id="dims" aria-pressed="false">Show dimensions</button>
+    <button id="spin" aria-pressed="true">Pause rotation</button>
+    <button id="reset">Reset view</button>
+  </div>
+
+  <table>
+    <caption>Specification</caption>
+    <tr><td>Overall size (L &times; W &times; H)</td><td>1500 &times; 720 &times; 569 mm</td></tr>
+    <tr><td>Internal bathing well</td><td>1020 &times; 420 mm</td></tr>
+    <tr><td>Internal depth</td><td>439 mm</td></tr>
+    <tr><td>Base contact width</td><td>1410 mm</td></tr>
+    <tr><td>Waste position</td><td>750 from LH end, 265 from back</td></tr>
+    <tr><td>Orientation</td><td>Right hand (LH available)</td></tr>
+  </table>
+
+  <p class="note">
+    Model built to the dimensions on drawing HC-ALBI-1500-RH-01. Shown for visualisation —
+    confirm critical dimensions against the delivered product before framing or tiling.
+  </p>
+</div>
+
+<script type="module">
+  const mv = document.getElementById('mv');
+  const svg = document.getElementById('lines');
+  const pairs = [['hotspot-l1','hotspot-l2'],['hotspot-l1','hotspot-w1'],['hotspot-w1','hotspot-h1']];
+
+  function draw(){
+    if (svg.classList.contains('hide')) return;
+    const ls = svg.querySelectorAll('line');
+    pairs.forEach((p,i)=>{
+      const a = mv.queryHotspot(p[0]), b = mv.queryHotspot(p[1]);
+      if(!a||!b) return;
+      ls[i].setAttribute('x1',a.canvasPosition.x); ls[i].setAttribute('y1',a.canvasPosition.y);
+      ls[i].setAttribute('x2',b.canvasPosition.x); ls[i].setAttribute('y2',b.canvasPosition.y);
+    });
+  }
+  mv.addEventListener('camera-change', draw);
+  mv.addEventListener('load', draw);
+
+  const dimEls = () => mv.querySelectorAll('[slot^="hotspot-"]:not([slot="hotspot-svg"]):not([slot="ar-button"])');
+  const spin = document.getElementById('spin');
+  function setSpin(on){
+    spin.setAttribute('aria-pressed', on);
+    spin.textContent = on ? 'Pause rotation' : 'Resume rotation';
+    mv.autoRotate = on;
+    on ? mv.play() : mv.pause();
+  }
+  document.getElementById('dims').addEventListener('click', e => {
+    const on = e.target.getAttribute('aria-pressed') !== 'true';
+    e.target.setAttribute('aria-pressed', on);
+    e.target.textContent = on ? 'Hide dimensions' : 'Show dimensions';
+    svg.classList.toggle('hide', !on);
+    dimEls().forEach(el => el.style.visibility = on ? 'visible' : 'hidden');
+    if (on){ setSpin(false); mv.cameraOrbit = '-38deg 64deg auto'; }
+    setTimeout(draw, 60);
+  });
+  dimEls().forEach(el => el.style.visibility = 'hidden');
+
+  spin.addEventListener('click', () => setSpin(spin.getAttribute('aria-pressed') !== 'true'));
+
+  document.getElementById('reset').addEventListener('click', () => {
+    mv.cameraOrbit = '42deg 68deg auto';
+    mv.fieldOfView = 'auto';
+  });
+</script>
+</body>
+</html>
