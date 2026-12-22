@@ -111,12 +111,18 @@ A(f'<path class="outline" d="M {sx(0):.2f} {sy(0):.2f} H {sx(L):.2f} '
   f'H {sx(0):.2f} Z"/>')
 
 # shell / rim inner line  (620 band, 20 rim to front-left-right, 80 to back wall)
-RSH = RAD - RIM_B                 # 330 : opening arc, same centre as the outer arc
-xtop = CX + math.sqrt(RSH**2 - (CY - RIM_T)**2)         # where opening meets y=80
+# The right-hand end of the opening is TWO tangent arcs, measured off the plan:
+# R330 (a true 20 mm offset of the outer R350) carries the front edge round to the
+# rightmost point, and an R290 fillet takes that point back up to the 80 mm ledge.
+RSH  = RAD - RIM_B                 # 330 : front / curved opening arc
+RXE  = CX + RSH                    # 1480 : rightmost point of the opening
+RFIL = CY - RIM_T                  # 290 : back fillet radius
+FCX  = RXE - RFIL                  # 1190 : fillet centre x, where it meets y=80
 LC   = 330.0                                            # left shell arc centre x
 RL   = (W - RIM_T - RIM_B) / 2.0                        # 310
 A(f'<path class="inner" d="M {sx(LC):.2f} {sy(RIM_T):.2f} '
-  f'H {sx(xtop):.2f} '
+  f'H {sx(FCX):.2f} '
+  f'A {RFIL*S:.2f} {RFIL*S:.2f} 0 0 1 {sx(RXE):.2f} {sy(CY):.2f} '
   f'A {RSH*S:.2f} {RSH*S:.2f} 0 0 1 {sx(CX):.2f} {sy(W-RIM_B):.2f} '
   f'H {sx(LC):.2f} '
   f'A {RL*S:.2f} {RL*S:.2f} 0 0 1 {sx(LC):.2f} {sy(RIM_T):.2f} Z"/>')

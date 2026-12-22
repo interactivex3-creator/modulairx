@@ -65,10 +65,16 @@ def body_outline(r, xr, yf):
 RIM_OUT  = resample(body_outline(R_OUT, L, W), N)
 BASE_OUT = resample(body_outline(R_OUT - TAPER, L - TAPER, W - TAPER), N)
 
-a0 = math.degrees(math.asin((RIM_T - CY) / R_SHELL_R))
+# The right-hand end of the opening is TWO tangent arcs, measured off the plan:
+# R330 (a true 20 mm offset of the outer R350) carries the front edge round to the
+# rightmost point, and an R290 fillet takes that point back up to the 80 mm ledge.
+R_XEND = CX + R_SHELL_R                     # 1480 — rightmost point of the opening
+R_FIL  = CY - RIM_T                         # 290  — back fillet radius
+FIL_CX = R_XEND - R_FIL                     # 1190 — fillet centre x
 OPENING = resample(
-    seg((LC, RIM_T), (CX + R_SHELL_R*math.cos(math.radians(a0)), RIM_T), 40) +
-    arc(CX, CY, R_SHELL_R, a0, 90, 48)[1:] +
+    seg((LC, RIM_T), (FIL_CX, RIM_T), 36) +
+    arc(FIL_CX, CY, R_FIL, -90, 0, 32)[1:] +
+    arc(CX, CY, R_SHELL_R, 0, 90, 36)[1:] +
     seg((CX, W - RIM_B), (LC, W - RIM_B), 40)[1:] +
     arc(LC, OPEN_CY, R_SHELL_L, 90, 270, 32)[1:], N)
 
