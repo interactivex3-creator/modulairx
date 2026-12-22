@@ -36,15 +36,29 @@ is a bar in a tile. The foot only resolves around 96 px.
    favicon and anything at or below 32 px.
 7. **Metadata stripped.** 318 bytes instead of 8,124 — a 96% reduction.
 
-## Recommendation on the sandstone foot
+## Decision: sandstone dropped from the mark (22 Dec)
 
-Drop the two-colour split from the logo itself. It was the direct cause of three of the faults above:
-the letter broke in one colour, the contrast failed on the light badge, and the colour change made the
-foot read as a separate underline. Sandstone keeps the role the brand sheet already gives it —
-packaging, highlights, the second colour — just not inside the mark.
+The two-colour split is gone from the logo. It caused three of the five faults above directly: the
+letter broke in one colour, the contrast failed on the light badge, and the colour change is what made
+the foot read as a separate underline instead of part of the L.
 
-`improved/icon-duotone.svg` keeps the sandstone foot for large-format use on charcoal only (≥96 px).
-It is a variant, not the master.
+`icon-knockout.svg` is the master and is single-colour. There is no duotone variant.
+
+Sandstone keeps the role the brand sheet already gives it — packaging, highlights, second colour —
+just not inside the mark.
+
+## Open item: the BATHS label contrast
+
+Not part of this fix, and inherited from the original artwork, but worth recording.
+
+| Lockup | BATHS colour | On | Contrast |
+|---|---|---|---|
+| `horizontal-light` | Eucalypt `#8A9A86` | Stone `#F4F1EC` | **2.65 : 1** |
+| `horizontal-dark` | Sandstone `#C9B8A3` | Charcoal `#2B2B2A` | 7.34 : 1 |
+
+WCAG exempts logotypes from contrast minimums, so this is not a compliance failure. It is a legibility
+risk: at spec-sheet sizes and in print, BATHS on the light lockup will wash out. Charcoal would give
+12.58 : 1. Left as drawn pending a decision, since it changes a brand colour choice.
 
 ## Files
 
