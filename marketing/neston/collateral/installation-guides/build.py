@@ -37,7 +37,7 @@ def header():
 
 def footer():
     return f"""<div style="width:100%;margin:0 12mm;border-top:1px solid #d9d6cf;padding-top:2mm;font-family:sans-serif;font-size:7px;color:#7d8993;display:flex;justify-content:space-between">
-<span>neston.com.au · {PHONE} · info@neston.com.au</span><span>NESTON · PREMIUM STAINLESS STEEL DRAINAGE · AUSTRALIA · Rev 1.1 · Dec 2026</span>
+<span>neston.com.au · {PHONE} · info@neston.com.au</span><span>NESTON · PREMIUM STAINLESS STEEL DRAINAGE · AUSTRALIA · Rev 1.2 · Dec 2026</span>
 <span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>"""
 
 def build(name, body):
