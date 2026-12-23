@@ -1,0 +1,16 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f9f8f4; }
+    #cap-cam { position: absolute; left: 0; top: 380px; width: 1080px; height: 1080px; transform-origin: 82% 58%; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%); }
+    #cap-cam img { width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="cap" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="cap-cam"><img src="assets/img/kit-ss.jpg" alt="" /></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cap-cam", { x: 1080, filter: "blur(18px)" }, { x: 0, filter: "blur(0px)", duration: 0.4, ease: "expo.out" }, 0);
+    tl.fromTo("#cap-cam", { scale: 1 }, { scale: 1.32, duration: 2.1, ease: "power2.inOut" }, 0.55);
+    window.__timelines["cap"] = tl;
+  </script>
+</template>
