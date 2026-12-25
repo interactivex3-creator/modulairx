@@ -2,7 +2,7 @@
 /**
  * Plugin Name:  BathroomDeals Core
  * Description:  Design system assets, WooCommerce/Elementor bridge, schema and performance tuning for BathroomDeals.au. Theme-independent so a theme update can never wipe it.
- * Version:      1.0.1
+ * Version:      1.0.2
  * Author:       BathroomDeals.au
  * License:      GPL-2.0-or-later
  *
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 class BD_Core {
 
-	const VER   = '1.0.1';
+	const VER   = '1.0.2';
 	const PHONE = '07 4271 4620';
 	const EMAIL = 'info@bathroomdeals.au';
 
@@ -3258,6 +3258,9 @@ BDCSS;
 			. '&#9873;</span><span class="bd-pickup-note__body"><strong>%s</strong>%s</span></div>',
 			esc_html__( 'Warehouse collection only — this item cannot be delivered', 'bd' ),
 			esc_html__( 'Collect from our Acacia Ridge warehouse in Brisbane. We will email you the address and collection hours once your order is ready.', 'bd' )
+				. ' ' . esc_html__( 'Questions? Call', 'bd' ) . ' <a href="tel:'
+				. esc_attr( '+61' . ltrim( str_replace( ' ', '', self::PHONE ), '0' ) ) . '">'
+				. esc_html( self::PHONE ) . '</a>.'
 		);
 	}
 
@@ -3417,7 +3420,8 @@ BDCSS;
 		}
 
 		$msg = 'One or more items in your cart are <strong>warehouse collection '
-			. 'only</strong> and cannot be delivered, so only pickup is shown.';
+			. 'only</strong> and cannot be delivered, so only pickup is shown. '
+			. 'Questions? Call ' . self::PHONE . '.';
 		if ( $pickup && function_exists( 'wc_add_notice' )
 			&& function_exists( 'wc_has_notice' ) && ! is_admin()
 			&& ! wc_has_notice( $msg, 'notice' ) ) {
