@@ -166,3 +166,6 @@ Liberty Basin Mixer (Chrome, Matt Black). Elle Project Basin Mixer Copper has no
 - Don't quote the "was" price or a savings amount in marketing copy (standing no-was/now rule), and never promise when the sale ends.
 - Recheck the price on the day of writing; sale prices can end without notice. If the sale has ended, use the new price.
 - They are NOT on the never-promote list of 11 reference-priced products.
+
+## Phone number (owner, 26 Dec 2026)
+The only public number is **07 4271 4620** (tel:+61742714620). The old mobile 0405 804 900 is retired and was removed from the website, templates, bd-core mu-plugin and order emails on 26 Dec. Never use it. Pickup-only items carry no freight-quote offer.
