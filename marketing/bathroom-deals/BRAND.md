@@ -169,3 +169,6 @@ Liberty Basin Mixer (Chrome, Matt Black). Elle Project Basin Mixer Copper has no
 
 ## Phone number (owner, 26 Dec 2026)
 The only public number is **07 4271 4620** (tel:+61742714620). The old mobile 0405 804 900 is retired and was removed from the website, templates, bd-core mu-plugin and order emails on 26 Dec. Never use it. Pickup-only items carry no freight-quote offer.
+
+## Troy (voice agent): out-of-stock callers (owner, 27 Dec 2026)
+When a caller asks about an out-of-stock or coming-soon product, Troy takes their name, phone or email and the product, and says the team will get back to them with an ETA. He never guesses a date. Troy's catalogue was refreshed on 27 Dec with the 8 late-December products (Ellio, Nilo and Mori baths; 20L laundry tub and cabinet; Alvoro Mini cabinets in Oakwood and Olive; 32L trough; 25L mini utility sink). Their delivery/pickup status is not yet confirmed.
