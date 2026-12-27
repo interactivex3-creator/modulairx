@@ -172,3 +172,6 @@ The only public number is **07 4271 4620** (tel:+61742714620). The old mobile 04
 
 ## Troy (voice agent): out-of-stock callers (owner, 27 Dec 2026)
 When a caller asks about an out-of-stock or coming-soon product, Troy takes their name, phone or email and the product, and says the team will get back to them with an ETA. He never guesses a date. Troy's catalogue was refreshed on 27 Dec with the 8 late-December products (Ellio, Nilo and Mori baths; 20L laundry tub and cabinet; Alvoro Mini cabinets in Oakwood and Olive; 32L trough; 25L mini utility sink). Their delivery/pickup status is not yet confirmed.
+
+## Collection-only additions (owner, 27 Dec 2026)
+Pickup only from Acacia Ridge: ALL freestanding baths (Vattaro, Ellio, Nilo, Mori), ALL laundry cabinets (Brighton, 20L Laundry Tub and Cabinet, Alvoro Mini Oakwood/Olive) and the 32L Laundry Trough. The 25L Mini Utility Sink's delivery status is still unconfirmed. Marketing copy for these must say collection only and never mention delivery.
