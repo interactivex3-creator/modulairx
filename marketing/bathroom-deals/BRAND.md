@@ -175,3 +175,6 @@ When a caller asks about an out-of-stock or coming-soon product, Troy takes thei
 
 ## Collection-only additions (owner, 27 Dec 2026)
 Pickup only from Acacia Ridge: ALL freestanding baths (Vattaro, Ellio, Nilo, Mori), ALL laundry cabinets (Brighton, 20L Laundry Tub and Cabinet, Alvoro Mini Oakwood/Olive/Gloss White, Bramley 420 Mini) and the 32L Laundry Trough. Marketing copy for these must say collection only and never mention delivery. The 25L Mini Utility Sink is the exception: it can be delivered Australia-wide or collected (owner, 27 Dec).
+
+## Neston 200 x 200 wedgewire floor waste (owner, 29 Dec 2026)
+Not in stock until about the end of January 2027, even though the website showed it in stock on 29 Dec. Don't feature it in posts, reels or ads until it's back. Troy may tell callers "expected around the end of January" (owner-confirmed) but takes their details and never promises a day.
