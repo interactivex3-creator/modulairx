@@ -25,7 +25,7 @@ The SEO titles and descriptions are already live. These changes are to the produ
 
 ## 2. Image alt text
 
-28 product photos have no alt text. Each gets a short description that starts with the product's keyphrase and says what the photo shows, for example "Oakwood laundry cabinet: Alvoro Mini with fluted door, front view". I check each photo before writing its text. Photos that already have alt text keep it.
+29 product photos have no alt text. Each gets a short description that starts with the product's keyphrase and says what the photo shows, for example "Oakwood laundry cabinet: Alvoro Mini with fluted door, front view". I check each photo before writing its text. Photos that already have alt text keep it.
 
 ## 3. Flag for compliance
 
