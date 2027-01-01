@@ -1,0 +1,60 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f8f7f3; }
+    #len-stage { position: absolute; inset: 0; transform-origin: 540px 863px; }
+    .len-bar, .len-cap, .len-off { position: absolute; left: 78px; width: 923px; height: 126px; overflow: hidden; }
+    .len-bar img, .len-cap img, .len-off img { position: absolute; left: -59px; top: -463px; width: 1050px; height: 1050px; }
+    #len-b1, #len-c1 { top: 560px; }
+    #len-b2, #len-c2 { top: 740px; }
+    #len-b3, #len-c3, #len-off { top: 920px; }
+    .len-cap { clip-path: inset(0 0 0 0); }
+    .len-cap img { clip-path: inset(0 68px 0 955px); }
+    #len-off { clip-path: inset(0 0 0 80%); opacity: 0; }
+    #len-cut { position: absolute; left: 814px; top: 890px; width: 4px; height: 186px; background: #B08D57; transform-origin: 50% 0; }
+    #len-ring { position: absolute; left: 0; top: 0; width: 54px; height: 54px; margin: -27px 0 0 -27px; border: 5px solid #B08D57; border-radius: 50%; }
+  </style>
+  <div id="root" data-composition-id="lengths" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="len-stage">
+      <div id="len-b1" class="len-bar"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-c1" class="len-cap"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-b2" class="len-bar"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-c2" class="len-cap"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-b3" class="len-bar"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-c3" class="len-cap"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-off" class="len-off"><img src="assets/img/top-ss.jpg" alt="" /></div>
+      <div id="len-cut"></div>
+      <div id="len-ring"></div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const W = 923, CAP = 26;
+    // three kit lengths draw out on the spoken numbers (800 / 1000 / 1200)
+    const STUB = W - 90;
+    [["#len-b1", "#len-c1", 800, 1.8, 0.15], ["#len-b2", "#len-c2", 1000, 2.45, 0.25], ["#len-b3", "#len-c3", 1200, 3.2, 0.35]].forEach(([b, c, mm, at, inAt]) => {
+      const hide = W * (1 - mm / 1200);
+      // short stubs slide in on "kits", then draw out to length on the spoken number
+      tl.fromTo([b, c], { x: -220, opacity: 0 }, { x: 0, opacity: 1, duration: 0.6, ease: "power4.out" }, inAt);
+      tl.fromTo(b, { clipPath: `inset(0px ${STUB}px 0px 0px)` }, { clipPath: `inset(0px ${hide}px 0px 0px)`, duration: 0.9, ease: "expo.out" }, at);
+      tl.fromTo(c.replace("c", "c") + " img", { x: -STUB }, { x: -hide, duration: 0.9, ease: "expo.out" }, at);
+    });
+    // "cut the channel to length": the two shorter kits blur away, the 1200 moves to centre
+    tl.to(["#len-b1", "#len-c1", "#len-b2", "#len-c2"], { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power2.in" }, 4.6);
+    tl.to(["#len-b3", "#len-c3", "#len-off"], { y: -120, duration: 0.55, ease: "power2.inOut" }, 4.65);
+    tl.fromTo("#len-cut", { y: -120, scaleY: 0, opacity: 1 }, { y: -120, scaleY: 1, duration: 0.3, ease: "power3.out" }, 5.3);
+    tl.set("#len-b3", { clipPath: "inset(0px 184.6px 0px 0px)" }, 5.65);
+    tl.set("#len-c3", { opacity: 0 }, 5.65);
+    tl.set("#len-off", { opacity: 1 }, 5.65);
+    tl.to("#len-off", { x: 170, opacity: 0, filter: "blur(10px)", duration: 0.45, ease: "power3.in" }, 5.7);
+    tl.to("#len-cut", { opacity: 0, duration: 0.2, ease: "power2.out" }, 5.85);
+    tl.fromTo("#len-c3", { x: 0, opacity: 0 }, { x: -184.6, opacity: 1, duration: 0.6, ease: "expo.out", immediateRender: false }, 6.05);
+    // "drill the outlet where the waste is": the ring slides along the centre line and lands on the outlet
+    tl.fromTo("#len-ring", { x: 150, y: 863, opacity: 0, scale: 0.6 }, { x: 150, y: 863, opacity: 1, scale: 1, duration: 0.2, ease: "power2.out" }, 7.1);
+    tl.to("#len-ring", { x: 540, duration: 0.75, ease: "power3.inOut" }, 7.3);
+    tl.fromTo("#len-ring", { scale: 1 }, { scale: 1.35, duration: 0.12, ease: "power2.out", immediateRender: false }, 8.05);
+    tl.to("#len-ring", { scale: 1, duration: 0.4, ease: "back.out(1.6)" }, 8.17);
+    // exit: zoom through the outlet
+    tl.to("#len-stage", { scale: 1.5, filter: "blur(14px)", opacity: 0, duration: 0.32, ease: "power3.in" }, 8.6);
+    window.__timelines["lengths"] = tl;
+  </script>
+</template>

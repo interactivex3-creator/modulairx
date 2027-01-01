@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #f9f8f4; }
+    .fin { position: absolute; left: 0; top: 380px; width: 1080px; height: 1080px; transform-origin: 82% 58%; -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%); mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%); }
+    .fin img { width: 100%; height: 100%; }
+  </style>
+  <div id="root" data-composition-id="finishes" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="fin-ss" class="fin"><img src="assets/img/kit-ss.jpg" alt="" /></div>
+    <div id="fin-bb" class="fin"><img src="assets/img/kit-bb.jpg" alt="" /></div>
+    <div id="fin-br" class="fin"><img src="assets/img/kit-br.jpg" alt="" /></div>
+    <div id="fin-gm" class="fin"><img src="assets/img/kit-gm.jpg" alt="" /></div>
+    <div id="fin-bl" class="fin"><img src="assets/img/kit-bl.jpg" alt="" /></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // continue from the cap scene's punch-in, then settle back
+    tl.fromTo("#fin-ss", { scale: 1.32, x: 0 }, { scale: 1, duration: 0.7, ease: "power2.inOut" }, 0);
+    ["#fin-bb", "#fin-br", "#fin-gm", "#fin-bl"].forEach((id) => tl.set(id, { x: 1080 }, 0));
+    const order = ["#fin-ss", "#fin-bb", "#fin-br", "#fin-gm", "#fin-bl"];
+    const at = [1.5, 2.15, 2.75, 3.3];
+    at.forEach((t, i) => {
+      tl.to(order[i], { x: -1080, filter: "blur(18px)", duration: 0.28, ease: "power3.in" }, t);
+      tl.fromTo(order[i + 1], { x: 1080, filter: "blur(18px)" }, { x: 0, filter: "blur(0px)", duration: 0.36, ease: "expo.out" }, t + 0.14);
+    });
+    window.__timelines["finishes"] = tl;
+  </script>
+</template>
