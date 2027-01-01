@@ -140,13 +140,6 @@
       "how": "Tell Claude to update BRAND.md's proof point 2 and the Imagery rule section to scope the 5 finishes to the linear tile insert and square ranges only, so future weekly plans don't brief a finish this range doesn't stock."
     },
     {
-      "priority": "low",
-      "text": "Fix a product photo mismatch: wedge wire 1000mm kit page shows the 2000mm kit",
-      "why": "Checked 1 Jan, both still wrong: the wedge wire 1000mm kit shows the 2000mm photo, and the brushed bronze 1000mm kit shows the 1200mm photo. Claude can fix both the way the 800mm kit was fixed.",
-      "how": "Swap in genuine 1000mm product photos on both pages, or relabel the existing ones.",
-      "link": "https://neston.com.au/product/linear-wedge-wire-drain-brushed-stainless-steel-kit-1000mm/"
-    },
-    {
       "priority": "medium",
       "text": "Approve the spec sheet: Linear Tile Insert Drain Kits",
       "why": "One page in the house style, 800–1200mm, 5 finishes. 8 items are TBC (listed in the notes doc). It should replace the April 800mm data sheet, which mentions a warranty.",
@@ -837,6 +830,13 @@
     }
   ],
   "latest": [
+    {
+      "date": "2027-01-01",
+      "type": "Product page fix",
+      "title": "Correct main photos on the wedge wire 1000mm and bronze 1000mm kit pages (were labelled 2000mm / 1200mm)",
+      "url": "https://neston.com.au/product/linear-wedge-wire-drain-brushed-stainless-steel-kit-1000mm/",
+      "by": "neston-product-copywriter"
+    },
     {
       "date": "2027-01-01",
       "type": "Journal",
