@@ -126,7 +126,7 @@
       "title": "SEO Content Writer",
       "role": "Writes a brand-new blog article every week, and drafts Google title and description fixes for 3 existing pages for the owner to approve.",
       "status": "active",
-      "last_update": "2026-12-23",
+      "last_update": "2027-01-01",
       "next_run": "2026-12-30",
       "face": {
         "skin": "#F6D2B8",
@@ -137,6 +137,7 @@
         "glasses": true
       },
       "done": [
+        "Published \"Small Laundry Ideas: How to Save Space With a 420mm Laundry Cabinet\" (Alvoro Mini and Bramley 420 Mini, 100mm base for waste offsets, washing machine connection, FAQs)",
         {
           "date": "2026-12-23",
           "text": "New blog article drafted in WordPress: Shower Shelf vs Niche vs Caddy (draft, not published). No new SEO batch 4 again (backlog of 10 still unapplied)"
