@@ -65,7 +65,7 @@
       "priority": "medium",
       "text": "Review the product copy drafts for /linear-drains/ and four kit pages",
       "due": "2027-01-08",
-      "why": "Removes an unverified fall figure (\"1:80 to 1:100\") from the /linear-drains/ FAQ and holds every V-bottom line until the channel profile is confirmed.",
+      "why": "Removes an unverified fall figure (\"1:80 to 1:100\") from the /linear-drains/ FAQ and holds every V-bottom line until the channel profile is confirmed. Owner confirmed the V-bottom (centre crease) on 22 Dec, so the V-bottom lines can be released.",
       "how": "Read the doc, decide the bronze availability and the V-bottom wording, then approve what can go live.",
       "link": "https://docs.google.com/document/d/1F4qg0E_kQf4KODdsgyVombo9Uy6Ur6ql8Rb0k2JH4ec/edit"
     },
@@ -143,14 +143,6 @@
     },
     {
       "priority": "medium",
-      "text": "Approve the spec sheet: Heel-Proof Outdoor Wedge Wire Linear Drain",
-      "due": "2026-12-23",
-      "why": "One page in the house style, built around the outdoor/pedestrian application of the 24mm and 52mm wedge wire kits. 7 items are TBC. It overlaps with the existing Linear Wedge Wire Drain Kits sheet (same two products, different framing) - decide if both are needed.",
-      "how": "Check the PDF and the notes doc in the spec sheets folder, then say whether it can go on /technical-documents/ or to resellers.",
-      "link": "https://docs.google.com/document/d/1EixCxiTlruYhyBQt4O9sRxp7aQdZZuk6yHOr3oXw2dc/edit"
-    },
-    {
-      "priority": "medium",
       "text": "Correct BRAND.md's finish claim: the outdoor/wedge wire range isn't in 5 PVD finishes",
       "why": "BRAND.md's proof point and Imagery rule both describe the outdoor/wedge wire range as having 5 PVD finish options. Four checks this run against live WooCommerce data confirm the 24mm/52mm Linear Wedge Wire Drain kits, the 330mm grate and the 200mm square wedge wire floor waste are brushed 316 stainless steel only. This is why this week's \"matte black outdoor wedge wire, pool surround\" brief had to be substituted with the real finish.",
       "how": "Tell Claude to update BRAND.md's proof point 2 and the Imagery rule section to scope the 5 finishes to the linear tile insert and square ranges only, so future weekly plans don't brief a finish this range doesn't stock."
@@ -172,34 +164,11 @@
       "link": "https://drive.google.com/drive/folders/1iXucEl36qQttU1pSnV3hC19RYCn9LuRO"
     },
     {
-      "priority": "medium",
-      "text": "Approve the spec sheet: 120x120mm Square Tile Insert Waste and Square Max",
-      "why": "One page in the house style. 6 items are TBC, including a placeholder-looking 1.0kg weight and no live DN40 SKU for Square Max.",
-      "how": "Check the PDF and the notes doc, confirm the TBC items, then say whether it can go on /technical-documents/.",
-      "link": "https://docs.google.com/document/d/1APjZgcvwP0LN94oV-YA9DVwnGvxV2Az5ltsu-t2rGeU/edit",
-      "due": "2026-12-16"
-    },
-    {
       "priority": "low",
       "text": "Fix a product photo mismatch: wedge wire 1000mm kit page shows the 2000mm kit",
       "why": "Found while drafting new copy for this page - the main product image depicts the wrong kit length. A second, separate mismatch was found 16 Dec: the bronze 1000mm tile insert kit page shows the 1200mm kit's photo.",
       "how": "Swap in genuine 1000mm product photos on both pages, or relabel the existing ones.",
       "link": "https://neston.com.au/product/linear-wedge-wire-drain-brushed-stainless-steel-kit-1000mm/"
-    },
-    {
-      "priority": "medium",
-      "text": "Approve the spec sheet: Linear Wedge Wire Drain Kits",
-      "due": "2026-12-11",
-      "why": "One page in the house style, 24 and 52 mm deep. 10 items are TBC, including the 52mm per-outlet codes and the 1500mm kit weight (8 kg in WooCommerce looks wrong).",
-      "how": "Check the PDF and the notes doc, confirm the TBC items, then say whether it can go on /technical-documents/.",
-      "link": "https://docs.google.com/document/d/1a5cV1us4AWtt9-Q9gVegUMSJwfNrjXLnJc-LSMG0-9A/edit"
-    },
-    {
-      "priority": "low",
-      "text": "Confirm whether brushed bronze is available now",
-      "why": "/finishes/ says \"coming soon\" but the bronze products are live in WooCommerce. The 16 Dec run's new finishes article, both Google posts and the new product copy for the two bronze pages all had to caveat or withhold this; it affects more content each week it stays unresolved.",
-      "how": "Tell Claude, or update /finishes/ and the WooCommerce \"Coming soon\" tag to match.",
-      "link": "https://neston.com.au/finishes/"
     },
     {
       "priority": "medium",
