@@ -81,7 +81,7 @@
       "priority": "high",
       "text": "Check the 1000mm stainless Linear Tile Insert product page: does the channel photo match the V-bottom spec?",
       "due": "2026-12-30",
-      "why": "A chat visitor on 22 Dec said the channel does not look V-bottom. We publish a V-bottom guide, so a mismatch is a credibility risk.",
+      "why": "A chat visitor on 22 Dec said the channel does not look V-bottom. We publish a V-bottom guide, so a mismatch is a credibility risk. The installation guide drawing was updated 22 Dec (Rev 1.2) to show the V-bottom crease; the product photo itself still needs checking.",
       "how": "Compare the page photos and spec with the technical drawing, fix the page or photo, and tell Kai so Kevin's answer can be confirmed.",
       "link": "https://docs.google.com/document/d/1uQGPVPRms3qzlwDE9rBfoRHrr4Oq3_3isMdusT2DvCo/edit"
     },
@@ -104,8 +104,8 @@
     {
       "priority": "high",
       "text": "Schedule the posts and reel for 29 Dec-3 Jan",
-      "due": "2026-12-28",
-      "why": "2 LinkedIn, 2 Facebook + Instagram and 2 Google posts and the reel are drafted. Listen to the reel once first (voice and music came from poyo.ai).",
+      "due": "2027-01-02",
+      "why": "The reel is finished: James voiceover and an ElevenLabs music bed added 23 Dec (reel-1.mp4 in the Week of 28 Dec folder). Skip anything whose date has passed; the Sat 2 Jan Facebook + Instagram post and the Sun 3 Jan reel slot are still ahead.",
       "how": "Open \"Posts to publish (29 Dec-3 Jan)\" in the week folder and follow the steps for each platform.",
       "link": "https://docs.google.com/document/d/1W6H2uwbYDrkxyjC1ST77lBG8BfP9KQi1YvrNkJWtBoM/edit"
     },
@@ -120,7 +120,7 @@
     {
       "priority": "medium",
       "text": "Send project photos of the gun metal Square Tile Insert Grate installed",
-      "due": "2026-12-29",
+      "due": null,
       "why": "There is no installed photo of it, so this week's post uses a product-only shot.",
       "how": "Send photos from installs or Bathroom Deals, with permission to use them.",
       "link": "https://drive.google.com/drive/folders/10ffm2gqSGn0JhmLgwe4eJLOnUStjZkSg"
@@ -134,39 +134,15 @@
       "link": "https://docs.google.com/document/d/1Gk0wCgi0uU0gIc3DPnUjIL950Oa_BuKphtv2L7cMoGw/edit"
     },
     {
-      "priority": "high",
-      "text": "Schedule the posts and reel for 21-27 Dec",
-      "due": "2026-12-20",
-      "why": "2 LinkedIn, 2 Facebook + Instagram posts, 2 Google posts and the reel (Facebook/Instagram Thu 24 Dec 7pm, LinkedIn Tue 22 Dec 8am) are drafted for the Christmas week.",
-      "how": "Open \"Posts to publish (21-27 Dec)\" in the week folder and follow the steps for each platform.",
-      "link": "https://docs.google.com/document/d/1I_Q1Y-ROvbiDaFzWOnRXEZ85oI7NphWltOru7SB7j1Q/edit"
-    },
-    {
       "priority": "medium",
       "text": "Correct BRAND.md's finish claim: the outdoor/wedge wire range isn't in 5 PVD finishes",
       "why": "BRAND.md's proof point and Imagery rule both describe the outdoor/wedge wire range as having 5 PVD finish options. Four checks this run against live WooCommerce data confirm the 24mm/52mm Linear Wedge Wire Drain kits, the 330mm grate and the 200mm square wedge wire floor waste are brushed 316 stainless steel only. This is why this week's \"matte black outdoor wedge wire, pool surround\" brief had to be substituted with the real finish.",
       "how": "Tell Claude to update BRAND.md's proof point 2 and the Imagery rule section to scope the 5 finishes to the linear tile insert and square ranges only, so future weekly plans don't brief a finish this range doesn't stock."
     },
     {
-      "priority": "high",
-      "text": "Schedule the posts and reel for 14-20 Dec",
-      "due": "2026-12-13",
-      "why": "2 LinkedIn, 2 Facebook + Instagram posts, 2 Google posts and the reel (Thu 7pm on Meta, Tue 8am on LinkedIn).",
-      "how": "Open \"Posts to publish (14-20 Dec)\" in the week folder and follow the steps for each platform.",
-      "link": "https://docs.google.com/document/d/1b4WzkZ2lcAjiz_0gZt3kI7af1dZk66zrZQQB3hJa_bo/edit"
-    },
-    {
-      "priority": "medium",
-      "text": "Add this week's reel to the Drive week folder",
-      "due": "2026-12-14",
-      "why": "reel-1.mp4 and reel-1-cover.jpg were sent to you directly in chat; the Drive connector could not carry a file this large this run.",
-      "how": "Drag both files into the \"Week of 14 Dec 2026\" Drive folder yourself.",
-      "link": "https://drive.google.com/drive/folders/1iXucEl36qQttU1pSnV3hC19RYCn9LuRO"
-    },
-    {
       "priority": "low",
       "text": "Fix a product photo mismatch: wedge wire 1000mm kit page shows the 2000mm kit",
-      "why": "Found while drafting new copy for this page - the main product image depicts the wrong kit length. A second, separate mismatch was found 16 Dec: the bronze 1000mm tile insert kit page shows the 1200mm kit's photo.",
+      "why": "Checked 1 Jan, both still wrong: the wedge wire 1000mm kit shows the 2000mm photo, and the brushed bronze 1000mm kit shows the 1200mm photo. Claude can fix both the way the 800mm kit was fixed.",
       "how": "Swap in genuine 1000mm product photos on both pages, or relabel the existing ones.",
       "link": "https://neston.com.au/product/linear-wedge-wire-drain-brushed-stainless-steel-kit-1000mm/"
     },
@@ -186,9 +162,9 @@
     {
       "priority": "high",
       "text": "Switch on the footer social links snippet (#415)",
-      "why": "You approved it on 27 Nov, but it's saved OFF, so the icons aren't on the site yet.",
+      "why": "Checked 1 Jan: snippet #415 is still OFF and the icons are not on the site.",
       "how": "wp-admin › Code Snippets › \"Neston: social links in footer\" › Active › Update. Tell Claude so it can check the pages.",
-      "due": "2026-11-28"
+      "due": "2027-01-08"
     },
     {
       "priority": "medium",
@@ -205,9 +181,9 @@
     {
       "priority": "medium",
       "text": "Add the social links and business details in AIOSEO",
-      "why": "AIOSEO's social profiles, logo and phone are all empty, so Google gets no list of Neston's official pages.",
+      "why": "Checked 1 Jan: still empty. The site gives Google no list of official Neston pages, logo or phone (now 07 3186 5715).",
       "how": "AIOSEO › Social Networks › Social Profiles: Facebook, Instagram (instagram.com/neston_architectural), LinkedIn (linkedin.com/company/nestondrains) › Save. Then Search Appearance › Global Settings › Knowledge Graph: Organization, Neston Architectural Drains, square logo › Save.",
-      "due": "2026-11-24"
+      "due": "2027-01-08"
     },
     {
       "priority": "medium",
@@ -217,10 +193,10 @@
     },
     {
       "priority": "medium",
-      "text": "Approve and run the Kevin knowledge update snippet",
-      "why": "Adds the wedge wire and linear installation guides plus the handoff rule to Kevin's knowledge file (with a backup).",
+      "text": "Ask Claude for a fresh Kevin knowledge update (installation guides + handoff rule)",
+      "why": "The November approval link expired and the snippet was never created. The 18 Dec update (new phone, drill-from-inside steps) did run.",
       "how": "Use the approval link from Claude, turn the snippet on, open any wp-admin page once, then turn it off. Claude checks it ran.",
-      "due": "2026-11-23"
+      "due": null
     },
     {
       "priority": "medium",
@@ -249,12 +225,6 @@
       "link": "https://docs.google.com/document/d/16mzkXOMwcX0ZGfRfo-utX6oagRiZ_b0lJMA2NE83D68/edit"
     },
     {
-      "priority": "low",
-      "text": "Take a Duplicator backup",
-      "why": "There hasn't been one since early November. Good practice after this week's site changes.",
-      "how": "wp-admin › Duplicator › Backups › Add New."
-    },
-    {
       "priority": "high",
       "text": "Renew Two Minute Reports (or choose another Google Business Profile data source)",
       "why": "No Google Business Profile views, clicks or calls could be reported for 5 weeks running.",
@@ -274,6 +244,13 @@
       "why": "A visitor asked for a timber deck drain detail; Kevin had nothing to give and took no contact details.",
       "how": "Read sections 3 and 5 of the Kevin review, then say which to add and what deck build-up the detail should show.",
       "link": "https://docs.google.com/document/d/1mL8nJCRl3pjLNfol-j4aaMf-IX89XgLY7u5mlkIc_xw/edit"
+    },
+    {
+      "priority": "low",
+      "text": "Switch off snippet #459 (Kevin one-off update)",
+      "why": "It ran on 18 Dec and won't run again, but it's still switched on in WPCode.",
+      "how": "wp-admin > Code Snippets > #459 > set to Inactive > Update.",
+      "link": "https://neston.com.au/wp-admin/admin.php?page=wpcode-snippet-manager&snippet_id=459"
     }
   ],
   "calendar": {
